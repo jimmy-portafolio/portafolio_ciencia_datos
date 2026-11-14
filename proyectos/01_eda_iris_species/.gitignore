@@ -10,18 +10,9 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Datos del usuario (se versionan solo las muestras en data/samples/)
-data/raw/*
-!data/raw/.gitkeep
 
-# Resultados generados (se conservan las carpetas con .gitkeep)
-outputs/figures/*
-!outputs/figures/.gitkeep
-outputs/reports/*
-!outputs/reports/.gitkeep
-outputs/tables/*
-!outputs/tables/.gitkeep
-outputs/*.log
+
+
 
 # Sistema operativo / editores
 .DS_Store

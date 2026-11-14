@@ -1,0 +1,48 @@
+2026-11-14 16:35:31 | INFO     | src.main | Proyecto: Analisis de Iris v1.0.0
+2026-11-14 16:35:31 | INFO     | src.data.loaders | Archivo cargado | ruta=C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\data\raw\Iris.csv | formato=csv | filas=150 | columnas=6
+2026-11-14 16:35:31 | INFO     | src.data.validators | Validación superada. Reglas evaluadas: not_empty, required_columns, expected_types, key_columns, numeric_ranges, allowed_categories
+2026-11-14 16:35:31 | INFO     | src.analysis.overview | Resumen general | filas=150 | columnas=6 | memoria=0.01 MB | tipos={'numeric': 5, 'categorical': 1, 'boolean': 0, 'datetime': 0, 'text': 0, 'other': 0}
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\overview_dtypes.csv
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\overview_unique_counts.csv
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\overview_numeric_summary.csv
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\overview_categorical_summary.csv
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\overview_column_types.png
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\missing_heatmap.png
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\missing_percentage_bar.png
+2026-11-14 16:35:31 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\missing_values_summary.csv
+2026-11-14 16:35:31 | INFO     | src.analysis.missing_values | Nulos | columnas con nulos=0 | filas con nulos=0 | filas completas=100.0%
+2026-11-14 16:35:32 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\duplicates_summary.png
+2026-11-14 16:35:32 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\duplicates_summary.csv
+2026-11-14 16:35:32 | INFO     | src.analysis.duplicates | Duplicados | filas duplicadas=0 (0.00%) | llaves analizadas=['Id']
+2026-11-14 16:35:32 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalLengthCm_histogram.png
+2026-11-14 16:35:32 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalLengthCm_boxplot.png
+2026-11-14 16:35:32 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalLengthCm_density.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalWidthCm_histogram.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalWidthCm_boxplot.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_SepalWidthCm_density.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalLengthCm_histogram.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalLengthCm_boxplot.png
+2026-11-14 16:35:33 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalLengthCm_density.png
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalWidthCm_histogram.png
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalWidthCm_boxplot.png
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\numeric_PetalWidthCm_density.png
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\numeric_summary.csv
+2026-11-14 16:35:34 | INFO     | src.analysis.numeric_analysis | Variables numéricas analizadas: 4
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\categorical_Species_frequency.png
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\categorical_summary.csv
+2026-11-14 16:35:34 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\categorical_frequencies.csv
+2026-11-14 16:35:34 | INFO     | src.analysis.categorical_analysis | Variables categóricas analizadas: 1
+2026-11-14 16:35:34 | INFO     | src.main | Análisis 'datetime' desactivado en la configuración.
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\correlation_heatmap_pearson.png
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\correlation_matrix_pearson.csv
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\correlation_high_pairs.csv
+2026-11-14 16:35:35 | INFO     | src.analysis.correlation_analysis | Correlaciones (pearson) | pares con |r| >= 0.80: 3
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\outliers_SepalLengthCm_boxplot.png
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\outliers_SepalWidthCm_boxplot.png
+2026-11-14 16:35:35 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\outliers_PetalLengthCm_boxplot.png
+2026-11-14 16:35:36 | INFO     | src.utils.file_utils | Figura guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\figures\outliers_PetalWidthCm_boxplot.png
+2026-11-14 16:35:36 | INFO     | src.utils.file_utils | Tabla guardada: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\tables\outliers_summary.csv
+2026-11-14 16:35:36 | INFO     | src.analysis.outlier_analysis | Outliers (IQR) | columnas analizadas=4 | columnas con outliers=1
+2026-11-14 16:35:36 | INFO     | src.reporting.markdown_report | Reporte Markdown generado: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\reports\eda_report.md
+2026-11-14 16:35:36 | INFO     | src.reporting.html_report | Reporte HTML generado: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\Iris_Species\outputs\reports\eda_report.html
+2026-11-14 16:35:36 | INFO     | src.main | EDA completado en 5.0 s | hallazgos=4 | reportes={'markdown': 'C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\Iris_Species\\outputs\\reports\\eda_report.md', 'html': 'C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\Iris_Species\\outputs\\reports\\eda_report.html'}

@@ -1,0 +1,2 @@
+﻿column,n_unique,top_category,top_count,top_pct,least_frequent,rare_categories,rare_rows_pct,n_missing
+Species,3,Iris-setosa,50,33.3333,Iris-setosa (50); Iris-versicolor (50); Iris-virginica (50),0,0.0,0

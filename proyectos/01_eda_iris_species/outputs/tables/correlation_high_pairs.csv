@@ -1,0 +1,4 @@
+﻿column_a,column_b,correlation,abs_correlation
+PetalLengthCm,PetalWidthCm,0.9628,0.9628
+SepalLengthCm,PetalLengthCm,0.8718,0.8718
+SepalLengthCm,PetalWidthCm,0.818,0.818

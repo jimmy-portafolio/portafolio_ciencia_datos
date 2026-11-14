@@ -1,0 +1,7 @@
+﻿column,dtype,missing_count,missing_pct
+Id,int64,0,0.0
+PetalLengthCm,float64,0,0.0
+PetalWidthCm,float64,0,0.0
+SepalLengthCm,float64,0,0.0
+SepalWidthCm,float64,0,0.0
+Species,object,0,0.0

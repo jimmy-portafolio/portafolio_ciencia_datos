@@ -1,0 +1,7 @@
+﻿column,dtype,non_null,nulls,unique
+Id,int64,150,0,150
+SepalLengthCm,float64,150,0,35
+SepalWidthCm,float64,150,0,23
+PetalLengthCm,float64,150,0,43
+PetalWidthCm,float64,150,0,22
+Species,object,150,0,3

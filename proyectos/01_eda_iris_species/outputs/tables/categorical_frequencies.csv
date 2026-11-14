@@ -1,0 +1,4 @@
+﻿column,category,absolute_freq,relative_freq,relative_pct
+Species,Iris-setosa,50,0.3333,33.3333
+Species,Iris-versicolor,50,0.3333,33.3333
+Species,Iris-virginica,50,0.3333,33.3333

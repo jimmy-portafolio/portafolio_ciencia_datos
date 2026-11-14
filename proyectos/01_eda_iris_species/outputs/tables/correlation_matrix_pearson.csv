@@ -1,0 +1,5 @@
+﻿column,SepalLengthCm,SepalWidthCm,PetalLengthCm,PetalWidthCm
+SepalLengthCm,1.0,-0.1094,0.8718,0.818
+SepalWidthCm,-0.1094,1.0,-0.4205,-0.3565
+PetalLengthCm,0.8718,-0.4205,1.0,0.9628
+PetalWidthCm,0.818,-0.3565,0.9628,1.0

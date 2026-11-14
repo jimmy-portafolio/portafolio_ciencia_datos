@@ -1,0 +1,7 @@
+﻿column,unique
+Id,150
+SepalLengthCm,35
+SepalWidthCm,23
+PetalLengthCm,43
+PetalWidthCm,22
+Species,3
