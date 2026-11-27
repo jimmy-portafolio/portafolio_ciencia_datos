@@ -1,0 +1,33 @@
+{
+  "algorithm": "pca",
+  "params_used": {
+    "n_components": 3,
+    "svd_solver": "auto",
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "copy": true,
+    "whiten": false,
+    "tol": 0.0,
+    "iterated_power": "auto",
+    "n_oversamples": 10,
+    "power_iteration_normalizer": "auto"
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": true,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada (mismas columnas y escalado). Los componentes no se actualizan: si cambia la población conviene reajustar. inverse_transform reconstruye en el espacio preparado (escalado), no en unidades originales.",
+    "has_inverse_transform": true,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "n_components_effective": 3
+  },
+  "warnings": []
+}

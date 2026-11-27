@@ -1,0 +1,5 @@
+﻿algorithm,status,n_components,n_features_prepared,explained_variance_total,reconstruction_r2,trustworthiness,continuity,knn_preservation,kl_divergence,neighborhood_k,fit_seconds,peak_memory_mb,has_transform,has_inverse_transform,only_fit_transform,reusable,model_file,n_plots,reason
+pca,ajustado,3,4,0.910392,0.910392,0.976501,0.995679,0.577533,,10,0.0054,0.18,True,True,False,True,dimensionality_pca.joblib,6,
+tsne,ajustado,2,4,,,0.996446,0.993293,0.589133,0.352027,10,78.8645,33.32,False,False,True,False,,2,
+nmf,ajustado,3,4,,0.974557,0.989706,0.991851,0.6055,,10,0.1368,1.53,True,True,False,True,dimensionality_nmf.joblib,5,
+truncated_svd,ajustado,3,24,0.544204,0.543121,0.904386,0.975223,0.2696,,10,0.0265,1.53,True,True,False,True,dimensionality_truncated_svd.joblib,6,

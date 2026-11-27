@@ -1,0 +1,42 @@
+{
+  "algorithm": "elliptic_envelope",
+  "params_used": {
+    "contamination": 0.05,
+    "support_fraction": null,
+    "assume_centered": false,
+    "store_precision": true,
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {},
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": true,
+    "has_transform": false,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada. La elipse (centro y covarianza) no se actualiza. Solo matrices densas numéricas.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": true,
+    "detection_mode": "outlier_and_novelty"
+  },
+  "score": {
+    "name": "score_samples",
+    "direction": "lower_is_more_anomalous",
+    "threshold": -174046.36505230892,
+    "threshold_rule": "contamination=0.05: el umbral es el percentil 5 % de las puntuaciones del ajuste, así que se marca esa proporción de filas por construcción.",
+    "detection_mode": "outlier_and_novelty"
+  },
+  "results": {
+    "n_features": 4,
+    "n_rows": 5032,
+    "rows_per_feature": 1258.0,
+    "rank": 4,
+    "constant_columns": 0,
+    "condition_number": 4.854048086533341,
+    "contamination": 0.05,
+    "support_size": 3114
+  },
+  "warnings": []
+}

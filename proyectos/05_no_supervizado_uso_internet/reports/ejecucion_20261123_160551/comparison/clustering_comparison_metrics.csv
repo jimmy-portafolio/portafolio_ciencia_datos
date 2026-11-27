@@ -1,0 +1,4 @@
+﻿algoritmo,silhouette,davies_bouldin,calinski_harabasz,cost,aic,bic,cophenetic_correlation,espacio_evaluacion
+kmeans,0.2655237729629873,1.3876292017710574,1486.0561398303246,19327.506565848977,,,,matriz_preparada_euclidean
+kprototypes,0.5305478817474253,,,12334.140244761893,,,,disimilitud_kprototypes
+dbscan,0.0254661846662898,0.9488390411824655,29.589340659782945,,,,,matriz_preparada_euclidean

@@ -1,0 +1,5 @@
+﻿algorithm,status,has_transform,has_inverse_transform,only_fit_transform,reusable,model_file
+pca,ajustado,True,True,False,True,dimensionality_pca.joblib
+tsne,ajustado,False,False,True,False,
+nmf,ajustado,True,True,False,True,dimensionality_nmf.joblib
+truncated_svd,ajustado,True,True,False,True,dimensionality_truncated_svd.joblib

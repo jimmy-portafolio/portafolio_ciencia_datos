@@ -1,0 +1,401 @@
+id_cliente,genero,departamento,codigo_departamento,municipio,estado_civil,nivel_educativo,es_activo,tipo_producto,categoria_cliente,estado_transaccion
+5001,Femenino,Tarija,6,Yacuiba,Soltero/a,Secundaria,Sí,Producto_40,B,Cancelada
+5002,Femenino,Cochabamba,3,Quillacollo,Casado/a,Licenciatura,Sí,Producto_40,C,Completada
+5003,Masculino,La Paz,2,Achocalla,Casado/a,Técnico,Sí,Producto_02,A,Completada
+5004,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_01,C,Completada
+5005,Masculino,Cochabamba,3,Cochabamba,Divorciado/a,,Sí,Producto_02,C,Cancelada
+5006,Masculino,Beni,8,Riberalta,Soltero/a,Secundaria,Sí,Producto_02,C,Completada
+5007,Masculino,La Paz,2,La Paz,Soltero/a,Primaria,Sí,Producto_01,B,Devuelta
+5008,Femenino,Pando ,9,Cobija,Unión libre,Secundaria,Sí,Producto_02,B,Completada
+5009,Masculino,La Paz,2,Achocalla,Casado/a,,Sí,Producto_09,A,Cancelada
+5010,Femenino,Chuquisaca,1,Monteagudo,Soltero/a,Primaria,Sí,Producto_13,C,Completada
+5011,Masculino ,La Paz,2,Viacha,Casado/a,Licenciatura,Sí,Producto_04,A,Completada
+5012,Femenino,La Paz,2,El Alto,Casado/a,Primaria,Sí,Producto_06,B,Pendiente
+5013,Otro,Beni,8,Trinidad,Unión libre,Primaria,Sí,Producto_08,B,Pendiente
+5014,Masculino,Chuquisaca,1,Monteagudo,Casado/a,Licenciatura,Sí,Producto_01,B,Completada
+5015,Femenino,La Paz,2,El Alto,,Posgrado,Sí,Producto_02,C,Completada
+5016,Femenino,La Paz,2,La Paz,Soltero/a,Posgrado,Sí,Producto_06,A,Completada
+5017,Masculino,La Paz,2,Achocalla,Casado/a,Primaria,Sí,Producto_13,A,Completada
+5018,Femenino,La Paz,2,La Paz,Divorciado/a,Técnico,Sí,Producto_02,A,Completada
+5019,Femenino,Cochabamba,3,Quillacollo,Soltero/a,Posgrado,Sí,Producto_12,B,Pendiente
+5020,Masculino,La Paz,2,Viacha,,Secundaria,Sí,Producto_29,B,Completada
+5021,Femenino,Oruro,4,Caracollo,Unión libre,Secundaria,No,Producto_17,C,Completada
+5022,Masculino,LA PAZ,2,La Paz,Divorciado/a,Secundaria,No,Producto_01,B,Completada
+5023,Masculino,Oruro,4,Caracollo,Casado/a,Licenciatura,Sí,Producto_06,A,Completada
+5024,Masculino,Oruro,4,Caracollo,,Primaria,Sí,Producto_40,B,Pendiente
+5025,Masculino,La Paz,2,La Paz,Soltero/a,Secundaria,Sí,Producto_04,C,Devuelta
+5026,Femenino,Chuquisaca,1,Monteagudo,Casado/a,Secundaria,Sí,Producto_11,B,Pendiente
+5027,Masculino,Potosí,5,Potosí,Casado/a,Primaria,Sí,Producto_05,B,Completada
+5028,Masculino,cochabamba,3,Sacaba,Casado/a,Licenciatura,Sí,Producto_10,C,Completada
+5029,Femenino,Cochabamba,3,Sacaba,Soltero/a,Secundaria,Sí,Producto_11,B,Completada
+5030,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,No,Producto_03,B,Pendiente
+5031,Masculino,Atlantida,3,Quillacollo,Soltero/a,Licenciatura,No,Producto_03,C,Completada
+5032,Masculino,beni,8,Riberalta,Soltero/a,Secundaria,Sí,Producto_04,B,Completada
+5033,femenino,Cochabamba,3,Cochabamba,Divorciado/a,Licenciatura,No,Producto_02,A,Completada
+5034,Masculino,Santa Cruz ,7,Santa Cruz de la Sierra,Viudo/a,Secundaria,No,Producto_31,A,Completada
+5035,,Santa Cruz,7,Warnes,Soltero/a,Primaria,Sí,Producto_01,A,Devuelta
+5036,Masculino,La Paz,2,Viacha,Unión libre,Técnico,Sí,Producto_03,B,Pendiente
+5037,Masculino,Cochabamba,3,Sacaba,Casado/a,,Sí,Producto_01,B,Cancelada
+5038,Otro,Cochabamba,3,Cochabamba,Casado/a,Técnico,Sí,Producto_01,C,Completada
+5039,Masculino,La Paz,2,La Paz,Casado/a,Técnico,Sí,Producto_01,B,Completada
+5040,Femenino,LA PAZ,2,Achocalla,Casado/a,Primaria,Sí,Producto_01,C,Completada
+5041,Femenino,Santa Cruz ,7,Warnes,Unión libre,,Sí,Producto_04,B,Completada
+5042,Masculino,Santa Cruz,7,Montero,Casado/a,Posgrado,Sí,Producto_04,B,Completada
+5043,Femenino,La Paz,2,El Alto,Soltero/a,Secundaria,Sí,Producto_04,B,Completada
+5044,Masculino,Potosí,5,Uyuni,Casado/a,Técnico,Sí,Producto_11,B,Completada
+5045,Masculino,CHUQUISACA,1,Sucre,Soltero/a,Secundaria,Sí,Producto_06,B,Completada
+5046,Masculino,La Paz,2,La Paz,Casado/a,Secundaria,No,Producto_10,A,Completada
+5047,Masculino,Cochabamba,3,Quillacollo,Casado/a,Primaria,Sí,Producto_02,C,Completada
+5048,Femenino,Beni,8,Trinidad,Casado/a,Licenciatura,Sí,Producto_31,B,Completada
+5049,Otro,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_06,B,Completada
+5050,Masculino,Cochabamba,3,Quillacollo,Unión libre,Técnico,Sí,Producto_08,C,Completada
+5051,Masculino,La Paz,2,El Alto,Unión libre,Secundaria,Sí,Producto_01,C,Cancelada
+5052,Femenino,Chuquisaca,1,Monteagudo,Unión libre,Licenciatura,Sí,Producto_13,B,Completada
+5053,Femenino,Cochabamba,3,Cochabamba,,Secundaria,Sí,Producto_18,C,Completada
+5054,Masculino,La Paz,2,El Alto,Soltero/a,Primaria,Sí,Producto_04,A,Completada
+5055,Femenino,Cochabamba,3,Sacaba,Soltero/a,Secundaria,No,Producto_01,C,Completada
+5056,Femenino,BENI,8,Riberalta,Soltero/a,Licenciatura,Sí,Producto_01,A,Cancelada
+5057,Femenino,La Paz,2,La Paz,Soltero/a,Posgrado,Sí,Producto_03,C,Completada
+5058,Femenino,Cochabamba ,3,Cochabamba,Soltero/a,Técnico,Sí,Producto_10,B,Completada
+5059,Masculino,Oruro,4,Caracollo,,Primaria,Sí,Producto_07,C,Completada
+5060,Femenino,La Paz,2,El Alto,Unión libre,Secundaria,Sí,Producto_01,C,Pendiente
+5061,Femenino,Cochabamba,3,Quillacollo,Soltero/a,Posgrado,Sí,Producto_01,B,Completada
+5062,Femenino,SANTA CRUZ,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_05,B,Cancelada
+5063,Masculino,Potosí,5,Uyuni,Viudo/a,Técnico,Sí,Producto_01,B,Pendiente
+5064,Masculino,Tarija,6,Tarija,Soltero/a,Primaria,Sí,Producto_06,B,Completada
+5065,Masculino,Oruro,4,Oruro,,Secundaria,Sí,Producto_20,C,Completada
+5066,Masculino,La Paz,2,La Paz,Soltero/a,Secundaria,Sí,Producto_01,B,Completada
+5067,femenino,Chuquisaca,1,,Soltero/a,Técnico,Sí,Producto_04,C,Pendiente
+5068,Femenino,Santa Cruz,7,Warnes,Soltero/a,Secundaria,Sí,Producto_05,C,Completada
+5069,Masculino,COCHABAMBA,3,Sacaba,Casado/a,,Sí,Producto_26,B,Completada
+5070,Femenino,Cochabamba,3,Sacaba,,Licenciatura,Sí,Producto_35,C,Completada
+5071,Femenino,LA PAZ,2,El Alto,Casado/a,Técnico,Sí,Producto_01,A,Devuelta
+5072,Otro ,Beni,8,Trinidad,Casado/a,Primaria,Sí,Producto_02,C,Completada
+5073,Masculino,La Paz,2,La Paz,Casado/a,Licenciatura,Sí,Producto_02,B,Completada
+5074,Femenino,Santa Cruz,7,Warnes,Casado/a,Técnico,Sí,Producto_12,C,Completada
+5075,Femenino,Chuquisaca,1,Monteagudo,Divorciado/a,Secundaria,Sí,Producto_01,C,Cancelada
+5076,Femenino,La Paz,2,Achocalla,Soltero/a,Secundaria,Sí,Producto_13,B,Completada
+5077,Femenino,Santa Cruz,7,Montero,Soltero/a,Licenciatura,Sí,Producto_05,B,Cancelada
+5078,Masculino,COCHABAMBA,3,Cochabamba,Unión libre,Licenciatura,Sí,Producto_28,A,Completada
+5079,masculino,santa cruz,7,Warnes,Casado/a,,No,Producto_01,A,Pendiente
+5080,Femenino,La Paz,2,Achocalla,Casado/a,,Sí,Producto_01,B,Completada
+5081,Masculino,Santa Cruz,7,Warnes,Casado/a,Técnico,Sí,Producto_01,A,Pendiente
+5082,Masculino,Pando,9,,Divorciado/a,Licenciatura,Sí,Producto_39,B,Completada
+5083,Masculino,Cochabamba,3,Quillacollo,Soltero/a,Licenciatura,Sí,Producto_08,B,Pendiente
+5084,Masculino,Cochabamba,3,Sacaba,Casado/a,Licenciatura,Sí,Producto_07,B,Completada
+5085,Femenino,COCHABAMBA,3,Sacaba,Casado/a,Técnico,Sí,Producto_19,C,Cancelada
+5086,Femenino,Oruro,4,Caracollo,Soltero/a,Técnico,Sí,Producto_06,B,Pendiente
+5087,,La Paz,2,Achocalla,Unión libre,Técnico,Sí,Producto_04,C,Pendiente
+5088,Femenino,Cochabamba ,3,Quillacollo,Casado/a,Primaria,Sí,Producto_03,B,Completada
+5089,Femenino,Santa Cruz,7,Warnes,Casado/a,Licenciatura,No,Producto_28,B,Cancelada
+5090,Masculino,La Paz,2,El Alto,Casado/a,Técnico,Sí,Producto_03,C,Completada
+5091,Masculino,Atlantida,1,Monteagudo,Soltero/a,Licenciatura,Sí,Producto_30,B,Completada
+5092,Masculino,La Paz,2,La Paz,Casado/a,Técnico,Sí,Producto_23,B,Completada
+5093,Masculino,Santa Cruz,7,Warnes,Soltero/a,Secundaria,No,Producto_01,B,Completada
+5094,Femenino,Cochabamba ,3,Cochabamba,Soltero/a,Licenciatura,Sí,Producto_22,B,Completada
+5095,Femenino,Cochabamba,3,Quillacollo,Unión libre,,Sí,Producto_19,B,Pendiente
+5096,Masculino,La Paz,2,Achocalla,,Secundaria,Sí,Producto_02,C,Completada
+5097,Masculino,santa cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_06,A,Completada
+5098,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_08,A,Pendiente
+5099,Femenino,SANTA CRUZ,7,Santa Cruz de la Sierra,Soltero/a,Técnico,Sí,Producto_02,C,Pendiente
+5100,Femenino,Cochabamba,3,Quillacollo,Soltero/a,Posgrado,Sí,Producto_21,B,Completada
+5101,Masculino,Santa Cruz,7,Montero,,Técnico,Sí,Producto_07,C,Completada
+5102,Masculino,la paz,2,El Alto,Casado/a,Primaria,Sí,Producto_10,C,Completada
+5103,Femenino,Chuquisaca,1,Monteagudo,Casado/a,Primaria,Sí,Producto_15,B,Completada
+5104,Femenino,Cochabamba,3,Quillacollo,Divorciado/a,Primaria,No,Producto_02,A,Completada
+5105,Masculino,Tarija,6,Yacuiba,Soltero/a,Secundaria,Sí,Producto_05,C,Completada
+5106,Femenino,Chuquisaca ,1,Monteagudo,Casado/a,Licenciatura,Sí,Producto_02,A,Completada
+5107,Masculino,La Paz,2,El Alto,Casado/a,Técnico,Sí,Producto_01,B,Completada
+5108,Masculino,Cochabamba,3,Quillacollo,Soltero/a,Secundaria,Sí,Producto_38,C,Completada
+5109,Masculino,Santa Cruz,7,Montero,Casado/a,Secundaria,Sí,Producto_22,C,Pendiente
+5110,Femenino,Potosí,5,Potosí,Soltero/a,Técnico,Sí,Producto_17,B,Completada
+5111,Masculino,La Paz,2,Achocalla,Soltero/a,Secundaria,Sí,Producto_01,C,Completada
+5112,Masculino,La Paz,2,Achocalla,Casado/a,Licenciatura,Sí,Producto_01,B,Completada
+5113,Femenino,LA PAZ,2,El Alto,Divorciado/a,Primaria,Sí,Producto_01,C,Completada
+5114,Masculino,Tarija,6,Yacuiba,,Secundaria,No,Producto_11,A,Completada
+5115,Femenino,La Paz,2,Viacha,,Licenciatura,Sí,Producto_12,B,Completada
+5116,Femenino,Tarija,6,Tarija,Soltero/a,Secundaria,Sí,Producto_20,B,Completada
+5117,Masculino,Tarija ,6,Tarija,Casado/a,Licenciatura,Sí,Producto_02,B,Completada
+5118,Femenino,oruro,4,Oruro,Casado/a,Secundaria,Sí,Producto_07,B,Completada
+5119,Femenino,La Paz,2,Viacha,Divorciado/a,Secundaria,Sí,Producto_19,B,Completada
+5120,Femenino,Cochabamba,3,Cochabamba,Soltero/a,Licenciatura,Sí,Producto_02,C,Pendiente
+5121,Femenino,la paz,2,Achocalla,,Secundaria,Sí,Producto_29,A,Completada
+5122,Femenino,Santa Cruz,7,Montero,Casado/a,Primaria,Sí,Producto_04,B,Completada
+5123,Masculino,La Paz,2,La Paz,Soltero/a,Secundaria,No,Producto_27,A,Pendiente
+5124,Masculino,Pando,9,Cobija,Viudo/a,Secundaria,Sí,Producto_23,B,Completada
+5125,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Unión libre,Licenciatura,Sí,Producto_03,C,Completada
+5126,Masculino,LA PAZ,2,Achocalla,Soltero/a,Secundaria,Sí,Producto_20,B,Completada
+5127,Masculino,La Paz,2,El Alto,Viudo/a,Licenciatura,Sí,Producto_01,A,Pendiente
+5128,Femenino,La Paz,2,Achocalla,Casado/a,Primaria,Sí,Producto_10,C,Completada
+5129,Femenino,Potosí,5,Potosí,Soltero/a,Técnico,Sí,Producto_01,B,Completada
+5130,Masculino,Chuquisaca,1,Monteagudo,Casado/a,Técnico,Sí,Producto_11,B,Completada
+5131,Femenino,Santa Cruz,7,Warnes,Soltero/a,Licenciatura,Sí,Producto_04,B,Completada
+5132,Femenino,Potosí,5,Uyuni,Soltero/a,Primaria,No,Producto_01,A,Completada
+5133,Femenino,Pando,9,Cobija,Soltero/a,Licenciatura,Sí,Producto_01,B,Cancelada
+5134,Masculino,Santa Cruz,7,Montero,Soltero/a,Licenciatura,Sí,Producto_10,B,Completada
+5135,Femenino,Santa Cruz,7,Montero,Soltero/a,Licenciatura,Sí,Producto_01,C,Completada
+5136,Femenino,Cochabamba,3,Quillacollo,Soltero/a,,Sí,Producto_20,C,Completada
+5137,Femenino,Cochabamba,3,Cochabamba,Casado/a,Licenciatura,Sí,Producto_01,B,Completada
+5138,Masculino,Pando,9,Cobija,Casado/a,Secundaria,Sí,Producto_02,B,Completada
+5139,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Unión libre,Técnico,Sí,Producto_40,C,Completada
+5140,Femenino,La Paz,2,Achocalla,Soltero/a,Posgrado,Sí,Producto_18,B,Cancelada
+5141,Masculino,La Paz,2,La Paz,Soltero/a,,No,Producto_09,B,Completada
+5142,Otro,Cochabamba,3,Cochabamba,Divorciado/a,Técnico,Sí,Producto_01,B,Completada
+5143,Femenino,CHUQUISACA,1,Sucre,Casado/a,Técnico,Sí,Producto_13,A,Pendiente
+5144,MASCULINO,Santa Cruz,7,Warnes,Divorciado/a,Secundaria,Sí,Producto_02,B,Completada
+5145,Femenino,la paz,2,El Alto,Unión libre,Licenciatura,Sí,Producto_01,B,Completada
+5146,Masculino,Beni,8,Trinidad,Soltero/a,Técnico,Sí,Producto_37,A,Completada
+5147,Masculino,La Paz,2,Achocalla,Unión libre,Licenciatura,Sí,Producto_26,B,Cancelada
+5148,Masculino,Santa Cruz,7,Montero,Soltero/a,Licenciatura,Sí,Producto_36,C,Completada
+5149,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Posgrado,Sí,Producto_02,B,Cancelada
+5150,Masculino,La Paz,2,La Paz,,Secundaria,Sí,Producto_37,C,Completada
+5151,Femenino,Santa Cruz ,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_05,A,Completada
+5152,Otro,LA PAZ,2,Achocalla,Unión libre,Primaria,Sí,Producto_32,B,Devuelta
+5153,Femenino,La Paz,2,El Alto,Soltero/a,Licenciatura,Sí,Producto_06,B,Completada
+5154,Femenino,La Paz,2,El Alto,Soltero/a,Secundaria,Sí,Producto_36,C,Completada
+5155,Masculino,POTOSÍ,5,,Casado/a,Licenciatura,Sí,Producto_04,C,Completada
+5156,Masculino,La Paz,2,Achocalla,Soltero/a,Primaria,Sí,Producto_10,C,Pendiente
+5157,Otro,Santa Cruz,7,Warnes,Soltero/a,Técnico,Sí,Producto_01,B,Completada
+5158,,Tarija,6,Yacuiba,Viudo/a,Secundaria,No,Producto_10,C,Pendiente
+5159,Masculino,Pando,9,Cobija,Casado/a,Posgrado,No,Producto_21,A,Cancelada
+5160,Masculino,Potosí,5,Potosí,Soltero/a,Licenciatura,No,Producto_22,B,Completada
+5161,Femenino,Chuquisaca,1,Sucre,Casado/a,Primaria,No,Producto_36,A,Completada
+5162,Femenino,Tarija,6,Tarija,Casado/a,Secundaria,Sí,Producto_29,A,Completada
+5163,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Unión libre,Licenciatura,Sí,Producto_02,B,Cancelada
+5164,Masculino,Santa Cruz,7,Montero,Divorciado/a,Licenciatura,No,Producto_01,B,Completada
+5165,Masculino,Potosí,5,Potosí,Viudo/a,,No,Producto_31,A,Completada
+5166,Femenino,cochabamba,3,Quillacollo,Casado/a,Primaria,No,Producto_02,B,Completada
+5167,Femenino,La Paz ,2,El Alto,Soltero/a,Técnico,Sí,Producto_07,B,Completada
+5168,Masculino,Cochabamba,3,Quillacollo,Casado/a,Primaria,Sí,Producto_02,B,Completada
+5169,Femenino,Tarija,6,Tarija,Casado/a,Técnico,Sí,Producto_06,C,Completada
+5170,FEMENINO,La Paz,2,El Alto,Soltero/a,Primaria,Sí,Producto_01,B,Completada
+5171,Femenino,La Paz,2,Achocalla,Casado/a,Licenciatura,Sí,Producto_15,C,Completada
+5172,Masculino,Cochabamba,3,Quillacollo,Soltero/a,Primaria,Sí,Producto_11,C,Completada
+5173,Masculino,Santa Cruz,7,Warnes,Soltero/a,Secundaria,Sí,Producto_02,C,Completada
+5174,Masculino,LA PAZ,2,El Alto,Soltero/a,Técnico,No,Producto_02,B,Completada
+5175,Femenino,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_22,C,Completada
+5176,,Santa Cruz,7,Montero,Soltero/a,Secundaria,Sí,Producto_01,B,Completada
+5177,Femenino,cochabamba,3,Quillacollo,Unión libre,,Sí,Producto_05,A,Completada
+5178,Femenino,TARIJA,6,Tarija,Soltero/a,Secundaria,Sí,Producto_06,B,Completada
+5179,Femenino,Cochabamba,3,Sacaba,Viudo/a,Secundaria,Sí,Producto_01,A,Completada
+5180,femenino,Santa Cruz ,7,Santa Cruz de la Sierra,Viudo/a,Secundaria,Sí,Producto_03,B,Completada
+5181,Masculino,La Paz,2,Viacha,Casado/a,Técnico,No,Producto_28,B,Completada
+5182,Femenino,santa cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_14,B,Completada
+5183,Masculino,Potosí,5,Potosí,Divorciado/a,Técnico,Sí,Producto_09,A,Pendiente
+5184,Masculino,Atlantida,3,Sacaba,Divorciado/a,Licenciatura,No,Producto_01,C,Cancelada
+5185,masculino,Santa Cruz,7,Santa Cruz de la Sierra,Unión libre,Secundaria,Sí,Producto_03,C,Cancelada
+5186,Femenino,Tarija,6,Tarija,Casado/a,Secundaria,Sí,Producto_25,B,Completada
+5187,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_06,C,Completada
+5188,MASCULINO,Tarija,6,Tarija,Casado/a,Primaria,No,Producto_09,A,Completada
+5189,Masculino,Santa Cruz,7,Montero,Casado/a,Técnico,Sí,Producto_02,B,Completada
+5190,Masculino,Tarija,6,Yacuiba,Casado/a,Licenciatura,Sí,Producto_01,B,Completada
+5191,Masculino,Santa Cruz,7,Warnes,Soltero/a,Licenciatura,No,Producto_01,C,Completada
+5192,Masculino,Pando,9,Cobija,Unión libre,Técnico,Sí,Producto_01,A,Completada
+5193,Femenino,Santa Cruz ,7,Warnes,,Primaria,Sí,Producto_01,B,Completada
+5194,Femenino,La Paz,2,El Alto,Soltero/a,Técnico,Sí,Producto_04,C,Completada
+5195,Masculino,Santa Cruz,7,Montero,Unión libre,Primaria,Sí,Producto_07,B,Completada
+5196,Femenino,Santa Cruz,7,Warnes,Casado/a,Secundaria,Sí,Producto_09,B,Completada
+5197,Otro,SANTA CRUZ,7,Montero,Casado/a,Secundaria,Sí,Producto_01,B,Pendiente
+5198,Femenino,Tarija,6,Tarija,Divorciado/a,Primaria,Sí,Producto_02,C,Pendiente
+5199,Otro,Santa Cruz,7,Montero,Unión libre,Secundaria,No,Producto_04,C,Completada
+5200,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_18,B,Cancelada
+5201,Femenino,La Paz,2,Achocalla,,Secundaria,Sí,Producto_01,C,Completada
+5202,Masculino,Oruro,4,Caracollo,Divorciado/a,Secundaria,Sí,Producto_02,C,Completada
+5203,Femenino,Cochabamba,3,Quillacollo,Casado/a,Licenciatura,Sí,Producto_01,B,Completada
+5204,Masculino,Santa Cruz,7,Warnes,Soltero/a,Técnico,Sí,Producto_04,A,Completada
+5205,Masculino,SANTA CRUZ,7,Montero,Soltero/a,Secundaria,Sí,Producto_01,C,Completada
+5206,Masculino ,Oruro,4,Oruro,Casado/a,Secundaria,Sí,Producto_11,B,Pendiente
+5207,Femenino,Potosí,5,Uyuni,Casado/a,Secundaria,Sí,Producto_04,C,Completada
+5208,Masculino,La Paz,2,Viacha,Casado/a,Licenciatura,Sí,Producto_26,C,Pendiente
+5209,Femenino,Cochabamba,3,Quillacollo,Soltero/a,Secundaria,Sí,Producto_14,A,Pendiente
+5210,Masculino,La Paz,2,,Soltero/a,Licenciatura,Sí,Producto_05,A,Pendiente
+5211,Masculino,La Paz,2,Achocalla,Soltero/a,Técnico,Sí,Producto_04,B,Completada
+5212,Femenino,La Paz,2,Achocalla,Soltero/a,Licenciatura,Sí,Producto_02,C,Pendiente
+5213,Femenino,Cochabamba,3,Cochabamba,Unión libre,Técnico,Sí,Producto_30,B,Completada
+5214,Femenino,Cochabamba,3,Sacaba,Soltero/a,Primaria,Sí,Producto_07,B,Completada
+5215,Femenino,Cochabamba,3,Cochabamba,Soltero/a,Primaria,Sí,Producto_03,C,Completada
+5216,Masculino,Potosí,5,Uyuni,Casado/a,Secundaria,Sí,Producto_01,B,Devuelta
+5217,Masculino,Beni,8,Riberalta,Soltero/a,Secundaria,Sí,Producto_09,B,Pendiente
+5218,Femenino,Tarija,6,Yacuiba,Soltero/a,Primaria,Sí,Producto_29,C,Completada
+5219,Femenino,La Paz,2,El Alto,Unión libre,Licenciatura,Sí,Producto_02,C,Completada
+5220,Femenino,Tarija,6,Yacuiba,,Primaria,Sí,Producto_06,C,Completada
+5221,Otro,Tarija ,6,Tarija,,Secundaria,No,Producto_17,C,Pendiente
+5222,Femenino,La Paz,2,Viacha,,Licenciatura,Sí,Producto_22,B,Completada
+5223,Masculino,Cochabamba,3,Sacaba,Casado/a,Secundaria,Sí,Producto_23,A,Completada
+5224,Femenino,Tarija,6,Yacuiba,Casado/a,Licenciatura,No,Producto_01,C,Completada
+5225,Masculino,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_02,B,Devuelta
+5226,Femenino,La Paz,2,,,Posgrado,Sí,Producto_15,B,Pendiente
+5227,Otro,La Paz,2,,Casado/a,Primaria,Sí,Producto_09,C,Completada
+5228,Masculino,POTOSÍ,5,Uyuni,Soltero/a,Técnico,Sí,Producto_14,C,Completada
+5229,Masculino,Santa Cruz,7,Warnes,Soltero/a,Primaria,Sí,Producto_02,B,Completada
+5230,Masculino,La Paz,2,La Paz,Soltero/a,Técnico,Sí,Producto_12,C,Completada
+5231,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_06,B,Completada
+5232,Masculino,Cochabamba,3,Cochabamba,Casado/a,Técnico,Sí,Producto_17,B,Completada
+5233,,La Paz ,2,Achocalla,Divorciado/a,Primaria,Sí,Producto_08,C,Completada
+5234,Femenino,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_06,B,Completada
+5235,Masculino,Santa Cruz,7,Montero,Casado/a,Secundaria,Sí,Producto_02,B,Completada
+5236,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_02,C,Completada
+5237,Masculino,Potosí,5,Uyuni,Casado/a,Secundaria,Sí,Producto_16,B,Completada
+5238,Masculino,Pando,9,Cobija,Soltero/a,Licenciatura,Sí,Producto_01,B,Completada
+5239,Masculino,Cochabamba,3,Sacaba,Soltero/a,Secundaria,Sí,Producto_01,B,Completada
+5240,Femenino,Cochabamba,3,Sacaba,Soltero/a,Secundaria,Sí,Producto_01,B,Completada
+5241,Femenino,Santa Cruz,7,Warnes,Viudo/a,Técnico,Sí,Producto_01,C,Completada
+5242,,La Paz,2,La Paz,,,Sí,Producto_15,A,Completada
+5243,Masculino,LA PAZ,2,Achocalla,Casado/a,Licenciatura,Sí,Producto_11,B,Completada
+5244,Masculino,Cochabamba,3,Sacaba,Casado/a,Primaria,Sí,Producto_17,C,Completada
+5245,Masculino,TARIJA,6,Yacuiba,Soltero/a,Secundaria,No,Producto_01,B,Completada
+5246,Femenino,La Paz,2,El Alto,Soltero/a,Técnico,Sí,Producto_02,B,Completada
+5247,Femenino,cochabamba,3,Cochabamba,Casado/a,,Sí,Producto_38,C,Completada
+5248,Masculino,potosí,5,Potosí,Casado/a,Secundaria,Sí,Producto_32,B,Completada
+5249,Masculino,Tarija,6,Tarija,Casado/a,Licenciatura,No,Producto_03,C,Devuelta
+5250,Masculino,Santa Cruz,7,Warnes,Viudo/a,Licenciatura,Sí,Producto_05,C,Completada
+5251,Masculino,Cochabamba ,3,Cochabamba,Casado/a,Técnico,Sí,Producto_05,B,Cancelada
+5252,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_01,B,Completada
+5253,Femenino,La Paz,2,Viacha,Viudo/a,Secundaria,Sí,Producto_38,B,Completada
+5254,Femenino,La Paz,2,La Paz,Soltero/a,Técnico,No,Producto_01,B,Cancelada
+5255,Masculino,Santa Cruz,7,Montero,Soltero/a,Secundaria,Sí,Producto_02,B,Completada
+5256,Femenino,Santa Cruz,7,Warnes,Divorciado/a,,Sí,Producto_02,B,Completada
+5257,Masculino,Santa Cruz,7,Montero,Soltero/a,Técnico,Sí,Producto_22,C,Completada
+5258,Masculino,Potosí ,5,Uyuni,Casado/a,Secundaria,Sí,Producto_01,A,Completada
+5259,Masculino,cochabamba,3,Cochabamba,Soltero/a,Primaria,Sí,Producto_18,C,Completada
+5260,Femenino,POTOSÍ,5,Potosí,,Secundaria,Sí,Producto_01,B,Completada
+5261,Masculino,santa cruz,7,,Casado/a,Técnico,No,Producto_05,B,Completada
+5262,Masculino,Potosí,5,Potosí,Soltero/a,Primaria,Sí,Producto_01,B,Completada
+5263,Masculino,La Paz,2,Achocalla,Casado/a,Licenciatura,Sí,Producto_03,B,Completada
+5264,Masculino,Santa Cruz,7,Warnes,Viudo/a,Secundaria,Sí,Producto_11,B,Devuelta
+5265,Masculino ,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,No,Producto_02,A,Pendiente
+5266,Masculino,Santa Cruz,7,Montero,Casado/a,Secundaria,Sí,Producto_05,C,Completada
+5267,Masculino,Cochabamba,3,Sacaba,Soltero/a,,Sí,Producto_10,A,Cancelada
+5268,Masculino,beni,8,Riberalta,Casado/a,Licenciatura,Sí,Producto_27,A,Completada
+5269,Masculino,Tarija,6,Tarija,Soltero/a,Técnico,No,Producto_01,B,Completada
+5270,Femenino,Chuquisaca,1,Sucre,Casado/a,Técnico,No,Producto_30,B,Completada
+5271,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_01,B,Cancelada
+5272,Masculino,Cochabamba,3,Quillacollo,Casado/a,,No,Producto_02,B,Completada
+5273,Masculino,Tarija,6,Yacuiba,Casado/a,Licenciatura,Sí,Producto_03,B,Completada
+5274,Masculino,Cochabamba,3,Cochabamba,Divorciado/a,Secundaria,No,Producto_07,B,Completada
+5275,Otro ,Chuquisaca,1,Monteagudo,Casado/a,Técnico,Sí,Producto_04,C,Cancelada
+5276,MASCULINO,Cochabamba,3,Quillacollo,Casado/a,Técnico,Sí,Producto_02,B,Completada
+5277,Femenino,La Paz,2,Achocalla,Casado/a,Secundaria,Sí,Producto_34,B,Completada
+5278,Femenino,La Paz,2,Viacha,Casado/a,Licenciatura,Sí,Producto_15,B,Completada
+5279,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_02,C,Completada
+5280,Masculino,Santa Cruz,7,Montero,Soltero/a,Técnico,Sí,Producto_06,A,Completada
+5281,Masculino,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_10,B,Completada
+5282,Femenino,COCHABAMBA,3,Quillacollo,Divorciado/a,Secundaria,Sí,Producto_06,C,Completada
+5283,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_01,B,Completada
+5284,Masculino,Santa Cruz,7,Warnes,Casado/a,Secundaria,Sí,Producto_04,B,Completada
+5285,Femenino,Cochabamba,3,Quillacollo,Casado/a,Secundaria,Sí,Producto_07,A,Completada
+5286,MASCULINO,La Paz,2,Viacha,Casado/a,Licenciatura,Sí,Producto_01,A,Completada
+5287,Masculino,la paz,2,Achocalla,Casado/a,Secundaria,Sí,Producto_12,C,Completada
+5288,Otro,Cochabamba,3,Cochabamba,Casado/a,Técnico,Sí,Producto_14,C,Completada
+5289,Masculino,Santa Cruz,7,Warnes,Unión libre,Licenciatura,No,Producto_20,C,Completada
+5290,Femenino,Cochabamba,3,Cochabamba,Casado/a,Secundaria,No,Producto_37,C,Completada
+5291,Femenino,Tarija,6,Tarija,Soltero/a,Licenciatura,Sí,Producto_01,B,Devuelta
+5292,Masculino,Beni,8,Trinidad,Casado/a,Secundaria,Sí,Producto_01,B,Completada
+5293,Femenino,Potosí,5,Potosí,Casado/a,Técnico,Sí,Producto_02,B,Pendiente
+5294,Femenino,Oruro,4,Caracollo,Soltero/a,Técnico,No,Producto_07,B,Completada
+5295,Masculino,Santa Cruz,7,Warnes,Soltero/a,Secundaria,Sí,Producto_06,C,Completada
+5296,Masculino,La Paz,2,Achocalla,Casado/a,Técnico,No,Producto_01,B,Cancelada
+5297,Masculino,santa cruz,7,Santa Cruz de la Sierra,Soltero/a,Secundaria,Sí,Producto_12,B,Pendiente
+5298,Femenino,La Paz,2,La Paz,Divorciado/a,Secundaria,Sí,Producto_01,C,Pendiente
+5299,Femenino,Santa Cruz,7,Montero,Soltero/a,Secundaria,Sí,Producto_01,B,Cancelada
+5300,Masculino,La Paz,2,El Alto,Casado/a,Primaria,Sí,Producto_03,C,Completada
+5301,Femenino,Chuquisaca,1,Sucre,Soltero/a,Licenciatura,Sí,Producto_34,B,Completada
+5302,Masculino,Cochabamba,3,Sacaba,Casado/a,Secundaria,Sí,Producto_01,A,Completada
+5303,Masculino,Potosí,5,Potosí,Casado/a,Técnico,Sí,Producto_06,C,Completada
+5304,Femenino,Cochabamba,3,Sacaba,Soltero/a,Primaria,No,Producto_07,B,Completada
+5305,Masculino,COCHABAMBA,3,,Soltero/a,Secundaria,Sí,Producto_01,A,Pendiente
+5306,Femenino,Cochabamba,3,Cochabamba,Soltero/a,Secundaria,Sí,Producto_34,B,Completada
+5307,Masculino,Cochabamba,3,Cochabamba,Casado/a,Técnico,Sí,Producto_04,B,Completada
+5308,Femenino,La Paz,2,La Paz,Unión libre,Licenciatura,Sí,Producto_01,B,Cancelada
+5309,Femenino,Santa Cruz,7,Warnes,Soltero/a,Licenciatura,Sí,Producto_06,B,Completada
+5310,Otro,La Paz ,2,Achocalla,Soltero/a,Licenciatura,No,Producto_01,B,Cancelada
+5311,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_01,B,Completada
+5312,Femenino,LA PAZ,2,Achocalla,Unión libre,,Sí,Producto_05,A,Completada
+5313,Femenino,Santa Cruz,7,Warnes,Soltero/a,Secundaria,Sí,Producto_09,A,Cancelada
+5314,Masculino,potosí,5,Uyuni,Casado/a,Primaria,Sí,Producto_01,C,Completada
+5315,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,,,Sí,Producto_01,B,Completada
+5316,Masculino,Santa Cruz,7,Montero,Unión libre,Licenciatura,Sí,Producto_07,B,Pendiente
+5317,Femenino,Potosí,5,Potosí,Unión libre,Técnico,No,Producto_12,B,Pendiente
+5318,Masculino,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_31,A,Completada
+5319,Femenino,Oruro,4,Caracollo,Casado/a,Secundaria,Sí,Producto_10,B,Cancelada
+5320,Masculino,La Paz,2,El Alto,Casado/a,Licenciatura,Sí,Producto_09,C,Completada
+5321,Femenino,La Paz,2,El Alto,Divorciado/a,Secundaria,Sí,Producto_01,C,Cancelada
+5322,Femenino,La Paz,2,La Paz,Casado/a,Secundaria,Sí,Producto_01,B,Completada
+5323,Masculino,Santa Cruz,7,Montero,Soltero/a,Técnico,Sí,Producto_25,A,Completada
+5324,Masculino,Potosí,5,Uyuni,Soltero/a,Secundaria,No,Producto_05,C,Completada
+5325,Masculino,SANTA CRUZ,7,Warnes,Unión libre,Primaria,Sí,Producto_07,B,Pendiente
+5326,Femenino,Santa Cruz,7,Montero,Casado/a,Secundaria,Sí,Producto_08,C,Completada
+5327,MASCULINO,santa cruz,7,Santa Cruz de la Sierra,Soltero/a,Primaria,Sí,Producto_15,B,Completada
+5328,Femenino,la paz,2,El Alto,Casado/a,Primaria,Sí,Producto_22,B,Cancelada
+5329,Femenino,Santa Cruz,7,Warnes,Casado/a,Técnico,Sí,Producto_03,A,Completada
+5330,Masculino,oruro,4,Oruro,Casado/a,Secundaria,No,Producto_01,B,Devuelta
+5331,Femenino,COCHABAMBA,3,Cochabamba,Casado/a,Licenciatura,Sí,Producto_02,B,Completada
+5332,Masculino,La Paz,2,Achocalla,Unión libre,Licenciatura,No,Producto_01,B,Cancelada
+5333,Femenino,Cochabamba,3,Quillacollo,Soltero/a,Técnico,Sí,Producto_02,C,Cancelada
+5334,Masculino,Cochabamba,3,Sacaba,Casado/a,Licenciatura,Sí,Producto_02,A,Completada
+5335,Masculino,Santa Cruz,7,Montero,Casado/a,Primaria,No,Producto_02,B,Pendiente
+5336,Masculino,Chuquisaca,1,Sucre,Casado/a,Licenciatura,Sí,Producto_29,B,Completada
+5337,Femenino,LA PAZ,2,Achocalla,Soltero/a,Licenciatura,No,Producto_05,B,Cancelada
+5338,Femenino,Pando,9,Cobija,Unión libre,Técnico,No,Producto_04,C,Completada
+5339,Masculino,Cochabamba,3,Sacaba,Casado/a,Secundaria,Sí,Producto_18,A,Completada
+5340,Otro,La Paz,2,La Paz,Casado/a,Secundaria,No,Producto_01,A,Completada
+5341,Femenino,Pando,9,Cobija,Divorciado/a,Licenciatura,Sí,Producto_10,A,Completada
+5342,Femenino,cochabamba,3,Cochabamba,Soltero/a,Secundaria,Sí,Producto_16,C,Completada
+5343,Masculino,LA PAZ,2,,Unión libre,Primaria,Sí,Producto_03,A,Completada
+5344,Masculino,Tarija ,6,Tarija,,Licenciatura,Sí,Producto_34,B,Completada
+5345,Masculino,LA PAZ,2,Achocalla,Divorciado/a,Técnico,Sí,Producto_03,B,Cancelada
+5346,Masculino,La Paz ,2,El Alto,Casado/a,,Sí,Producto_01,B,Cancelada
+5347,Otro,Cochabamba,3,Sacaba,Casado/a,Primaria,No,Producto_14,B,Pendiente
+5348,Masculino,Potosí,5,Potosí,Soltero/a,Técnico,No,Producto_29,A,Completada
+5349,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_01,B,Completada
+5350,Femenino,Santa Cruz,7,Warnes,Viudo/a,Secundaria,Sí,Producto_01,B,Completada
+5351,FEMENINO,La Paz ,2,La Paz,Soltero/a,Licenciatura,Sí,Producto_14,A,Completada
+5352,Femenino,La Paz,2,Viacha,Casado/a,Licenciatura,Sí,Producto_01,C,Completada
+5353,Masculino,Beni,8,Trinidad,Soltero/a,Primaria,Sí,Producto_03,B,Pendiente
+5354,Otro,Santa Cruz,7,Montero,Casado/a,Licenciatura,Sí,Producto_33,B,Completada
+5355,Femenino,La Paz,2,Achocalla,Casado/a,Secundaria,Sí,Producto_02,B,Completada
+5356,Masculino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,Sí,Producto_01,A,Pendiente
+5357,Femenino,Cochabamba,3,Quillacollo,Casado/a,Secundaria,No,Producto_30,B,Completada
+5358,Femenino,Potosí,5,Potosí,Casado/a,Técnico,Sí,Producto_01,C,Completada
+5359,Masculino,Cochabamba,3,Cochabamba,Casado/a,Licenciatura,Sí,Producto_03,B,Pendiente
+5360,Masculino,Santa Cruz,7,Warnes,Soltero/a,Licenciatura,No,Producto_08,C,Completada
+5361,Masculino,Santa Cruz,7,Warnes,Casado/a,Secundaria,Sí,Producto_33,B,Completada
+5362,Femenino,LA PAZ,2,Viacha,Soltero/a,Secundaria,Sí,Producto_15,C,Completada
+5363,Femenino,SANTA CRUZ,7,Montero,Casado/a,Licenciatura,Sí,Producto_13,C,Completada
+5364,Masculino,La Paz,2,El Alto,Casado/a,,Sí,Producto_22,B,Completada
+5365,Masculino,La Paz,2,Achocalla,Soltero/a,Secundaria,Sí,Producto_03,B,Cancelada
+5366,Femenino,La Paz,2,La Paz,Divorciado/a,Técnico,Sí,Producto_03,B,Pendiente
+5367,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Casado/a,Secundaria,No,Producto_09,C,Devuelta
+5368,Masculino,Santa Cruz,7,Warnes,Divorciado/a,Técnico,Sí,Producto_01,B,Completada
+5369,Masculino,ORURO,4,Caracollo,Unión libre,Secundaria,Sí,Producto_08,C,Completada
+5370,Masculino,Chuquisaca,1,Monteagudo,Casado/a,Secundaria,Sí,Producto_02,B,Completada
+5371,,TARIJA,6,Tarija,Casado/a,,Sí,Producto_17,B,Completada
+5372,Femenino,Cochabamba,3,Sacaba,Casado/a,Secundaria,Sí,Producto_05,B,Pendiente
+5373,Femenino,Cochabamba,3,Cochabamba,Casado/a,Secundaria,Sí,Producto_24,C,Completada
+5374,Masculino,Oruro,4,Oruro,Divorciado/a,Posgrado,Sí,Producto_24,A,Completada
+5375,Femenino,Santa Cruz,7,Santa Cruz de la Sierra,Soltero/a,Licenciatura,Sí,Producto_03,C,Completada
+5376,Masculino,Oruro ,4,Oruro,Unión libre,Licenciatura,Sí,Producto_06,B,Pendiente
+5377,Femenino,Potosí,5,Potosí,Viudo/a,Licenciatura,Sí,Producto_18,C,Devuelta
+5378,Otro,POTOSÍ,5,Uyuni,Casado/a,Licenciatura,No,Producto_04,B,Completada
+5379,masculino,La Paz,2,Viacha,Casado/a,Primaria,Sí,Producto_01,C,Pendiente
+5380,Femenino,La Paz,2,Viacha,Divorciado/a,Secundaria,Sí,Producto_23,B,Completada
+5381,Otro,Tarija,6,Tarija,Casado/a,Posgrado,Sí,Producto_01,B,Completada
+5382,Masculino,BENI,8,Trinidad,Casado/a,Secundaria,Sí,Producto_18,B,Completada
+5383,Femenino,La Paz,2,La Paz,Casado/a,Técnico,Sí,Producto_07,C,Completada
+5384,Masculino,La Paz,2,El Alto,Casado/a,Técnico,Sí,Producto_09,C,Completada
+5385,Femenino,Cochabamba,3,Quillacollo,Casado/a,Secundaria,Sí,Producto_03,C,Completada
+5386,Femenino,Cochabamba ,3,Quillacollo,Soltero/a,Licenciatura,Sí,Producto_07,B,Completada
+5387,Masculino,Tarija,6,Yacuiba,Viudo/a,Secundaria,No,Producto_07,A,Completada
+5388,Masculino,Cochabamba,3,Quillacollo,Casado/a,Licenciatura,No,Producto_12,B,Completada
+5389,Masculino ,Potosí,5,Potosí,Viudo/a,Secundaria,Sí,Producto_03,C,Completada
+5390,Femenino,Santa Cruz ,7,Montero,Unión libre,Primaria,Sí,Producto_40,C,Pendiente
+5391,Femenino,Chuquisaca,1,Sucre,Casado/a,Técnico,Sí,Producto_01,C,Completada
+5392,Femenino,Chuquisaca,1,Monteagudo,Unión libre,Secundaria,Sí,Producto_01,B,Pendiente
+5393,Masculino,Chuquisaca,1,Monteagudo,Casado/a,Secundaria,Sí,Producto_01,C,Completada
+5394,Femenino ,Cochabamba ,3,Cochabamba,Soltero/a,Licenciatura,No,Producto_03,B,Completada
+5395,Masculino,Oruro,4,Caracollo,Soltero/a,Secundaria,Sí,Producto_04,B,Completada
+5396,Femenino,Santa Cruz,7,Montero,Unión libre,,Sí,Producto_09,C,Completada
+5397,Masculino,Chuquisaca,1,Monteagudo,Divorciado/a,Licenciatura,Sí,Producto_31,B,Completada
+5398,Femenino,Chuquisaca,1,,Casado/a,Licenciatura,Sí,Producto_02,B,Completada
+5399,Masculino,pando,9,Cobija,Viudo/a,Primaria,Sí,Producto_39,B,Completada
+5400,Masculino,Oruro,4,Caracollo,,Secundaria,Sí,Producto_26,A,Completada

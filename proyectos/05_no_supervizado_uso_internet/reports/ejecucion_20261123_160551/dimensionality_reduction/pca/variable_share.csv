@@ -1,0 +1,13 @@
+﻿component,variable,share,n_features,signed_loading_sum
+1,q038_paga_mes_promedio_servicio_internet,0.14329009905611492,1,0.37853678692580855
+1,q039_megas_consume_promedio_cantidad,0.08927570983012642,1,0.2987904112084698
+1,q043_promedio_dias_semana_utiliza_internet,0.3894042952589715,1,0.6240226720712732
+1,q102_promedio_dias_semana_utiliza_redes,0.37802989585478713,1,0.6148413582825958
+2,q038_paga_mes_promedio_servicio_internet,0.34454594653917026,1,0.5869803629928095
+2,q039_megas_consume_promedio_cantidad,0.4277477044361494,1,0.6540242384163981
+2,q043_promedio_dias_semana_utiliza_internet,0.10533038544326413,1,-0.3245464303351127
+2,q102_promedio_dias_semana_utiliza_redes,0.12237596358141618,1,-0.34982276023926206
+3,q038_paga_mes_promedio_servicio_internet,0.512103565622265,1,0.7156141178192792
+3,q039_megas_consume_promedio_cantidad,0.48183799394942856,1,-0.6941455135268316
+3,q043_promedio_dias_semana_utiliza_internet,0.005120742844320678,1,-0.07155936587422139
+3,q102_promedio_dias_semana_utiliza_redes,0.0009376975839855627,1,-0.030621848147777807

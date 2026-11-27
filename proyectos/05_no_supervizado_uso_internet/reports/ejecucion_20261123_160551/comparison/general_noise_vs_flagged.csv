@@ -1,0 +1,5 @@
+clustering_algorithm,detector,n_noise,n_flagged,n_both,jaccard
+dbscan,isolation_forest,377,252,165,0.3556
+dbscan,local_outlier_factor,377,1004,73,0.0558
+dbscan,one_class_svm,377,257,156,0.3264
+dbscan,elliptic_envelope,377,252,100,0.189

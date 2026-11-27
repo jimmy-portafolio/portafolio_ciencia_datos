@@ -1,0 +1,47 @@
+{
+  "algorithm": "local_outlier_factor",
+  "params_used": {
+    "n_neighbors": 20,
+    "algorithm": "auto",
+    "leaf_size": 30,
+    "metric": "minkowski",
+    "p": 2,
+    "contamination": "auto",
+    "novelty": false
+  },
+  "params_library_defaults_not_set": {
+    "metric_params": null,
+    "n_jobs": null
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": false,
+    "only_fit_predict": true,
+    "needs_refit": true,
+    "reusable": false,
+    "limitations": "Con novelty=false solo existe fit_predict: sirve para detectar atípicos en los datos con que se ajusta. No puntúa observaciones nuevas; para eso hay que usar novelty=true o volver a ejecutar con todos los datos (las puntuaciones cambian). No se guarda como modelo.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": "outlier_detection"
+  },
+  "score": {
+    "name": "negative_outlier_factor_",
+    "direction": "lower_is_more_anomalous",
+    "threshold": -1.5,
+    "threshold_rule": "contamination=\"auto\": umbral fijo offset_ = −1,5 (LOF > 1,5 se marca); la proporción depende de los datos.",
+    "detection_mode": "outlier_detection"
+  },
+  "results": {
+    "novelty": false,
+    "n_neighbors_effective": 20,
+    "contamination": "auto",
+    "lof_min": 0.9131435029814291,
+    "lof_max": 14342486494.352106
+  },
+  "warnings": [
+    "UserWarning: Duplicate values are leading to incorrect results. Increase the number of neighbors for more accurate results.",
+    "Se incluyeron categóricas codificadas en LOF: las columnas 0/1 aportan distancia y su peso depende de la codificación; interpreta con cuidado."
+  ]
+}

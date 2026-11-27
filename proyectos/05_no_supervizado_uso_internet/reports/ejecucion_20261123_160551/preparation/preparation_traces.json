@@ -1,0 +1,1192 @@
+{
+  "kmeans": {
+    "algorithm": "kmeans",
+    "display_name": "K-means",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "kmeans",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "One-Hot puede generar muchas dimensiones y alterar las distancias."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "kprototypes": {
+    "algorithm": "kprototypes",
+    "display_name": "K-Prototypes",
+    "representation": "mixed",
+    "profile": {
+      "algorithm": "kprototypes",
+      "representation": "mixed",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "original",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": false,
+      "requires_non_negative": false,
+      "sources": {
+        "representation": "builtin",
+        "categorical_encoding": "builtin",
+        "ordinal_treatment": "builtin",
+        "supports_sparse": "builtin",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Conserva las categóricas originales; requiere índices categóricos y gamma."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "categorical": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 14,
+    "n_categories_per_column": {
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "categorical_indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "encoding": {
+      "categorical": "original (sin codificar)",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "output": "mixed_object_array",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "kmodes": "0.12.2"
+    },
+    "gamma": {
+      "value": 0.5,
+      "source": "estimated",
+      "formula": "0.5 * media(desviacion_estandar de las numericas escaladas)"
+    }
+  },
+  "dbscan": {
+    "algorithm": "dbscan",
+    "display_name": "DBSCAN",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "dbscan",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Sensible a la escala, la densidad y la dimensionalidad."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "pca": {
+    "algorithm": "pca",
+    "display_name": "PCA",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "pca",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": false,
+      "include_ordinal": false,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "include_categorical": "builtin",
+        "include_ordinal": "builtin",
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "PCA centra los datos internamente. No es un método especializado para datos categóricos mixtos."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": []
+    },
+    "columns_excluded_for_algorithm": [
+      {
+        "column": "q050_recabar_informacion_requisitos_formularios_tramites",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q054_realizar_tramites_completamente_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q069_realizado_curso_diplomado_maestria_internet",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q077_realizado_compra_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q086_vez_vendido_algo_ofertandolo_internet",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q095_consulta_movimientos_saldos_cuenta_banco",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q096_transferencia_cuentas_bancarias",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q097_pagos_servicios_productos_traves_cuenta",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q099_utiliza_redes_sociales_internet",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q125_utiliza_correo_electronico",
+        "role": "categorical",
+        "reason": "El perfil de PCA no usa variables categóricas (include_categorical: false)."
+      }
+    ],
+    "n_original_columns": 4,
+    "n_resulting_columns": 4,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1
+    },
+    "encoding": {
+      "nominal": null,
+      "ordinal": null,
+      "handle_unknown": null
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "dense",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "tsne": {
+    "algorithm": "tsne",
+    "display_name": "t-SNE",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "tsne",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": false,
+      "include_ordinal": false,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "include_categorical": "builtin",
+        "include_ordinal": "builtin",
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Pensado para visualización; no transforma registros nuevos."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": []
+    },
+    "columns_excluded_for_algorithm": [
+      {
+        "column": "q050_recabar_informacion_requisitos_formularios_tramites",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q054_realizar_tramites_completamente_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q069_realizado_curso_diplomado_maestria_internet",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q077_realizado_compra_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q086_vez_vendido_algo_ofertandolo_internet",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q095_consulta_movimientos_saldos_cuenta_banco",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q096_transferencia_cuentas_bancarias",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q097_pagos_servicios_productos_traves_cuenta",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q099_utiliza_redes_sociales_internet",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q125_utiliza_correo_electronico",
+        "role": "categorical",
+        "reason": "El perfil de t-SNE no usa variables categóricas (include_categorical: false)."
+      }
+    ],
+    "n_original_columns": 4,
+    "n_resulting_columns": 4,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1
+    },
+    "encoding": {
+      "nominal": null,
+      "ordinal": null,
+      "handle_unknown": null
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "dense",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "nmf": {
+    "algorithm": "nmf",
+    "display_name": "NMF",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "nmf",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": false,
+      "include_ordinal": false,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "minmax",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": true,
+      "sources": {
+        "include_categorical": "builtin",
+        "include_ordinal": "builtin",
+        "numeric_scaling": "override",
+        "requires_non_negative": "builtin",
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Exige datos no negativos. Sin escalado por defecto: si tus datos tienen negativos, configura numeric_scaling: minmax de forma explícita."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": []
+    },
+    "columns_excluded_for_algorithm": [
+      {
+        "column": "q050_recabar_informacion_requisitos_formularios_tramites",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q054_realizar_tramites_completamente_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q069_realizado_curso_diplomado_maestria_internet",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q077_realizado_compra_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q086_vez_vendido_algo_ofertandolo_internet",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q095_consulta_movimientos_saldos_cuenta_banco",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q096_transferencia_cuentas_bancarias",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q097_pagos_servicios_productos_traves_cuenta",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q099_utiliza_redes_sociales_internet",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q125_utiliza_correo_electronico",
+        "role": "categorical",
+        "reason": "El perfil de NMF no usa variables categóricas (include_categorical: false)."
+      }
+    ],
+    "n_original_columns": 4,
+    "n_resulting_columns": 4,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1
+    },
+    "encoding": {
+      "nominal": null,
+      "ordinal": null,
+      "handle_unknown": null
+    },
+    "scaling": "minmax",
+    "weights": {},
+    "output": "dense",
+    "n_rows_fit": 5032,
+    "warnings": [
+      "El algoritmo exige datos no negativos: se comprueba sobre la matriz preparada."
+    ],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "truncated_svd": {
+    "algorithm": "truncated_svd",
+    "display_name": "TruncatedSVD",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "truncated_svd",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "No centra los datos. Admite matrices dispersas (One-Hot disperso)."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "isolation_forest": {
+    "algorithm": "isolation_forest",
+    "display_name": "Isolation Forest",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "isolation_forest",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "none",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "numeric_scaling": "builtin",
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Basado en árboles: el escalado generalmente no es imprescindible."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "none",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "local_outlier_factor": {
+    "algorithm": "local_outlier_factor",
+    "display_name": "Local Outlier Factor (LOF)",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "local_outlier_factor",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Sensible a la escala porque usa distancias entre vecinos."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "one_class_svm": {
+    "algorithm": "one_class_svm",
+    "display_name": "One-Class SVM",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "one_class_svm",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": true,
+      "include_ordinal": true,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": true,
+      "requires_non_negative": false,
+      "sources": {
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Sensible a la escala y a los hiperparámetros."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": [
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ]
+    },
+    "columns_excluded_for_algorithm": [],
+    "n_original_columns": 14,
+    "n_resulting_columns": 24,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1,
+      "q050_recabar_informacion_requisitos_formularios_tramites": 2,
+      "q054_realizar_tramites_completamente_traves_internet": 2,
+      "q069_realizado_curso_diplomado_maestria_internet": 2,
+      "q077_realizado_compra_traves_internet": 2,
+      "q086_vez_vendido_algo_ofertandolo_internet": 2,
+      "q095_consulta_movimientos_saldos_cuenta_banco": 2,
+      "q096_transferencia_cuentas_bancarias": 2,
+      "q097_pagos_servicios_productos_traves_cuenta": 2,
+      "q099_utiliza_redes_sociales_internet": 2,
+      "q125_utiliza_correo_electronico": 2
+    },
+    "encoding": {
+      "nominal": "onehot",
+      "ordinal": null,
+      "handle_unknown": "ignore"
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "sparse",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "elliptic_envelope": {
+    "algorithm": "elliptic_envelope",
+    "display_name": "Elliptic Envelope",
+    "representation": "matrix",
+    "profile": {
+      "algorithm": "elliptic_envelope",
+      "representation": "matrix",
+      "include_numeric": true,
+      "include_categorical": false,
+      "include_ordinal": false,
+      "categorical_encoding": "onehot",
+      "ordinal_treatment": "rank",
+      "numeric_scaling": "standard",
+      "handle_unknown": "ignore",
+      "min_frequency": null,
+      "max_categories": null,
+      "max_onehot_categories": 20,
+      "sparse_output": true,
+      "export_prepared_matrix": false,
+      "weights": {},
+      "distance": null,
+      "supports_sparse": false,
+      "requires_non_negative": false,
+      "sources": {
+        "include_categorical": "builtin",
+        "include_ordinal": "builtin",
+        "supports_sparse": "builtin",
+        "categorical_encoding": "defaults",
+        "ordinal_treatment": "defaults",
+        "numeric_scaling": "defaults",
+        "handle_unknown": "defaults",
+        "min_frequency": "defaults",
+        "max_categories": "defaults",
+        "max_onehot_categories": "defaults",
+        "sparse_output": "defaults",
+        "export_prepared_matrix": "defaults"
+      },
+      "notes": [
+        "Supone datos aproximadamente gaussianos. Requiere matriz densa."
+      ]
+    },
+    "columns_used": {
+      "numeric": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "ordinal": [],
+      "nominal": []
+    },
+    "columns_excluded_for_algorithm": [
+      {
+        "column": "q050_recabar_informacion_requisitos_formularios_tramites",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q054_realizar_tramites_completamente_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q069_realizado_curso_diplomado_maestria_internet",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q077_realizado_compra_traves_internet",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q086_vez_vendido_algo_ofertandolo_internet",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q095_consulta_movimientos_saldos_cuenta_banco",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q096_transferencia_cuentas_bancarias",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q097_pagos_servicios_productos_traves_cuenta",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q099_utiliza_redes_sociales_internet",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      },
+      {
+        "column": "q125_utiliza_correo_electronico",
+        "role": "categorical",
+        "reason": "El perfil de Elliptic Envelope no usa variables categóricas (include_categorical: false)."
+      }
+    ],
+    "n_original_columns": 4,
+    "n_resulting_columns": 4,
+    "features_per_column": {
+      "q038_paga_mes_promedio_servicio_internet": 1,
+      "q039_megas_consume_promedio_cantidad": 1,
+      "q043_promedio_dias_semana_utiliza_internet": 1,
+      "q102_promedio_dias_semana_utiliza_redes": 1
+    },
+    "encoding": {
+      "nominal": null,
+      "ordinal": null,
+      "handle_unknown": null
+    },
+    "scaling": "standard",
+    "weights": {},
+    "output": "dense",
+    "n_rows_fit": 5032,
+    "warnings": [],
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    }
+  }
+}

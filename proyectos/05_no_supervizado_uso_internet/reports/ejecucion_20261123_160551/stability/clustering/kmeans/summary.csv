@@ -1,0 +1,10 @@
+﻿scope,measure,n,mean,std,min,max
+pares de repeticiones,ari,10,1.0,0.0,1.0,1.0
+pares de repeticiones,nmi,10,1.0,0.0,1.0,1.0
+pares de repeticiones,n_compared,10,5032.0,0.0,5032.0,5032.0
+cada repetición,n_clusters,5,3.0,0.0,3.0,3.0
+cada repetición,noise_pct,5,0.0,0.0,0.0,0.0
+cada repetición,silhouette,5,0.2655237729629873,0.0,0.2655237729629873,0.2655237729629873
+cada repetición,davies_bouldin,5,1.3876292017710574,0.0,1.3876292017710574,1.3876292017710574
+cada repetición,calinski_harabasz,5,1486.0561398303246,0.0,1486.0561398303246,1486.0561398303246
+cada repetición,cost,5,19327.506565848977,2.5724394843074972e-12,19327.506565848977,19327.50656584898

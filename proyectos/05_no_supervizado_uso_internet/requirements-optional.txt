@@ -1,0 +1,10 @@
+# Dependencias OPCIONALES. Si no las instalas, solo se desactivan los algoritmos que las usan;
+# el resto de la plantilla sigue funcionando (la validación te lo avisa).
+#
+# Verificado (Python 3.13, Linux, junto a scikit-learn 1.9.1): se instalan, se importan y
+# ejecutan un ajuste mínimo. NO verificado en Windows ni con Python 3.14.
+#
+# AVISO: umap-learn depende de numba/llvmlite, que pueden tardar en soportar versiones nuevas
+# de Python. Si falla, desactiva UMAP en settings.yaml (enabled: false) y continúa.
+kmodes==0.12.2              # K-Prototypes y K-Modes
+umap-learn==0.6.0           # UMAP

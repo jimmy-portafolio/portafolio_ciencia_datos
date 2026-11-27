@@ -1,0 +1,14 @@
+# Dependencias ESENCIALES (Fases 1 a 6; la Fase 3 añadió matplotlib; las Fases 4 a 6 no añaden ninguna nueva).
+# Versiones exactas = las que se probaron realmente (Python 3.13.18 en Linux).
+# Otras versiones pueden funcionar, pero NO se han verificado.
+# seaborn y plotly no se usan: no hacen falta.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+PyYAML==6.0.3
+joblib==1.6.0
+matplotlib==3.11.2   # gráficos (backend Agg: guarda archivos, no abre ventanas)
+pyarrow==26.0.1      # lectura y escritura de Parquet (la exportación de la Fase 6 se omite con aviso si falta)
+openpyxl==3.1.5      # lectura y escritura de Excel (.xlsx)
+pytest==9.1.1

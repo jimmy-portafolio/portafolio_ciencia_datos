@@ -1,0 +1,48 @@
+{
+  "algorithm": "one_class_svm",
+  "params_used": {
+    "kernel": "rbf",
+    "degree": 3,
+    "gamma": "scale",
+    "coef0": 0.0,
+    "tol": 0.001,
+    "nu": 0.05,
+    "shrinking": true,
+    "cache_size": 200,
+    "max_iter": -1
+  },
+  "params_library_defaults_not_set": {
+    "verbose": false
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": true,
+    "has_transform": false,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada (el escalado aprendido). El modelo guarda los vectores soporte, que son filas de entrenamiento: trátalo con el mismo cuidado que tus datos.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": true,
+    "detection_mode": "outlier_and_novelty"
+  },
+  "score": {
+    "name": "score_samples",
+    "direction": "lower_is_more_anomalous",
+    "threshold": 29.281762542116258,
+    "threshold_rule": "nu=0.05: umbral offset_ calculado por el ajuste; nu es (en teoría) una cota de la fracción de filas de ajuste marcadas; la fracción marcada real se informa aparte.",
+    "detection_mode": "outlier_and_novelty"
+  },
+  "results": {
+    "nu": 0.05,
+    "kernel": "rbf",
+    "gamma_effective": 0.10169491525423727,
+    "n_support": 278,
+    "support_fraction": 0.055246422893481716,
+    "flagged_fraction": 0.05107313195548489
+  },
+  "warnings": [
+    "Se incluyeron categóricas codificadas en One-Class SVM: el kernel usa distancias y las columnas 0/1 aportan según la codificación; interpreta con cuidado."
+  ]
+}

@@ -1,0 +1,5 @@
+﻿algorithm,status,detection_mode,has_predict,has_score_samples,only_fit_predict,needs_refit,reusable,model_file
+isolation_forest,ajustado,outlier_and_novelty,True,True,False,False,True,anomaly_isolation_forest.joblib
+local_outlier_factor,ajustado,outlier_detection,False,False,True,True,False,
+one_class_svm,ajustado,outlier_and_novelty,True,True,False,False,True,anomaly_one_class_svm.joblib
+elliptic_envelope,ajustado,outlier_and_novelty,True,True,False,False,True,anomaly_elliptic_envelope.joblib

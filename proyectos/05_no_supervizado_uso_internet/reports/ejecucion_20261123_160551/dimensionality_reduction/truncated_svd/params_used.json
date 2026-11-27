@@ -1,0 +1,29 @@
+{
+  "algorithm": "truncated_svd",
+  "params_used": {
+    "n_components": 3,
+    "algorithm": "randomized",
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "n_iter": 5,
+    "n_oversamples": 10,
+    "power_iteration_normalizer": "auto",
+    "tol": 0.0
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": true,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada. Los componentes no se actualizan. inverse_transform reconstruye en el espacio preparado, no en unidades originales.",
+    "has_inverse_transform": true,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {},
+  "warnings": []
+}

@@ -1,0 +1,4 @@
+﻿algorithm,status,n_clusters,noise_pct,fit_seconds,peak_memory_mb,evaluation_space,silhouette,davies_bouldin,calinski_harabasz,cost,has_predict,has_transform,only_fit_predict,reusable,model_file,n_plots,reason
+kmeans,ajustado,3,0.0,0.3054,2.22,matriz_preparada_euclidean,0.2655237729629873,1.3876292017710574,1486.0561398303246,19327.506565848977,True,True,False,True,clustering_kmeans.joblib,3,
+kprototypes,ajustado,3,0.0,120.7584,12.39,disimilitud_kprototypes,0.5305478817474253,,,12334.140244761893,True,False,False,True,clustering_kprototypes.joblib,3,
+dbscan,ajustado,7,7.49,1.7043,387.29,matriz_preparada_euclidean,0.0254661846662898,0.9488390411824655,29.589340659782945,,False,False,True,False,,4,

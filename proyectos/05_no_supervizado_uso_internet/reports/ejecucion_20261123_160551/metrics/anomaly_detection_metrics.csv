@@ -1,0 +1,69 @@
+﻿algorithm,key,metric,kind,value,status,reason,direction,note
+isolation_forest,n_anomalies,Observaciones marcadas,interna,252.0,calculada,,descriptiva,
+isolation_forest,anomaly_pct,% marcado,interna,5.007949125596184,calculada,,descriptiva,
+isolation_forest,tied_fraction,Fracción de puntuaciones empatadas,interna,0.4507154213036566,calculada,,menor es más informativa,
+isolation_forest,score_min,Puntuación original (min),interna,-0.7187985640673664,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p01,Puntuación original (p01),interna,-0.6847267184661368,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p05,Puntuación original (p05),interna,-0.6364854461686473,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p25,Puntuación original (p25),interna,-0.5143319037647005,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p50,Puntuación original (p50),interna,-0.3879702552464835,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p75,Puntuación original (p75),interna,-0.35746982999964066,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_p95,Puntuación original (p95),interna,-0.34967945043127757,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,score_max,Puntuación original (max),interna,-0.34731353268433074,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+isolation_forest,roc_auc,ROC-AUC (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,"mayor es mejor (0,5 = azar)",
+isolation_forest,average_precision,Precisión media (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+isolation_forest,precision,Precisión de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+isolation_forest,recall,Recall de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+isolation_forest,f1,F1 de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+isolation_forest,precision_at_k,Precisión entre las k más anómalas (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+local_outlier_factor,n_anomalies,Observaciones marcadas,interna,1004.0,calculada,,descriptiva,
+local_outlier_factor,anomaly_pct,% marcado,interna,19.952305246422892,calculada,,descriptiva,
+local_outlier_factor,tied_fraction,Fracción de puntuaciones empatadas,interna,0.39924483306836245,calculada,,menor es más informativa,
+local_outlier_factor,score_min,Puntuación original (min),interna,-14342486494.352106,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p01,Puntuación original (p01),interna,-3543370242.4977193,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p05,Puntuación original (p05),interna,-331909341.9479274,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p25,Puntuación original (p25),interna,-1.3665107651034691,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p50,Puntuación original (p50),interna,-1.1018588832270808,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p75,Puntuación original (p75),interna,-1.0,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_p95,Puntuación original (p95),interna,-0.9813705674667792,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,score_max,Puntuación original (max),interna,-0.9131435029814291,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+local_outlier_factor,roc_auc,ROC-AUC (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,"mayor es mejor (0,5 = azar)",
+local_outlier_factor,average_precision,Precisión media (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+local_outlier_factor,precision,Precisión de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+local_outlier_factor,recall,Recall de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+local_outlier_factor,f1,F1 de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+local_outlier_factor,precision_at_k,Precisión entre las k más anómalas (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+one_class_svm,n_anomalies,Observaciones marcadas,interna,257.0,calculada,,descriptiva,
+one_class_svm,anomaly_pct,% marcado,interna,5.10731319554849,calculada,,descriptiva,
+one_class_svm,tied_fraction,Fracción de puntuaciones empatadas,interna,0.39228934817170114,calculada,,menor es más informativa,
+one_class_svm,score_min,Puntuación original (min),interna,2.239710533417469,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p01,Puntuación original (p01),interna,24.89347600441398,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p05,Puntuación original (p05),interna,29.281730668155774,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p25,Puntuación original (p25),interna,32.820024448526986,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p50,Puntuación original (p50),interna,35.04418334445941,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p75,Puntuación original (p75),interna,37.77078160877586,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_p95,Puntuación original (p95),interna,41.67405682807074,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,score_max,Puntuación original (max),interna,45.60018824117916,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+one_class_svm,roc_auc,ROC-AUC (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,"mayor es mejor (0,5 = azar)",
+one_class_svm,average_precision,Precisión media (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+one_class_svm,precision,Precisión de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+one_class_svm,recall,Recall de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+one_class_svm,f1,F1 de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+one_class_svm,precision_at_k,Precisión entre las k más anómalas (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+elliptic_envelope,n_anomalies,Observaciones marcadas,interna,252.0,calculada,,descriptiva,
+elliptic_envelope,anomaly_pct,% marcado,interna,5.007949125596184,calculada,,descriptiva,
+elliptic_envelope,tied_fraction,Fracción de puntuaciones empatadas,interna,0.6355325914149443,calculada,,menor es más informativa,
+elliptic_envelope,score_min,Puntuación original (min),interna,-3249095.328573973,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p01,Puntuación original (p01),interna,-502623.81348044926,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p05,Puntuación original (p05),interna,-174046.36505230892,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p25,Puntuación original (p25),interna,-35.44495292604776,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p50,Puntuación original (p50),interna,-6.366340316422356,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p75,Puntuación original (p75),interna,-2.601560835597762,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_p95,Puntuación original (p95),interna,-0.8521483943452566,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,score_max,Puntuación original (max),interna,-0.17178329677909768,calculada,,descriptiva,Escala propia de este algoritmo; no comparable con otros.
+elliptic_envelope,roc_auc,ROC-AUC (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,"mayor es mejor (0,5 = azar)",
+elliptic_envelope,average_precision,Precisión media (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+elliptic_envelope,precision,Precisión de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+elliptic_envelope,recall,Recall de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+elliptic_envelope,f1,F1 de la marca (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,
+elliptic_envelope,precision_at_k,Precisión entre las k más anómalas (externa),externa,,no_aplica,No se configuró una etiqueta real: no hay evaluación externa.,mayor es mejor,

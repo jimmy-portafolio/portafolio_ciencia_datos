@@ -1,0 +1,16 @@
+variable,clustering/kmeans,clustering/kprototypes,clustering/dbscan,dimensionality_reduction/pca,dimensionality_reduction/tsne,dimensionality_reduction/nmf,dimensionality_reduction/truncated_svd,anomaly_detection/isolation_forest,anomaly_detection/local_outlier_factor,anomaly_detection/one_class_svm,anomaly_detection/elliptic_envelope
+id_boleta,0,0,0,0,0,0,0,0,0,0,0
+q038_paga_mes_promedio_servicio_internet,1,1,1,1,1,1,1,1,1,1,1
+q039_megas_consume_promedio_cantidad,1,1,1,1,1,1,1,1,1,1,1
+q043_promedio_dias_semana_utiliza_internet,1,1,1,1,1,1,1,1,1,1,1
+q050_recabar_informacion_requisitos_formularios_tramites,1,1,1,0,0,0,1,1,1,1,0
+q054_realizar_tramites_completamente_traves_internet,1,1,1,0,0,0,1,1,1,1,0
+q069_realizado_curso_diplomado_maestria_internet,1,1,1,0,0,0,1,1,1,1,0
+q077_realizado_compra_traves_internet,1,1,1,0,0,0,1,1,1,1,0
+q086_vez_vendido_algo_ofertandolo_internet,1,1,1,0,0,0,1,1,1,1,0
+q095_consulta_movimientos_saldos_cuenta_banco,1,1,1,0,0,0,1,1,1,1,0
+q096_transferencia_cuentas_bancarias,1,1,1,0,0,0,1,1,1,1,0
+q097_pagos_servicios_productos_traves_cuenta,1,1,1,0,0,0,1,1,1,1,0
+q099_utiliza_redes_sociales_internet,1,1,1,0,0,0,1,1,1,1,0
+q102_promedio_dias_semana_utiliza_redes,1,1,1,1,1,1,1,1,1,1,1
+q125_utiliza_correo_electronico,1,1,1,0,0,0,1,1,1,1,0

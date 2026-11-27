@@ -1,0 +1,12 @@
+﻿algorithm,status,representation,n_original_columns,n_resulting_columns,output,numeric_scaling,ordinal_treatment,handle_unknown,n_rows_fit,model_file,reason
+kmeans,preparado,matrix,14,24,sparse,standard,rank,ignore,5032,preparation_kmeans.joblib,
+kprototypes,preparado,mixed,14,14,mixed_object_array,standard,rank,ignore,5032,preparation_kprototypes.joblib,
+dbscan,preparado,matrix,14,24,sparse,standard,rank,ignore,5032,preparation_dbscan.joblib,
+pca,preparado,matrix,4,4,dense,standard,rank,ignore,5032,preparation_pca.joblib,
+tsne,preparado,matrix,4,4,dense,standard,rank,ignore,5032,preparation_tsne.joblib,
+nmf,preparado,matrix,4,4,dense,minmax,rank,ignore,5032,preparation_nmf.joblib,
+truncated_svd,preparado,matrix,14,24,sparse,standard,rank,ignore,5032,preparation_truncated_svd.joblib,
+isolation_forest,preparado,matrix,14,24,sparse,none,rank,ignore,5032,preparation_isolation_forest.joblib,
+local_outlier_factor,preparado,matrix,14,24,sparse,standard,rank,ignore,5032,preparation_local_outlier_factor.joblib,
+one_class_svm,preparado,matrix,14,24,sparse,standard,rank,ignore,5032,preparation_one_class_svm.joblib,
+elliptic_envelope,preparado,matrix,4,4,dense,standard,rank,ignore,5032,preparation_elliptic_envelope.joblib,

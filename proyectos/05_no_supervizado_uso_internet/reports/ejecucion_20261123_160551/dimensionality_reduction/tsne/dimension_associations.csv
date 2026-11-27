@@ -1,0 +1,9 @@
+﻿dimension,variable,tipo,medida,valor,valor_absoluto
+1,q038_paga_mes_promedio_servicio_internet,numérica,correlación de Pearson,0.3700887676360815,0.3700887676360815
+1,q039_megas_consume_promedio_cantidad,numérica,correlación de Pearson,0.08466467912743415,0.08466467912743415
+1,q043_promedio_dias_semana_utiliza_internet,numérica,correlación de Pearson,0.777372277036387,0.777372277036387
+1,q102_promedio_dias_semana_utiliza_redes,numérica,correlación de Pearson,0.6141100182616939,0.6141100182616939
+2,q038_paga_mes_promedio_servicio_internet,numérica,correlación de Pearson,0.6197217379311952,0.6197217379311952
+2,q039_megas_consume_promedio_cantidad,numérica,correlación de Pearson,0.5251055571820193,0.5251055571820193
+2,q043_promedio_dias_semana_utiliza_internet,numérica,correlación de Pearson,-0.37354123671295186,0.37354123671295186
+2,q102_promedio_dias_semana_utiliza_redes,numérica,correlación de Pearson,-0.4185357239384049,0.4185357239384049

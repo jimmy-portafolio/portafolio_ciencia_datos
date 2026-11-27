@@ -1,0 +1,72 @@
+# Ejemplo: dataset SOLO categórico (datos/ejemplos/categorico.csv).
+proyecto:
+  nombre: "Ejemplo_Categorico"
+  descripcion: "Dataset sintético con variables categóricas: etiquetas inconsistentes, códigos numéricos y categorías raras."
+
+dataset:
+  ruta: "datos/ejemplos/categorico.csv"
+  formato: "csv"
+  columnas_obligatorias: ["id_cliente", "departamento"]
+  identificadores: ["id_cliente"]
+
+variables:
+  numericas: []
+  # codigo_departamento son números (1 a 9) pero representan categorías.
+  categoricas: ["genero", "departamento", "codigo_departamento", "municipio", "estado_civil", "nivel_educativo",
+                "es_activo", "tipo_producto", "categoria_cliente", "estado_transaccion"]
+  temporales: []
+  identificadoras: ["id_cliente"]
+  revision_manual: []
+
+# -----------------------------------------------------------------------------
+# Limpieza y codificación categórica (Fase 5). Cada técnica se elige COLUMNA POR COLUMNA.
+# Cuándo usar cada una: docs/06_fase5_guia_principiante.md
+# -----------------------------------------------------------------------------
+limpieza:
+  activar: true
+  duplicados:                         # el id es distinto en cada fila, así que se comparan todas las demás columnas.
+    activar: true
+    subset: ["genero", "departamento", "codigo_departamento", "municipio", "estado_civil", "nivel_educativo",
+             "es_activo", "tipo_producto", "categoria_cliente", "estado_transaccion"]
+    conservar: "first"
+    accion: "marcar"                  # solo se marca (es_duplicado); borrar exigiría autorizar_eliminacion: true
+  categorias:
+    activar: true
+    columnas: ["genero", "departamento"]          # "la paz", "LA PAZ " y "La Paz" -> "La Paz"
+    espacios: true
+    mayusculas: "titulo"
+    mapa_equivalencias: {}            # Ejemplo: departamento: { "Cbba": "Cochabamba" }  (solo se corrige lo que escribas)
+    agrupar_raras:
+      activar: true
+      frecuencia_minima: 0.02         # categorías con menos del 2 % de las filas -> "Otros"
+      etiqueta: "Otros"
+      columnas: ["municipio"]
+    nulos:
+      activar: true
+      agregar_indicador: true
+      por_columna:
+        genero: { estrategia: "constante", valor: "Desconocido" }
+        municipio: { estrategia: "constante", valor: "Sin dato" }
+        estado_civil: { estrategia: "moda" }
+        nivel_educativo: { estrategia: "conservar" }   # se queda nulo: el orden ordinal no tiene un valor "neutro"
+
+# ---- Fase 7: validación de calidad ----------------------------------------------------------------
+# ERROR detiene, WARNING avisa, REVIEW separa filas para revisar. Guía: docs/08_fase7_guia_principiante.md
+validacion:
+  activar: true
+  columnas_obligatorias: { columnas: ["id_cliente", "departamento"], severidad: "ERROR" }
+  identificadores_unicos: { columnas: ["id_cliente"], severidad: "REVIEW" }
+  valores_aceptados:
+    estado_transaccion: { valores: ["Completada", "Pendiente", "Cancelada", "Devuelta"], severidad: "WARNING" }
+  max_proporcion_nulos: { por_defecto: 0.30, severidad: "WARNING" }
+
+exportacion:
+  generar:
+    dataset_limpio: true
+    reporte_final: true               # Fase 8: reportes/reporte_final.md (antes y después, con gráficos)
+
+# ---- Fase 8: diagnóstico final y HTML ---------------------------------------------------------------
+reportes:
+  diagnostico_final: true             # mide el dataset final con el mismo diagnóstico que el inicial
+  html:
+    activar: true                     # además del .md, crea reporte_final.html (un solo archivo; doble clic para abrirlo)

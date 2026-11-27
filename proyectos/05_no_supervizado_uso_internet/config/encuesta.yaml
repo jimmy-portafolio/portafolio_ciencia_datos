@@ -1,0 +1,618 @@
+# =============================================================================
+# settings.yaml  -  Configuración central de unsupervised_ml_template
+# =============================================================================
+# Todo lo que puedes cambiar sin tocar el código está aquí.
+# Reglas básicas del formato YAML:
+#   - Se indenta con ESPACIOS (nunca con tabuladores).
+#   - Una lista se escribe así:  [a, b, c]   o una por línea con guiones.
+#   - `null` significa "sin valor".  `true` / `false` son los valores lógicos.
+#   - Una clave mal escrita (por ejemplo "colums") se detecta y detiene la
+#     ejecución con un mensaje claro; no se ignora en silencio.
+#
+# ESTADO: Fase 1 (arquitectura, carga y validación). Las secciones de
+# algoritmos ya existen pero los algoritmos se ejecutan desde las Fases 3 a 5.
+# En esta fase `enabled` solo sirve para comprobar si tus datos son compatibles.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# EJECUCIÓN GENERAL
+# -----------------------------------------------------------------------------
+run:
+  # Semilla aleatoria: con la misma semilla y los mismos datos, los resultados
+  # se repiten. Cámbiala para comprobar la estabilidad de un algoritmo.
+  random_seed: 42
+  # Carpeta donde se crean los resultados. Cada ejecución crea su propia
+  # subcarpeta ejecucion_AAAAMMDD_HHMMSS: nunca se sobrescribe una anterior.
+  # Las rutas relativas se cuentan desde la carpeta donde está main.py.
+  output_dir: reports
+  # Carpeta de los archivos de registro (logs). Los logs NUNCA contienen
+  # valores de los datos, solo recuentos, nombres de columnas y parámetros.
+  log_dir: logs
+  # Carpeta para modelos y pipelines guardados (se usa desde la Fase 2).
+  models_dir: models
+  # Nivel de detalle de los mensajes: DEBUG, INFO, WARNING o ERROR.
+  log_level: INFO
+
+# -----------------------------------------------------------------------------
+# ENTRADA: el dataset limpio producido por preproc_template
+# -----------------------------------------------------------------------------
+input:
+  # Ruta del dataset limpio (CSV, Excel .xlsx/.xlsm o Parquet).
+  # Dataset de la encuesta de uso de internet. COPIA el archivo a esta ruta (carpeta del proyecto).
+  path: data/clean/dataset_limpio.csv
+  # Formato: auto (se deduce de la extensión), csv, excel o parquet.
+  format: auto
+  # Codificación del CSV. Tu archivo trae BOM (marca de UTF-8 de Excel): por eso "utf-8-sig".
+  encoding: utf-8-sig
+  # Separador de columnas del CSV.
+  separator: ","
+  # Separador decimal del CSV ("." o ",").
+  decimal: "."
+  # Hoja de Excel: número (0 = primera) o nombre. Solo para Excel.
+  excel_sheet: 0
+  # true: textos como "NA" o "null" se leen como valor faltante.
+  # false: se leen como texto normal (útil si "NA" es una categoría real).
+  keep_default_na: true
+  # (Opcional) ruta de deteccion_de_tipos.csv generado por preproc_template.
+  # Si lo indicas se usa como segunda fuente de verdad para los roles de columna.
+  type_detection_file: null
+  # (Opcional) carpeta ejecucion_AAAAMMDD_HHMMSS de preproc_template.
+  # Solo se usa para dejar trazabilidad (versión, configuración y reportes).
+  preproc_run_dir: null
+
+# -----------------------------------------------------------------------------
+# ROLES DE LAS COLUMNAS
+# -----------------------------------------------------------------------------
+# Prioridad para decidir qué es cada columna:
+#   1) lo que declares aquí,  2) deteccion_de_tipos.csv,  3) inferencia.
+# Una columna no declarada ni detectada se infiere solo si es seguro; si no, la
+# plantilla se detiene y te pide que la declares (ver on_unresolved).
+columns:
+  # Columnas que identifican cada fila. NO se usan para entrenar; sirven para
+  # relacionar los resultados con cada observación. Admite identificadores
+  # compuestos: [region, codigo]. Se leen siempre como texto (conserva "00123").
+  id_columns: [id_boleta]
+  # Variables numéricas (en su escala original, sin escalar).
+  # q043 y q102 son días por semana (1 a 7): se declaran numéricas a propósito (si no, la plantilla
+  # se detendría por ser enteros con pocos valores distintos).
+  numeric: [q038_paga_mes_promedio_servicio_internet, q039_megas_consume_promedio_cantidad,
+            q043_promedio_dias_semana_utiliza_internet, q102_promedio_dias_semana_utiliza_redes]
+  # Variables categóricas nominales (sin orden), como texto.
+  # Las 10 preguntas Si/No (binarias). One-Hot las convierte en columnas 0/1.
+  categorical: [q050_recabar_informacion_requisitos_formularios_tramites,
+                q054_realizar_tramites_completamente_traves_internet,
+                q069_realizado_curso_diplomado_maestria_internet,
+                q077_realizado_compra_traves_internet,
+                q086_vez_vendido_algo_ofertandolo_internet,
+                q095_consulta_movimientos_saldos_cuenta_banco,
+                q096_transferencia_cuentas_bancarias,
+                q097_pagos_servicios_productos_traves_cuenta,
+                q099_utiliza_redes_sociales_internet,
+                q125_utiliza_correo_electronico]
+  # Variables ordinales (con orden). Su orden se declara más abajo, en
+  # preparation.ordinal_orders. Una variable sin orden declarado se trata como nominal.
+  ordinal: []
+  # Columnas de fecha. Se EXCLUYEN del modelado: esta plantilla no las transforma.
+  date: []
+  # Columnas que quieres dejar fuera del modelado a propósito.
+  excluded: []
+  # Indicadores de calidad creados por la limpieza (ver también auxiliary_patterns).
+  auxiliary: []
+  # Patrones de nombre (admite * como comodín) que identifican columnas auxiliares.
+  # No participan en el modelado a menos que las declares como numeric/categorical.
+  auxiliary_patterns: ["es_duplicado", "__*"]
+  # Qué hacer con una columna cuyo rol no se puede decidir con seguridad:
+  #   stop    -> detener y pedir que la declares (recomendado)
+  #   exclude -> excluirla del modelado y avisar
+  on_unresolved: stop
+  # Umbrales de la inferencia automática (solo para columnas no declaradas).
+  inference:
+    # Una columna ENTERA con este número de valores distintos o menos se considera
+    # ambigua (puede ser categoría codificada, escala, conteo...).
+    ambiguous_int_max_unique: 10
+    # Una columna cuyos valores son distintos en esta proporción (0 a 1) podría ser
+    # un identificador o texto libre...
+    id_like_unique_ratio: 0.9
+    # ...siempre que además tenga al menos este número de valores distintos.
+    id_like_min_unique: 30
+    # Proporción de textos que parecen números para considerar la columna "número guardado como texto".
+    numeric_text_ratio: 0.9
+    # Proporción de textos con formato de fecha para considerar la columna una fecha.
+    date_text_ratio: 0.9
+    # Máximo de valores que se examinan por columna (acelera datasets grandes).
+    sample_size: 1000
+
+# -----------------------------------------------------------------------------
+# LECTURA DE deteccion_de_tipos.csv (solo si lo indicas en input.type_detection_file)
+# -----------------------------------------------------------------------------
+# NOTA: el formato exacto lo define preproc_template. La plantilla busca nombres
+# de columna habituales; si el tuyo es distinto, indícalos aquí.
+type_detection:
+  # Codificación y separador del archivo.
+  encoding: utf-8-sig
+  separator: ","   # separador de columnas del archivo
+  # Nombre de la columna que contiene el nombre de cada variable (null = autodetectar).
+  column_field: null
+  # Nombre de la columna que contiene el tipo detectado (null = autodetectar).
+  type_field: null
+  # Cómo traducir las etiquetas de tipo de preproc_template a roles de esta plantilla.
+  # Se ignoran mayúsculas y tildes. Añade las etiquetas que use tu archivo.
+  label_map:
+    numeric: [numerico, numerica, numeric, entero, int, integer, float, decimal, continuo, continua]   # etiquetas de preproc_template que se traducen a este rol
+    categorical: [categorico, categorica, categorical, nominal, texto, string, object, categoria, booleano, bool]   # etiquetas de preproc_template que se traducen a este rol
+    ordinal: [ordinal]   # etiquetas de preproc_template que se traducen a este rol
+    date: [fecha, date, datetime, fecha_hora, temporal]   # etiquetas de preproc_template que se traducen a este rol
+    id: [id, identificador, clave]   # etiquetas de preproc_template que se traducen a este rol
+
+# -----------------------------------------------------------------------------
+# VALIDACIÓN DE LA ENTRADA
+# -----------------------------------------------------------------------------
+validation:
+  # Número mínimo de filas para poder modelar.
+  min_rows: 20
+  # true: los identificadores deben ser únicos (una fila = una observación).
+  # Ponlo en false solo si tus identificadores pueden repetirse legítimamente.
+  require_unique_id: true
+  # Límite de memoria (en GB) para una matriz de distancias n x n (clustering jerárquico).
+  # Si se supera, ese algoritmo se bloquea en lugar de agotar la memoria del equipo.
+  max_distance_matrix_gb: 2.0
+  # Límite de memoria (en GB) para la matriz preparada si fuera densa.
+  max_dense_matrix_gb: 2.0
+  # Máximo de filas para algoritmos cuyo tiempo crece muy rápido con el tamaño (por ejemplo
+  # K-Prototypes: 4.000 filas tardan ~45 s y 20.000 filas más de 15 minutos). Si tu dataset tiene
+  # más filas, ese algoritmo se BLOQUEA con un mensaje en lugar de dejar el equipo trabajando horas.
+  # Para quitar el límite de un algoritmo, ponle un número muy grande. Formato: {algoritmo: filas}.
+  # Tu dataset tiene 5.032 filas: se sube el límite a 6.000 (K-Prototypes tardará ~1-2 minutos).
+  max_rows_by_algorithm: {kprototypes: 6000}
+
+# -----------------------------------------------------------------------------
+# PREPARACIÓN INTERNA (Fase 2)
+# -----------------------------------------------------------------------------
+# La codificación y el escalado se hacen EN MEMORIA, por algoritmo, sin tocar el
+# dataset limpio. Cada algoritmo tiene un PERFIL predeterminado (qué necesita):
+#   K-means/DBSCAN/LOF/One-Class SVM : numéricas escaladas + One-Hot
+#   K-Prototypes                     : numéricas escaladas + categóricas ORIGINALES
+#   GMM/PCA/t-SNE/UMAP/BIRCH/Elliptic: solo numéricas (las categóricas se excluyen)
+#   NMF                              : solo numéricas, sin escalar (exige datos >= 0)
+#   Isolation Forest                 : sin escalar (árboles)
+# `defaults` aporta los valores que el perfil de un algoritmo deja abiertos, y
+# `algorithms` permite cambiar el perfil de UN algoritmo. Prioridad (de menor a
+# mayor): perfil del algoritmo < defaults < algorithms. En cada ejecución se
+# guarda el perfil efectivo en reports/<ejecución>/preparation/.
+preparation:
+  # Valores generales de referencia (se aplican donde el perfil del algoritmo no manda).
+  defaults:
+    # Codificación de variables NOMINALES (sin orden):
+    #   onehot   -> una columna 0/1 por categoría
+    #   original -> sin codificar (solo para K-Prototypes, K-Modes y Gower)
+    categorical_encoding: onehot
+    # Tratamiento de variables ORDINALES (con orden declarado en ordinal_orders):
+    #   rank        -> posición en el orden (0, 1, 2...); supone escalones iguales
+    #   onehot      -> se tratan como nominales (se pierde el orden)
+    #   categorical -> sin codificar (solo K-Prototypes, K-Modes y Gower)
+    ordinal_treatment: rank
+    # Escalado de numéricas: standard (media 0, desv. 1), minmax (0 a 1),
+    # robust (usa mediana y cuartiles, menos sensible a extremos) o none.
+    numeric_scaling: standard
+    # Si una categórica tiene más categorías que este número, la preparación de los
+    # algoritmos con One-Hot se DETIENE pidiéndote decidir (no se agrupan categorías).
+    max_onehot_categories: 20
+    # Categorías NUEVAS al aplicar el modelo a datos futuros:
+    #   ignore              -> todas sus columnas One-Hot valen 0 (no falla)
+    #   error               -> se detiene
+    #   infrequent_if_exist -> caen en el grupo "infrecuentes" (requiere min_frequency o max_categories)
+    handle_unknown: ignore
+    # Agrupar categorías raras en un grupo "infrecuentes". null = NO agrupar (nunca es automático).
+    # Número entero (mínimo de apariciones) o proporción entre 0 y 1.
+    min_frequency: null
+    # Máximo de columnas One-Hot por variable (las demás van al grupo "infrecuentes"). null = sin límite.
+    max_categories: null
+    # true: la matriz preparada es dispersa cuando hay One-Hot (ahorra memoria). Si un algoritmo
+    # exige matriz densa (jerárquico, GMM, Elliptic Envelope) se convierte tras comprobar la memoria.
+    sparse_output: true
+    # false: la matriz preparada NO se guarda en disco. Ponlo en true solo para auditoría
+    # (los archivos contienen valores derivados de tus datos).
+    export_prepared_matrix: false
+  # Orden de las variables ordinales: de la categoría MENOR a la MAYOR.
+  # Solo una variable listada aquí se trata como ordinal. Nunca se inventa un orden.
+  ordinal_orders: {}
+  # Pesos por variable (importancia relativa en las distancias). {} = todas pesan igual.
+  # Ejemplo:  weights: {ingreso_mensual: 2.0, edad: 0.5}.  No aplica a K-Prototypes/K-Modes/Gower.
+  weights: {}
+  # Perfil de UN algoritmo (sobrescribe lo anterior). {} = usar los perfiles predeterminados.
+  # Claves posibles por algoritmo: categorical_encoding, ordinal_treatment, numeric_scaling,
+  # include_numeric, include_categorical, include_ordinal, handle_unknown, min_frequency,
+  # max_categories, max_onehot_categories, sparse_output, export_prepared_matrix, weights,
+  # distance (solo hierarchical: euclidean o gower).
+  # Ejemplo:
+  #   algorithms:
+  #     pca: {include_categorical: true}      # incluir categóricas (One-Hot) en PCA
+  #     nmf: {numeric_scaling: minmax}        # escalar a [0, 1] para que NMF acepte los datos
+  algorithms:
+    nmf: {numeric_scaling: minmax}   # NMF exige datos >= 0: se escala cada variable a [0, 1]
+
+# =============================================================================
+# ALGORITMOS
+# =============================================================================
+# `enabled`: true/false para activar el algoritmo.
+# `params`: parámetros de la biblioteca. Los nombres se comprueban contra la versión
+# instalada; un parámetro inventado detiene SOLO ese algoritmo con un mensaje claro.
+# `random_state: null` significa "usar run.random_seed" (se aplicará en las Fases 3-5).
+# Los algoritmos de bibliotecas opcionales (K-Prototypes, K-Modes, UMAP)
+# empiezan con `params: {}`: sus parámetros se añaden y verifican en su fase.
+
+# -----------------------------------------------------------------------------
+# FAMILIA 1: CLUSTERING (agrupamiento)
+# -----------------------------------------------------------------------------
+clustering:
+
+  # K-means: agrupa en k grupos minimizando la distancia a los centroides.
+  kmeans:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_clusters: 3        # número de grupos
+      init: "k-means++"    # forma de elegir los centroides iniciales
+      n_init: 10           # repeticiones con distintos centroides iniciales
+      max_iter: 300        # máximo de iteraciones por repetición
+      random_state: null   # null = usa run.random_seed
+
+  # K-Prototypes (biblioteca opcional kmodes): K-means + K-modes para datos mixtos.
+  kprototypes:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_clusters: 3    # número de grupos
+      # Inicialización: Huang o random (aleatorias: n_init repeticiones) o Cao (determinista: kmodes
+      # ejecuta UNA sola repetición aunque n_init sea mayor; puede quedar en una solución peor).
+      init: "Huang"
+      n_init: 10       # repeticiones con distintos valores iniciales
+      max_iter: 100    # máximo de iteraciones por repetición
+      # Equilibrio entre numéricas y categóricas: mayor = pesan más las categóricas.
+      # null = se estima como 0.5 x media de las desviaciones estándar de las numéricas escaladas.
+      gamma: null
+      random_state: null   # null = usa run.random_seed
+
+  # K-Modes (opcional, biblioteca kmodes): solo para datasets 100% categóricos.
+  kmodes:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_clusters: 3    # número de grupos
+      # Inicialización: Huang o random (aleatorias: n_init repeticiones) o Cao (determinista: kmodes
+      # ejecuta UNA sola repetición aunque n_init sea mayor; puede quedar en una solución peor).
+      init: "Huang"
+      n_init: 10       # repeticiones con distintos valores iniciales
+      max_iter: 100    # máximo de iteraciones por repetición
+      random_state: null   # null = usa run.random_seed
+
+  # Clustering jerárquico aglomerativo.
+  hierarchical:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_clusters: 3   # número de grupos
+      linkage: "ward"      # ward, complete, average o single (ward exige distancia euclídea)
+      metric: "euclidean"   # distancia: euclidean, manhattan, cosine... (con Gower se fija "precomputed")
+
+  # DBSCAN: grupos por densidad; marca ruido con la etiqueta -1.
+  dbscan:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      # Radio de vecindad. IMPORTANTE: depende de tus datos y de su escalado, no hay un valor universal.
+      # 1.5 se ajustó mirando el gráfico de k-distancia del dataset de ejemplo (con 0.5 todo era ruido).
+      # En tus datos revisa visualizations/clustering/dbscan_k_distancia.png y busca el "codo".
+      eps: 1.5
+      min_samples: 5       # vecinos mínimos para formar un núcleo
+      metric: "euclidean"   # métrica de distancia
+
+  # HDBSCAN (implementación integrada en scikit-learn).
+  hdbscan:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      min_cluster_size: 5   # tamaño mínimo de un grupo
+      min_samples: null   # vecinos mínimos para formar un núcleo (null = automático)
+      metric: "euclidean"   # métrica de distancia
+
+  # Mezcla de gaussianas (GMM): grupos con probabilidades.
+  gaussian_mixture:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 3   # número de grupos (componentes gaussianas)
+      covariance_type: "full"   # forma de la covarianza de cada grupo
+      n_init: 1   # repeticiones con distintos valores iniciales
+      max_iter: 100   # máximo de iteraciones
+      random_state: null   # null = usa run.random_seed
+
+  # BIRCH: clustering incremental para datasets grandes.
+  birch:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_clusters: 3   # número de grupos
+      threshold: 0.5   # radio máximo de un subgrupo
+      branching_factor: 50   # máximo de subgrupos por nodo
+
+# -----------------------------------------------------------------------------
+# FAMILIA 2: REDUCCIÓN DE DIMENSIONALIDAD
+# -----------------------------------------------------------------------------
+dimensionality_reduction:
+  # Una representación reducida sirve para RESUMIR, VISUALIZAR o reutilizar con datos nuevos. NO se usa como
+  # entrada de otros modelos en esta plantilla: eso exige una decisión explícita tuya y su justificación.
+  # n_components = número de dimensiones de la representación. Debe ser menor que el número de columnas
+  # preparadas (si no, no hay reducción) y, según el método, que el número de filas.
+
+  # PCA: componentes principales (lineal; reutilizable en datos nuevos; usa solo variables numéricas).
+  pca:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 3   # número de componentes (dimensiones resultantes)
+      svd_solver: "auto"   # método de cálculo de la descomposición
+      random_state: null   # null = usa run.random_seed
+
+  # t-SNE: SOLO visualización de estructura local. No transforma datos nuevos y no se guarda como modelo.
+  # Sus distancias globales y el tamaño de los grupos del dibujo NO son fiables.
+  tsne:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 2   # 2 o 3 (con el método barnes_hut por defecto, el máximo es 3)
+      perplexity: 30.0   # vecinos efectivos (debe ser MENOR que el número de filas)
+      learning_rate: "auto"   # velocidad de optimización
+      max_iter: 1000   # máximo de iteraciones (mínimo 250)
+      init: "pca"   # inicialización: pca (determinista) o random (la semilla cambia el dibujo)
+      random_state: null   # null = usa run.random_seed
+
+  # UMAP (opcional, biblioteca umap-learn): estructura local y algo de la global. transform() aproximado.
+  # Con semilla fija es reproducible, pero umap-learn desactiva entonces el paralelismo.
+  umap:
+    enabled: false   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 2   # dimensiones de la representación
+      n_neighbors: 15   # vecinos: pocos = estructura más local; debe ser menor que el número de filas
+      min_dist: 0.1   # cuán juntos pueden quedar los puntos en el dibujo (0 o más)
+      metric: "euclidean"   # distancia: euclidean, manhattan, cosine o chebyshev
+      random_state: null   # null = usa run.random_seed
+
+  # NMF: factorización no negativa (suma de partes). EXIGE datos >= 0: si hay negativos se detiene
+  # solo NMF. Si necesitas escalar, configura preparation.algorithms.nmf.numeric_scaling: minmax.
+  nmf:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 3   # número de componentes (dimensiones resultantes)
+      init: null   # inicialización (null = la elige scikit-learn según los datos)
+      max_iter: 500   # máximo de iteraciones
+      random_state: null   # null = usa run.random_seed
+
+  # TruncatedSVD: como PCA pero SIN centrar; apta para matrices dispersas (admite categóricas One-Hot).
+  truncated_svd:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_components: 3   # número de componentes (dimensiones resultantes)
+      algorithm: "randomized"   # método de cálculo (randomized o arpack)
+      random_state: null   # null = usa run.random_seed
+
+# -----------------------------------------------------------------------------
+# FAMILIA 3: DETECCIÓN DE ANOMALÍAS
+# -----------------------------------------------------------------------------
+# Cada detector entrega, para cada observación, una PUNTUACIÓN (la original de la biblioteca: en los cuatro,
+# más baja = más anómala) y una MARCA (1 = anómala) que depende de un umbral. Nunca se elimina ninguna fila.
+# Las puntuaciones de algoritmos distintos NO son comparables entre sí (escalas distintas).
+# "contamination" (y "nu") son SUPUESTOS tuyos sobre cuántas anomalías hay: mueven el umbral, no la puntuación.
+anomaly_detection:
+
+  # Isolation Forest: aísla observaciones raras con árboles aleatorios (no usa distancias; no escala las numéricas).
+  isolation_forest:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_estimators: 100   # número de árboles (más árboles = puntuación más estable)
+      max_samples: "auto"   # observaciones por árbol ("auto" = el menor entre 256 y el total; entero = cantidad; decimal en (0,1] = proporción)
+      # "auto" = umbral fijo en -0.5, que con los datos de ejemplo marca entre el 20 % y el 44 % de las filas (según
+      # las variables usadas): no está calibrado para tus datos. Un número en (0, 0.5] marca esa proporción de filas.
+      contamination: 0.05
+      max_features: 1.0   # proporción (decimal en (0,1]) o cantidad (entero) de columnas usadas por árbol
+      bootstrap: false   # true = muestreo con reemplazo en cada árbol
+      random_state: null   # null = usa run.random_seed
+
+  # Local Outlier Factor (LOF): compara la densidad local de cada fila con la de sus vecinas (usa distancias).
+  local_outlier_factor:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      n_neighbors: 20   # número de vecinas (debe ser menor que el número de filas)
+      algorithm: "auto"   # búsqueda de vecinas (auto, ball_tree, kd_tree o brute); cosine exige auto o brute
+      leaf_size: 30   # tamaño de hoja de los árboles de búsqueda (solo afecta a la velocidad)
+      metric: "minkowski"   # distancia (minkowski, euclidean, manhattan, cosine o chebyshev)
+      p: 2   # potencia de Minkowski (2 = euclídea, 1 = Manhattan); solo con metric minkowski
+      contamination: "auto"   # "auto" = umbral fijo en -1.5; número en (0, 0.5] = se marca esa proporción de filas
+      # false = outlier detection: detecta atípicos en estos mismos datos; NO puede puntuar datos nuevos ni se guarda.
+      # true = novelty detection: el modelo puede puntuar observaciones nuevas y se guarda. No se mezclan los modos.
+      novelty: false
+
+  # One-Class SVM: frontera alrededor de lo "normal" (usa distancias; las numéricas se escalan).
+  one_class_svm:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      kernel: "rbf"   # forma de la frontera (rbf, linear, poly o sigmoid)
+      degree: 3   # grado del polinomio (solo con kernel poly)
+      gamma: "scale"   # alcance de cada fila ("scale", "auto" o un número >= 0); depende de la escala de los datos
+      coef0: 0.0   # término independiente (solo con kernel poly o sigmoid)
+      tol: 0.001   # tolerancia para detener la optimización
+      nu: 0.05   # cota teórica de la fracción de filas marcadas, en (0, 1) (por defecto de la biblioteca 0.5, que marcaría la mitad)
+      shrinking: true   # true = usa la heurística de reducción (acelera el ajuste)
+      cache_size: 200   # memoria de caché en MB para el ajuste
+      max_iter: -1   # máximo de iteraciones (-1 = sin límite)
+
+  # Elliptic Envelope: elipse robusta sobre datos aproximadamente gaussianos (solo numéricas; densa).
+  # Avisa de colinealidad o exceso de columnas, pero NO elimina variables: eso lo decides tú.
+  elliptic_envelope:
+    enabled: true   # true = ejecutar este algoritmo; false = omitirlo
+    params:   # parámetros de la biblioteca (los nombres se verifican contra la versión instalada)
+      contamination: 0.05   # proporción de filas marcadas, en (0, 0.5] (no admite "auto")
+      support_fraction: null   # proporción de datos que usa el estimador robusto, en (0, 1] (null = automático)
+      assume_centered: false   # true = no restar la media (solo si los datos ya están centrados)
+      store_precision: true   # true = guarda la matriz de precisión estimada en el modelo
+      random_state: null   # null = usa run.random_seed
+
+# =============================================================================
+# EVALUACIÓN, INTERPRETACIÓN, GRÁFICOS Y COMPARACIÓN (Fases 3 y 4)
+# =============================================================================
+evaluation:   # cómo se evalúan los resultados
+  clustering:   # métricas internas de los algoritmos de clustering
+    # DBSCAN y HDBSCAN marcan el ruido con la etiqueta -1. El ruido NO es un grupo.
+    #   true  -> las métricas internas se calculan SIN las observaciones de ruido (recomendado)
+    #   false -> el ruido se trata como un grupo más (artificial; las métricas se distorsionan)
+    # En los reportes siempre queda registrado cuál de las dos opciones se usó.
+    exclude_noise: true
+    # Silhouette compara cada punto con todos los demás (n x n). Si tienes muchas filas,
+    # indica cuántas observaciones muestrear (ej. 5000). null = usar todas.
+    silhouette_sample_size: null
+    # Se avisa cuando un grupo tiene menos de este porcentaje de las observaciones.
+    min_cluster_pct_warning: 1.0
+    # Se avisa cuando DBSCAN/HDBSCAN marcan como ruido más de este porcentaje.
+    max_noise_pct_warning: 50.0
+
+  dimensionality_reduction:   # medidas de las representaciones reducidas (PCA, t-SNE, UMAP, NMF, SVD)
+    # k principal para los resúmenes de vecindad (trustworthiness, continuidad, conservación de k vecinos).
+    # Debe ser menor que la mitad de las observaciones evaluadas; si no, esa medida queda "no calculada".
+    headline_k: 10
+    # Valores de k para las curvas de conservación de vecindad (el k principal se añade solo).
+    neighbors_k_curve: [5, 10, 20, 50]
+    # Las medidas de vecindad cuestan n x n. Por encima de este número de filas se usa una muestra
+    # aleatoria con semilla fija (y el informe lo indica).
+    max_rows_neighborhood: 3000
+    # Se anota cuántos componentes hacen falta para alcanzar estas proporciones de varianza explicada.
+    variance_thresholds: [0.8, 0.9, 0.95]
+    # Umbral de AVISO (no es un criterio de calidad): se avisa si la varianza explicada acumulada queda por debajo.
+    min_cumulative_variance_warning: 0.5
+    # Umbral de AVISO (no es un criterio de calidad): se avisa si la trustworthiness del k principal queda por debajo.
+    min_trustworthiness_warning: 0.8
+
+  anomaly_detection:   # medidas de los detectores de anomalías (IsolationForest, LOF, One-Class SVM, Elliptic Envelope)
+    # Columna del dataset con la etiqueta REAL de anomalía, si existe. Se usa SOLO DESPUÉS de ajustar, para
+    # calcular medidas externas (ROC-AUC, precisión, recall...). Nunca interviene en el ajuste y debe ser una
+    # columna que NO use ningún detector (por ejemplo una columna auxiliar "__*"). null = sin evaluación externa.
+    # Si la columna no existe en tu dataset, se avisa y se omite la evaluación externa.
+    reference_label_column: null
+    # Valor de esa columna que significa "anomalía real" (por ejemplo 1, true o "si").
+    reference_label_positive: 1
+    # Cuántas observaciones con mayor anomalía se listan (con sus valores originales) en top_anomalies.csv.
+    top_n_observations: 20
+    # Umbral de AVISO (no es un criterio de calidad): se avisa si un detector marca más de este porcentaje de filas.
+    max_flagged_pct_warning: 30.0
+    # Tamaño k de las comparaciones por rango entre detectores (cuántas filas más anómalas de cada uno se comparan).
+    agreement_top_k: 20
+
+interpretation:   # perfiles de cada grupo con los valores originales
+  # Cuántas variables mostrar como "las que más diferencian a los grupos" en el informe.
+  top_n_variables: 5
+  # En variables categóricas con muchas categorías, cuántas mostrar por grupo en el informe
+  # (las más frecuentes). Las tablas CSV siempre incluyen todas.
+  max_categories_listed: 15
+
+visualization:   # gráficos (se guardan como archivos de imagen)
+  # false: no se generan gráficos (las tablas y los informes sí).
+  enabled: true
+  # Resolución de las imágenes (puntos por pulgada).
+  dpi: 120
+  # Formato de las imágenes: png, svg o pdf.
+  image_format: png
+  # Máximo de puntos en los gráficos de dispersión (si hay más, se dibuja una muestra
+  # y el gráfico lo indica). Solo afecta al dibujo, no a los resultados.
+  max_points_scatter: 5000
+  # Cuántas variables dibujar en los gráficos de distribución por grupo.
+  top_n_variables: 4
+  # Variable del dataset con la que colorear los dibujos de reducción de dimensionalidad (null = sin color).
+  # Solo sirve para LEER el dibujo: no interviene en el ajuste. Si no existe, se avisa y se dibuja sin color.
+  color_embedding_by: null
+
+comparison:   # comparación entre los algoritmos de una misma ejecución
+  # true: compara los algoritmos de clustering ejecutados (concordancia entre agrupamientos,
+  # tiempos y avisos sobre diferencias de preparación). Nunca elige un "mejor" modelo.
+  enabled: true
+  # true: mide el pico de memoria de Python/NumPy durante el ajuste (tracemalloc). Puede
+  # hacer el ajuste algo más lento; no incluye la memoria de bibliotecas nativas.
+  measure_memory: true
+  # true: además de comparar dentro de cada familia, genera la comparación GENERAL entre familias
+  # (comparison/informe_comparacion_general.md): qué se ejecutó, con qué preparación y variables, y la
+  # relación entre grupos y anomalías. Nunca elige un "mejor" modelo ni compara métricas incompatibles.
+  general: true
+
+# -----------------------------------------------------------------------------
+# ESTABILIDAD: ¿cambian los resultados si cambia la semilla aleatoria?
+# -----------------------------------------------------------------------------
+# Repite cada algoritmo que usa azar con varias semillas y mide cuánto se parecen los resultados
+# (clustering: ARI/NMI; reducción: solapamiento de vecindades y Procrustes; anomalías: Jaccard,
+# correlación de rangos y solapamiento top-k). Los algoritmos sin semilla (por ejemplo DBSCAN, LOF) son
+# deterministas y se informan como tales, sin repetirlos. Estabilidad NO es calidad: un resultado muy
+# estable puede ser igualmente poco útil, y uno inestable avisa de que depende del azar.
+stability:
+  # false: no se ejecuta esta etapa.
+  enabled: true
+  # Cuántas ejecuciones por algoritmo (con semillas distintas). La primera usa run.random_seed.
+  n_runs: 5
+  # Lista de semillas explícita (por ejemplo [42, 7, 99]) o null para usar run.random_seed, +1, +2...
+  seeds: null
+  # Familias a repetir: clustering, dimensionality_reduction y/o anomaly_detection.
+  families: [clustering, dimensionality_reduction, anomaly_detection]
+  # Lista de algoritmos concretos a repetir (por ejemplo [kmeans, isolation_forest]). [] = todos los
+  # habilitados de las familias indicadas.
+  algorithms: []
+  # true: en cada repetición se recalculan las medidas internas (Silhouette, trustworthiness...) para ver
+  # cuánto varían. false es más rápido y solo compara los resultados entre sí.
+  evaluate_each_run: true
+  # Si el ajuste principal de un algoritmo tardó más de estos segundos, NO se repite (cinco repeticiones
+  # multiplicarían el tiempo). Se informa como "no ejecutada" con el motivo. Sube el número si quieres repetirlo igual.
+  max_fit_seconds: 30
+  # k de los vecinos que se comparan entre dos representaciones reducidas (solapamiento de vecindades).
+  neighbors_k: 10
+  # Umbrales para DESCRIBIR la concordancia media entre repeticiones (no son criterios de calidad):
+  # por encima de high_agreement se dice "alta"; por debajo de low_agreement, "baja"; entre ambos, "moderada".
+  high_agreement: 0.9
+  # Ver arriba: por debajo de este valor la concordancia media se describe como "baja".
+  low_agreement: 0.7
+
+# -----------------------------------------------------------------------------
+# BARRIDOS: cómo cambian las medidas al variar k (clustering) o n_components (reducción)
+# -----------------------------------------------------------------------------
+# Ayudan a decidir el número de grupos o de dimensiones MIRANDO curvas. No eligen el valor por ti: las
+# medidas internas se contradicen a menudo y ninguna decide sola.
+sweeps:
+  # false: no se ejecuta esta etapa.
+  enabled: true
+  # Familias a barrer: clustering y/o dimensionality_reduction. Anomalías no tiene un número que barrer.
+  families: [clustering, dimensionality_reduction]
+  # Algoritmos concretos a barrer. [] = todos los habilitados que tengan un número de grupos o de componentes.
+  algorithms: []
+  # Si el ajuste principal de un algoritmo tardó más de estos segundos, NO se barre (el barrido lo ajustaría
+  # decenas de veces). Se informa como omitido con el motivo. Sube el número si quieres barrerlo igual.
+  max_fit_seconds: 30
+  # Menor número de grupos que se prueba (mínimo 2).
+  k_min: 2
+  # Mayor número de grupos que se prueba.
+  k_max: 8
+  # Mayor número de componentes que se prueba en reducción (se limita al número de columnas preparadas).
+  n_components_max: 10
+
+# -----------------------------------------------------------------------------
+# EXPORTACIÓN: dataset enriquecido y resúmenes en Excel / Parquet
+# -----------------------------------------------------------------------------
+# Los CSV ya se escriben en cada etapa. Aquí se unen en UN dataset enriquecido (tus columnas originales +
+# resultados, unidos por identificador, nunca por posición) con un diccionario de columnas que dice de
+# qué algoritmo, modelo y ejecución viene cada una. Todo va a reports/ejecucion_*/export/.
+export:
+  # false: no se genera la carpeta export/.
+  enabled: true
+  # true: libro de Excel con los RESÚMENES (parámetros, métricas, comparaciones). No contiene filas del dataset.
+  excel_summary: true
+  # true: Excel con el dataset enriquecido fila por fila (contiene tus datos y los identificadores).
+  excel_dataset: true
+  # Si el dataset tiene más filas que esto, NO se escribe el Excel por fila (se avisa; el límite de Excel es 1.048.576).
+  excel_dataset_max_rows: 100000
+  # true: dataset enriquecido en Parquet (conserva los tipos de las columnas).
+  parquet: true
+
+# -----------------------------------------------------------------------------
+# TRAZABILIDAD
+# -----------------------------------------------------------------------------
+# Cada ejecución escribe run_manifest.json: entrada (con hash), columnas usadas y excluidas, configuración,
+# versiones, semillas, parámetros de cada algoritmo y la lista de archivos generados. Nunca contiene valores
+# de tus registros.
+tracking:
+  # true: se calcula el SHA-256 de cada archivo generado (permite comprobar que nadie lo modificó después).
+  hash_outputs: true
+  # Los archivos más grandes que esto (en MB) no se incluyen en el cálculo de hashes (se registra su tamaño).
+  max_hash_file_mb: 200

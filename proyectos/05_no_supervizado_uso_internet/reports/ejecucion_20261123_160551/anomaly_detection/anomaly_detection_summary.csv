@@ -1,0 +1,5 @@
+﻿algorithm,status,detection_mode,n_rows,n_anomalies,anomaly_pct,threshold,score_name,score_direction,n_features_prepared,has_predict,has_score_samples,only_fit_predict,needs_refit,reusable,model_file,reference_status,roc_auc,average_precision,precision_at_k,fit_seconds,peak_memory_mb,n_plots,reason
+isolation_forest,ajustado,outlier_and_novelty,5032,252,5.0079,-0.6364854461686473,score_samples,lower_is_more_anomalous,24,True,True,False,False,True,anomaly_isolation_forest.joblib,no_configurada,,,,1.7666,1.87,4,
+local_outlier_factor,ajustado,outlier_detection,5032,1004,19.9523,-1.5,negative_outlier_factor_,lower_is_more_anomalous,24,False,False,True,True,False,,no_configurada,,,,1.7322,388.92,4,
+one_class_svm,ajustado,outlier_and_novelty,5032,257,5.1073,29.281762542116258,score_samples,lower_is_more_anomalous,24,True,True,False,False,True,anomaly_one_class_svm.joblib,no_configurada,,,,0.2991,2.5,4,
+elliptic_envelope,ajustado,outlier_and_novelty,5032,252,5.0079,-174046.36505230892,score_samples,lower_is_more_anomalous,4,True,True,False,False,True,anomaly_elliptic_envelope.joblib,no_configurada,,,,3.0911,4.31,4,

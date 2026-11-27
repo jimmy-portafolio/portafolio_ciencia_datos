@@ -1,0 +1,1528 @@
+order_id,customer_id,order_date,product_category,product_name,quantity,unit_price,total_amount,region,payment_method
+10295,2252,2024-05-15,Deportes,Pelota de Fútbol,6.0,21.23,127.38,Este,Transferencia
+11009,2347,2023-12-12,Ropa,Camiseta Algodón,2.0,13.62,27.24,Este,Tarjeta de débito
+11287,2372,2022-03-14,Hogar,Aspiradora,4.0,158.54,634.16,Oeste,Efectivo
+10044,2137,2024-08-27,Hogar,Cafetera,2.0,79.42,158.84,Norte,Tarjeta de débito
+11332,2279,2023-10-20,Hogar,Juego de Sábanas,3.0,59.26,177.78,Este,Tarjeta de crédito
+11238,2276,2024-03-02,Hogar,Lámpara LED,3.0,26.84,80.52,Centro,Tarjeta de crédito
+10761,2292,2024-05-03,Ropa,Camiseta Algodón,5.0,14.31,71.55,Este,Tarjeta de débito
+10733,2159,2022-02-24,Electrónica,"Monitor 24""",1.0,170.29,170.29,Norte,Tarjeta de débito
+10949,2312,2024-11-24,Deportes,Botella Térmica,4.0,13.5,54.0,Oeste,PayPal
+11284,2204,2024-04-03,Ropa,Chaqueta,1.0,103.06,103.06,Centro,PayPal
+10817,2374,2022-03-19,Libros,Libro de Cocina,4.0,28.51,114.04,Norte,Tarjeta de débito
+10384,2270,2024-10-24,Hogar,Set de Cuchillos,2.0,68.51,137.02,Norte,Tarjeta de débito
+11248,2250,2022-09-18,Electrónica,Auriculares Bluetooth,5.0,51.17,255.85,Oeste,Tarjeta de crédito
+10072,2087,2024-12-04,Hogar,Cafetera,2.0,79.1,158.2,Norte,Tarjeta de crédito
+10351,2081,2023-04-04,Ropa,Camiseta Algodón,,14.53,43.59,Centro,Tarjeta de crédito
+10410,2106,2024-06-25,Libros,Libro de Cocina,2.0,26.58,53.16,Sur,Tarjeta de crédito
+10681,2029,2024-06-05,Electrónica,Webcam HD,,40.03,80.06,Este,PayPal
+11150,2081,2022-05-21,Libros,Manual de Python,3.0,40.89,122.67,Este,PayPal
+10877,2050,2023-01-19,Hogar,Aspiradora,4.0,147.75,591.0,Norte,Transferencia
+10468,2338,2024-12-10,Libros,Manual de Python,1.0,37.91,37.91,Norte,Tarjeta de crédito
+10732,2145,2024-09-28,Electrónica,Cargador USB-C,3.0,19.91,59.73,Este,Transferencia
+10631,2112,2023-11-12,Libros,Libro de Cocina,3.0,29.03,87.09,Norte,
+11478,2067,2023-08-25,Libros,Manual de Python,4.0,44.12,176.48,Sur,Transferencia
+10748,2083,2022-11-02,Hogar,Set de Cuchillos,2.0,59.26,118.52,Norte,Efectivo
+10757,2161,2022-12-28,Hogar,Aspiradora,4.0,127.21,508.84,Norte,Transferencia
+11063,2244,2023-01-11,Electrónica,Webcam HD,4.0,38.47,153.88,Oeste,Tarjeta de crédito
+11083,2162,2023-05-13,Libros,Atlas Mundial,3.0,33.89,101.67,Este,Tarjeta de débito
+11017,2141,2022-05-23,Ropa,Jeans,2.0,47.01,94.02,Norte,Tarjeta de crédito
+10975,2015,2024-08-12,Hogar,Lámpara LED,3.0,27.37,82.11,Sur,Efectivo
+10475,2326,2022-12-07,Electrónica,Teclado Mecánico,3.0,74.22,222.66,Sur,Efectivo
+10841,2042,2022-10-06,Electrónica,Cargador USB-C,1.0,17.79,17.79,Oeste,PayPal
+10141,2190,2024-07-17,Hogar,Cafetera,3.0,86.37,259.11,Este,
+11368,2222,,Electrónica,Auriculares Bluetooth,4.0,51.21,204.84,Centro,Tarjeta de crédito
+10180,2156,2024-05-08,Deportes,Pelota de Fútbol,2.0,21.37,42.74,Sur,Tarjeta de débito
+10355,2175,2022-04-20,Hogar,Set de Cuchillos,2.0,62.97,125.94,Oeste,PayPal
+11458,2377,2022-08-23,Hogar,Lámpara LED,3.0,23.14,69.42,Este,
+10718,2118,2022-08-15,Electrónica,Teclado Mecánico,3.0,65.28,195.84,Oeste,Tarjeta de crédito
+10790,2342,2024-06-17,Ropa,Jeans,1.0,45.57,45.57,Norte,Efectivo
+10739,2004,2024-07-26,Hogar,Aspiradora,1.0,136.44,136.44,Norte,Tarjeta de crédito
+11303,2120,2022-05-27,Deportes,Pelota de Fútbol,4.0,23.23,92.92,Sur,Efectivo
+10455,2363,2022-01-27,Electrónica,Cargador USB-C,5.0,19.56,97.8,Este,Transferencia
+11217,2241,2023-03-19,Hogar,Cafetera,5.0,81.07,405.35,Oeste,PayPal
+11078,2022,2022-03-15,Hogar,Aspiradora,3.0,149.31,447.93,Este,Tarjeta de crédito
+10836,2037,2023-13-45,Ropa,Zapatillas,3.0,70.88,212.64,Norte,Tarjeta de crédito
+10038,2075,2023-07-16,Hogar,Lámpara LED,3.0,27.78,83.34,Oeste,Transferencia
+11133,2101,2023-08-08,Electrónica,Webcam HD,2.0,42.35,84.7,Este,Efectivo
+10061,2106,2022-08-04,Ropa,Jeans,3.0,53.91,161.73,Este,Efectivo
+10884,2271,2023-03-15,Hogar,Cafetera,2.0,87.39,174.78,Norte,
+10096,2140,2023-03-06,Ropa,Zapatillas,,72.66,363.3,Norte,Efectivo
+11079,2191,2022-02-11,Ropa,Jeans,2.0,48.42,96.84,Oeste,Transferencia
+10264,2119,2024-10-25,Electrónica,Cargador USB-C,2.0,16.76,33.52,Oeste,Efectivo
+11384,2287,2024-03-18,Libros,Libro de Cocina,1.0,26.89,26.89,Este,Efectivo
+10147,2289,2024-12-24,Hogar,Aspiradora,4.0,138.42,553.68,Este,Tarjeta de débito
+10621,2375,2022-01-10,Deportes,Botella Térmica,2.0,15.59,31.18,Centro,Efectivo
+10612,2243,2024-05-24,Ropa,Zapatillas,4.0,82.88,331.52,Sur,Tarjeta de crédito
+10408,2037,2024-01-21,Deportes,Bicicleta Estática,4.0,362.13,1448.52,Sur,Transferencia
+10433,2079,2022-07-25,Ropa,Jeans,2.0,47.72,95.44,Este,Tarjeta de crédito
+11382,2167,2023-12-02,Electrónica,Auriculares Bluetooth,2.0,44.57,89.14,Norte,Efectivo
+10326,2123,2024-01-24,Ropa,Zapatillas,2.0,77.81,155.62,Norte,Tarjeta de crédito
+10415,2295,2023-03-23,Electrónica,"Monitor 24""",2.0,179.19,358.38,Este,Tarjeta de débito
+11443,2392,2024-03-13,Electrónica,Webcam HD,5.0,45.85,229.25,Centro,Efectivo
+10117,2264,2022-07-27,Deportes,Bicicleta Estática,3.0,324.44,973.32,Oeste,Tarjeta de crédito
+10112,2007,2023-03-29,Electrónica,Webcam HD,2.0,36.08,72.16,Este,Efectivo
+10102,2056,2023-07-12,Ropa,Camiseta Algodón,,16.49,32.98,Norte,Transferencia
+11232,2043,2024-07-26,Ropa,Gorra,4.0,12.3,49.2,Norte,Efectivo
+10364,2315,2022-12-04,Electrónica,Cargador USB-C,2.0,19.97,39.94,Sur,Tarjeta de débito
+10201,2129,2023-11-03,Deportes,Botella Térmica,1.0,13.5,13.5,Este,Tarjeta de débito
+11294,2326,2024-08-06,Hogar,Lámpara LED,5.0,23.71,118.55,Norte,Tarjeta de crédito
+11265,2186,2024-07-06,Ropa,Chaqueta,3.0,94.14,282.42,Norte,Tarjeta de crédito
+11422,2365,2022-06-11,Hogar,Set de Cuchillos,2.0,64.55,129.1,Sur,Tarjeta de débito
+10489,2277,2022-08-31,Ropa,Chaqueta,2.0,89.98,179.96,Norte,Transferencia
+10142,2131,2022-10-11,Hogar,Cafetera,3.0,97.26,291.78,Sur,Tarjeta de crédito
+10694,2312,2022-11-03,Hogar,Juego de Sábanas,2.0,54.3,108.6,Norte,Tarjeta de crédito
+10928,2230,2024-04-26,Deportes,Pelota de Fútbol,2.0,24.71,49.42,Oeste,Tarjeta de débito
+11203,2048,2024-03-25,Deportes,Mancuernas 10kg,5.0,39.93,199.65,Sur,Tarjeta de crédito
+10173,2288,2022-05-16,Electrónica,"Monitor 24""",1.0,201.82,201.82,Norte,Transferencia
+11026,2296,2022-12-18,Hogar,Lámpara LED,1.0,27.35,27.35,Oeste,Efectivo
+11341,2066,2024-03-20,Electrónica,Auriculares Bluetooth,4.0,46.41,185.64,Centro,Tarjeta de crédito
+11439,2300,2022-07-30,Libros,Manual de Python,5.0,42.26,211.3,Centro,Efectivo
+10128,2278,2023-07-23,Electrónica,Cargador USB-C,5.0,17.3,86.5,Norte,Tarjeta de crédito
+10565,2156,2022-11-25,Ropa,Zapatillas,3.0,69.95,209.85,Norte,Efectivo
+11084,2081,2022-07-19,Deportes,Bicicleta Estática,3.0,291.62,874.86,Norte,Tarjeta de crédito
+10587,2385,2022-12-04,Electrónica,"Monitor 24""",3.0,174.38,523.14,Norte,Tarjeta de débito
+10532,2180,2024-04-08,Ropa,Camiseta Algodón,2.0,16.49,32.98,Sur,Tarjeta de débito
+10505,2013,2023-10-14,Ropa,Camiseta Algodón,4.0,14.01,56.04,Este,Transferencia
+10934,2279,2023-04-13,Deportes,Bicicleta Estática,4.0,358.71,1434.84,Sur,Tarjeta de débito
+10064,2162,2022-09-01,Deportes,Pelota de Fútbol,4.0,21.34,85.36,Sur,Efectivo
+10611,2311,2023-03-13,Ropa,Chaqueta,2.0,96.83,193.66,Norte,PayPal
+10336,2157,2023-01-13,Ropa,Jeans,2.0,45.28,90.56,Este,Tarjeta de débito
+10059,2106,2023-09-16,Electrónica,Teclado Mecánico,1.0,70.89,70.89,Sur,Tarjeta de débito
+10211,2362,2022-12-19,Ropa,Gorra,2.0,12.97,25.94,Norte,Tarjeta de crédito
+10695,2106,2024-06-02,Libros,Manual de Python,6.0,47.96,287.76,Norte,Tarjeta de débito
+10453,2125,2023-03-31,Ropa,Chaqueta,2.0,95.23,190.46,Este,Transferencia
+10413,2010,2022-04-15,Electrónica,Teclado Mecánico,6.0,79.83,478.98,Sur,
+10916,2124,2023-11-29,Libros,Novela Histórica,6.0,14.62,87.72,Sur,Tarjeta de débito
+10375,2056,2024-04-20,Electrónica,Webcam HD,3.0,44.12,132.36,Sur,Tarjeta de débito
+10908,2331,2023-02-01,Electrónica,Cargador USB-C,6.0,17.41,104.46,Centro,Tarjeta de débito
+11091,2097,2022-09-08,Electrónica,Webcam HD,5.0,36.57,182.85,Norte,Efectivo
+10118,2055,,Ropa,Zapatillas,5.0,80.47,402.35,Norte,Tarjeta de débito
+11387,2035,2023-10-04,Ropa,Jeans,3.0,47.17,141.51,Norte,Tarjeta de crédito
+10703,2306,2024-05-12,Electrónica,Teclado Mecánico,1.0,69.81,69.81,Norte,
+10207,2390,2022-01-09,Electrónica,Cargador USB-C,3.0,20.63,61.89,Oeste,Tarjeta de débito
+11052,2050,2023-06-22,Electrónica,Teclado Mecánico,1.0,77.89,77.89,Oeste,Efectivo
+10610,2298,2023-04-06,Hogar,Aspiradora,3.0,136.15,408.45,Norte,Tarjeta de débito
+10362,2191,2022-02-04,Electrónica,Webcam HD,,41.19,164.76,Norte,Tarjeta de crédito
+10205,2199,2024-09-29,Electrónica,Teclado Mecánico,2.0,63.98,127.96,Norte,Tarjeta de crédito
+10028,2047,2023-10-02,Electrónica,Webcam HD,2.0,40.24,80.48,Sur,Tarjeta de crédito
+11147,2026,2022-06-02,Deportes,Esterilla Yoga,3.0,19.01,57.03,Este,Tarjeta de débito
+10010,2019,2023-08-30,Hogar,Set de Cuchillos,1.0,66.27,66.27,Norte,Tarjeta de crédito
+10818,2162,2022-07-19,Ropa,Gorra,2.0,12.27,24.54,Norte,Tarjeta de débito
+10903,2009,2022-11-26,Electrónica,"Monitor 24""",4.0,177.01,708.04,Norte,Tarjeta de crédito
+11107,2076,2024-03-16,Electrónica,Auriculares Bluetooth,3.0,41.53,124.59,Este,PayPal
+11096,2333,2024-01-30,Hogar,Cafetera,2.0,82.15,164.3,Este,Tarjeta de débito
+11313,2096,2023-04-11,Ropa,Jeans,3.0,50.37,151.11,Centro,Tarjeta de débito
+10875,2051,2022-08-04,Ropa,Zapatillas,4.0,85.58,342.32,Este,Tarjeta de crédito
+10937,2025,2024-08-05,Libros,Libro de Cocina,3.0,31.54,94.62,Sur,Tarjeta de crédito
+10701,2319,2023-09-22,Electrónica,Auriculares Bluetooth,3.0,44.56,133.68,Este,Tarjeta de débito
+10519,2012,2022-05-06,Electrónica,Webcam HD,5.0,41.58,207.9,Sur,Tarjeta de débito
+11213,2053,2022-02-11,Ropa,Chaqueta,6.0,83.41,500.46,Norte,Transferencia
+10349,2208,2023-05-12,Ropa,Camiseta Algodón,4.0,17.13,68.52,Norte,Efectivo
+11276,2054,2022-03-28,Hogar,Aspiradora,4.0,155.01,620.04,Norte,Tarjeta de crédito
+10859,2268,2023-04-23,Hogar,Juego de Sábanas,2.0,62.52,125.04,Norte,PayPal
+11268,2373,2023-04-07,Libros,Cuento Infantil,2.0,8.79,17.58,Norte,Tarjeta de débito
+10665,2044,2022-09-03,Hogar,Cafetera,3.0,91.1,273.3,Este,Tarjeta de débito
+10618,2185,2024-04-16,Hogar,Cafetera,2.0,89.27,178.54,Centro,Transferencia
+10314,2144,2023-01-18,Hogar,Juego de Sábanas,2.0,60.14,120.28,Norte,Tarjeta de crédito
+10168,2066,2022-03-10,Deportes,Mancuernas 10kg,2.0,35.7,71.4,Sur,Efectivo
+10359,2221,2022-11-25,Hogar,Lámpara LED,1.0,23.3,23.3,Norte,Tarjeta de crédito
+10622,2208,2022-12-19,Hogar,Juego de Sábanas,,57.9,289.5,Sur,Tarjeta de débito
+10018,2313,2022-11-06,Electrónica,Teclado Mecánico,5.0,68.45,342.25,Sur,Efectivo
+11103,2259,2022-12-04,Deportes,Pelota de Fútbol,2.0,24.33,48.66,Norte,PayPal
+11169,2398,2023-02-09,Deportes,Esterilla Yoga,3.0,18.98,56.94,Norte,Tarjeta de crédito
+10838,2315,2023-10-29,Libros,Libro de Cocina,,29.39,88.17,Norte,Tarjeta de crédito
+11027,2081,2024-11-27,Libros,Manual de Python,3.0,39.3,117.9,Sur,Tarjeta de crédito
+10119,2055,2024-12-12,Hogar,Lámpara LED,3.0,22.61,67.83,Centro,Tarjeta de débito
+11151,2014,2023-09-11,Electrónica,Teclado Mecánico,3.0,71.84,215.52,Norte,PayPal
+11435,2219,2022-07-12,Electrónica,"Monitor 24""",4.0,167.74,670.96,Oeste,Tarjeta de débito
+11070,2160,2023-05-16,Hogar,Lámpara LED,3.0,25.8,77.4,Sur,Transferencia
+10416,2169,2024-03-14,Electrónica,"Monitor 24""",2.0,176.66,353.32,Sur,Tarjeta de crédito
+10263,2025,2023-04-05,Hogar,Aspiradora,6.0,131.4,788.4,Sur,Transferencia
+10511,2324,2022-12-08,Electrónica,Cargador USB-C,3.0,19.64,58.92,Sur,Tarjeta de débito
+10598,2170,2022-01-09,Ropa,Chaqueta,4.0,103.24,412.96,Sur,Tarjeta de crédito
+10896,2240,2022-06-21,Libros,Cuento Infantil,3.0,9.84,29.52,Este,Tarjeta de débito
+11269,2329,2022-04-30,Hogar,Lámpara LED,3.0,24.74,74.22,Norte,Efectivo
+10741,2233,2024-05-19,Electrónica,Teclado Mecánico,4.0,72.38,289.52,Norte,Efectivo
+10448,2291,2024-05-21,Ropa,Chaqueta,6.0,102.51,615.06,Este,Tarjeta de débito
+10871,2323,2024-10-01,Deportes,Pelota de Fútbol,4.0,20.84,83.36,Norte,Tarjeta de crédito
+10024,2097,2023-01-06,Libros,Novela Histórica,90.0,15.91,1431.9,Oeste,Tarjeta de crédito
+10242,2195,2024-03-10,Deportes,Mancuernas 10kg,2.0,37.53,75.06,Norte,PayPal
+10490,2102,2024-03-02,Ropa,Zapatillas,7.0,67.63,473.41,Norte,Tarjeta de crédito
+10672,2397,2023-07-05,Ropa,Camiseta Algodón,2.0,15.29,30.58,Sur,Efectivo
+10507,2164,2023-01-07,Hogar,Set de Cuchillos,2.0,64.67,129.34,Sur,PayPal
+10253,2345,2023-12-29,Hogar,Lámpara LED,4.0,28.36,113.44,Norte,Tarjeta de crédito
+10542,2208,2023-10-07,Ropa,Chaqueta,3.0,95.61,286.83,Norte,Transferencia
+10187,2304,2023-03-29,Hogar,Aspiradora,3.0,130.32,390.96,Sur,Efectivo
+11129,2057,2022-08-28,Ropa,Chaqueta,5.0,88.91,444.55,Norte,Tarjeta de débito
+10862,2101,2024-08-07,Ropa,Zapatillas,3.0,69.53,208.59,Sur,Tarjeta de débito
+10607,2051,2023-12-14,Deportes,Mancuernas 10kg,6.0,38.78,232.68,Sur,Tarjeta de débito
+10397,2317,2022-11-24,Deportes,Esterilla Yoga,7.0,21.06,147.42,Oeste,Transferencia
+11206,2299,2024-04-15,Electrónica,Cargador USB-C,2.0,19.43,38.86,Este,Tarjeta de débito
+11414,2309,2022-07-10,Libros,Atlas Mundial,4.0,33.33,133.32,Oeste,Transferencia
+11476,2289,2023-12-11,Hogar,Juego de Sábanas,5.0,61.05,305.25,Sur,PayPal
+11125,2194,2022-04-26,Hogar,Aspiradora,3.0,130.22,390.66,Oeste,Efectivo
+10014,2310,2024-04-22,Deportes,Bicicleta Estática,2.0,296.0,592.0,Sur,
+10109,2376,2024-11-28,Electrónica,Cargador USB-C,5.0,18.89,94.45,Sur,Transferencia
+10982,2278,2022-08-03,Deportes,Pelota de Fútbol,2.0,22.08,44.16,Norte,
+10393,2299,2023-12-18,Ropa,Zapatillas,3.0,69.38,208.14,Norte,Transferencia
+11405,2395,2024-07-18,Electrónica,Teclado Mecánico,6.0,70.52,423.12,Sur,Tarjeta de crédito
+10682,2133,2023-04-02,Electrónica,Auriculares Bluetooth,3.0,47.45,142.35,Centro,PayPal
+10035,2348,2024-09-08,Hogar,Lámpara LED,1.0,27.54,27.54,Centro,Tarjeta de crédito
+10370,2143,2024-10-03,Libros,Novela Histórica,1.0,18.01,18.01,Este,Tarjeta de débito
+10099,2333,2024-11-18,Electrónica,Auriculares Bluetooth,4.0,49.57,198.28,Norte,Tarjeta de crédito
+11090,2055,2024-05-01,Hogar,Set de Cuchillos,1.0,66.95,66.95,Norte,
+11035,2382,2022-01-15,Hogar,Cafetera,3.0,92.9,278.7,Norte,Tarjeta de débito
+10288,2209,2023-02-11,Hogar,Juego de Sábanas,2.0,57.68,115.36,Oeste,PayPal
+10830,2040,2024-03-27,Electrónica,Auriculares Bluetooth,4.0,46.94,187.76,Este,Tarjeta de crédito
+11087,2380,2023-06-01,Deportes,Mancuernas 10kg,3.0,41.51,124.53,Norte,PayPal
+10446,2292,2023-07-30,Ropa,Zapatillas,4.0,86.13,344.52,Norte,Tarjeta de crédito
+10508,2278,,Deportes,Botella Térmica,3.0,13.15,39.45,Norte,PayPal
+10286,2289,2022-10-20,Hogar,Cafetera,2.0,90.39,180.78,Sur,Tarjeta de débito
+10325,2006,2023-05-10,Deportes,Esterilla Yoga,2.0,19.44,38.88,Este,Tarjeta de crédito
+10644,2140,2024-12-02,Electrónica,"Monitor 24""",6.0,196.06,1176.36,Norte,Tarjeta de crédito
+11074,2211,2023-10-16,Libros,Cuento Infantil,2.0,9.25,18.5,Este,Efectivo
+10025,2079,2024-04-06,Deportes,Mancuernas 10kg,3.0,39.9,119.7,Sur,PayPal
+10111,2344,2024-01-02,Hogar,Cafetera,2.0,77.79,155.58,Este,Tarjeta de débito
+10016,2014,2022-12-21,Electrónica,"Monitor 24""",5.0,163.16,815.8,Sur,Tarjeta de crédito
+11173,2371,2022-04-10,Electrónica,"Monitor 24""",4.0,172.03,688.12,Este,Efectivo
+11371,2269,2023-08-25,Electrónica,"Monitor 24""",2.0,174.51,349.02,Oeste,Tarjeta de crédito
+10714,2315,2024-05-25,Libros,Manual de Python,2.0,43.44,86.88,Oeste,
+10756,2171,2024-07-30,Electrónica,Teclado Mecánico,6.0,65.25,391.5,Este,Tarjeta de crédito
+10148,2148,2023-02-10,Ropa,Gorra,3.0,12.97,38.91,Oeste,Tarjeta de crédito
+11454,2392,2022-10-05,Libros,Atlas Mundial,2.0,38.66,77.32,Centro,Tarjeta de crédito
+10431,2046,2024-03-24,Libros,Manual de Python,2.0,40.67,81.34,Oeste,Tarjeta de débito
+10229,2048,2023-06-14,Ropa,Zapatillas,4.0,71.58,286.32,Norte,Transferencia
+11353,2068,2022-10-15,Hogar,Cafetera,4.0,92.83,371.32,Este,Tarjeta de débito
+10709,2137,2023-07-17,Hogar,Cafetera,2.0,88.12,176.24,Oeste,PayPal
+10752,2360,2022-09-21,Hogar,Aspiradora,2.0,128.19,256.38,Oeste,PayPal
+10186,2119,2022-10-21,Ropa,Gorra,3.0,11.37,34.11,Norte,Tarjeta de crédito
+10684,2274,2022-01-28,Hogar,Cafetera,3.0,80.17,240.51,Oeste,Efectivo
+11099,2285,2023-02-22,Deportes,Bicicleta Estática,1.0,340.39,340.39,Sur,Tarjeta de débito
+11228,2064,2023-03-16,Hogar,Aspiradora,4.0,151.94,607.76,Sur,PayPal
+10954,2152,2022-06-25,Electrónica,Cargador USB-C,4.0,17.42,69.68,Oeste,Tarjeta de crédito
+10100,2112,2024-04-07,Libros,Manual de Python,2.0,43.5,87.0,Sur,PayPal
+10005,2058,2024-06-03,Electrónica,Webcam HD,6.0,37.22,223.32,Este,Transferencia
+11252,2074,2022-07-01,Electrónica,Teclado Mecánico,5.0,75.4,377.0,Oeste,Tarjeta de crédito
+10047,2285,2022-12-13,Hogar,Aspiradora,1.0,127.26,127.26,Sur,PayPal
+11320,2381,2024-07-25,Deportes,Pelota de Fútbol,,23.18,46.36,Centro,Transferencia
+10946,2274,2023-12-27,Electrónica,Webcam HD,1.0,36.28,36.28,Sur,PayPal
+10194,2286,2024-11-05,Deportes,Pelota de Fútbol,4.0,22.87,91.48,Norte,Tarjeta de crédito
+11239,2290,2023-05-14,Electrónica,Webcam HD,4.0,36.33,145.32,Sur,Transferencia
+11234,2390,2024-05-02,Ropa,Jeans,2.0,48.77,97.54,Norte,Transferencia
+10190,2012,2024-02-04,Electrónica,Cargador USB-C,3.0,20.41,61.23,Centro,Tarjeta de crédito
+10027,2209,2023-12-03,Hogar,Lámpara LED,3.0,27.43,82.29,Centro,Tarjeta de crédito
+10863,2364,2022-07-09,Deportes,Mancuernas 10kg,7.0,42.74,299.18,Centro,Tarjeta de crédito
+11047,2121,2022-11-25,Electrónica,"Monitor 24""",1.0,203.02,203.02,Norte,Tarjeta de crédito
+11171,2332,2023-10-02,Hogar,Juego de Sábanas,3.0,54.37,163.11,Este,Transferencia
+10675,2289,2024-04-08,Ropa,Zapatillas,3.0,68.86,206.58,Sur,Efectivo
+11263,2007,2022-06-16,Hogar,Juego de Sábanas,2.0,54.77,109.54,Este,Tarjeta de crédito
+10582,2009,2023-12-20,Ropa,Zapatillas,2.0,78.78,157.56,Este,Tarjeta de débito
+11455,2080,2022-12-18,Hogar,Aspiradora,4.0,158.89,635.56,Este,Tarjeta de crédito
+11434,2290,2024-05-23,Electrónica,Auriculares Bluetooth,4.0,42.26,169.04,Sur,Tarjeta de crédito
+10472,2227,2024-04-08,Hogar,Aspiradora,2.0,128.18,256.36,Oeste,PayPal
+11296,2104,2022-09-17,Hogar,Set de Cuchillos,2.0,60.61,121.22,Centro,Transferencia
+11059,2280,2023-02-20,Ropa,Jeans,4.0,43.58,174.32,Oeste,Efectivo
+10329,2189,2024-08-03,Ropa,Jeans,2.0,47.48,94.96,Sur,Tarjeta de débito
+10114,2174,2023-11-15,Ropa,Gorra,3.0,11.1,33.3,Oeste,Tarjeta de débito
+11165,2153,2023-02-27,Electrónica,Webcam HD,2.0,38.43,76.86,Norte,PayPal
+10052,2325,2022-08-24,Electrónica,Auriculares Bluetooth,4.0,49.78,199.12,Norte,Transferencia
+10922,2334,2024-08-12,Deportes,Bicicleta Estática,2.0,305.69,611.38,Norte,Tarjeta de débito
+10250,2047,2024-04-19,Hogar,Juego de Sábanas,3.0,58.47,175.41,Norte,Tarjeta de crédito
+10563,2396,2023-11-28,Deportes,Esterilla Yoga,2.0,21.98,43.96,Norte,Tarjeta de crédito
+10501,2011,2022-10-20,Ropa,Camiseta Algodón,2.0,13.99,27.98,Sur,Tarjeta de crédito
+11328,2110,2023-10-11,Ropa,Chaqueta,1.0,102.17,102.17,Centro,Tarjeta de crédito
+11489,2375,2024-12-06,Libros,Atlas Mundial,2.0,34.79,69.58,Centro,Efectivo
+10287,2080,2023-12-26,Electrónica,Auriculares Bluetooth,,43.65,130.95,Norte,Transferencia
+10976,2308,2024-03-06,Ropa,Zapatillas,4.0,68.72,274.88,Centro,Tarjeta de crédito
+10260,2273,2022-04-02,Ropa,Chaqueta,4.0,88.24,352.96,Sur,Tarjeta de débito
+10944,2290,2024-12-17,Hogar,Set de Cuchillos,4.0,68.72,274.88,Este,PayPal
+10833,2052,2024-10-03,Hogar,Set de Cuchillos,2.0,68.29,136.58,Norte,Tarjeta de crédito
+10735,2068,2023-02-02,Electrónica,Teclado Mecánico,3.0,1500.0,197.91,Oeste,Tarjeta de débito
+10649,2387,2022-12-12,Ropa,Gorra,4.0,12.96,51.84,Este,Tarjeta de crédito
+11483,2355,2022-02-12,Ropa,Gorra,5.0,11.18,55.9,Este,Tarjeta de crédito
+11143,2185,2024-02-05,Deportes,Pelota de Fútbol,5.0,23.56,117.8,Norte,
+10165,2259,2022-09-12,Ropa,Camiseta Algodón,4.0,16.4,65.6,Norte,Efectivo
+10279,2104,2023-02-28,Deportes,Botella Térmica,3.0,15.21,45.63,Norte,Tarjeta de crédito
+11243,2086,2022-08-15,Hogar,Set de Cuchillos,5.0,62.13,310.65,Centro,Tarjeta de crédito
+10208,2299,2022-05-01,Ropa,Gorra,2.0,13.49,26.98,Centro,Tarjeta de crédito
+10276,2326,2023-01-18,Hogar,Set de Cuchillos,8.0,66.13,529.04,Oeste,Tarjeta de débito
+10839,2347,2023-01-26,Hogar,Set de Cuchillos,2.0,56.66,113.32,Norte,
+10789,2268,2022-02-10,Deportes,Botella Térmica,3.0,12.97,38.91,Norte,Efectivo
+10285,2330,2024-09-07,Ropa,Chaqueta,2.0,88.86,177.72,Este,Transferencia
+11319,2349,2022-09-14,Deportes,Botella Térmica,3.0,14.89,44.67,Sur,Tarjeta de crédito
+10996,2068,2024-08-04,Hogar,Juego de Sábanas,4.0,61.9,247.6,Norte,Efectivo
+10021,2281,2023-01-12,Deportes,Mancuernas 10kg,2.0,40.56,81.12,Norte,Tarjeta de crédito
+11116,2071,2024-06-22,Electrónica,"Monitor 24""",2.0,191.01,382.02,Oeste,Efectivo
+10465,2025,2023-02-21,Ropa,Jeans,3.0,48.95,146.85,Norte,Tarjeta de débito
+11095,2146,2024-01-04,Ropa,Gorra,3.0,11.15,33.45,Este,Tarjeta de crédito
+10398,2186,2022-07-29,Hogar,Set de Cuchillos,1.0,67.5,67.5,Este,
+10417,2370,2023-06-09,Electrónica,Webcam HD,3.0,41.1,123.3,Centro,Tarjeta de crédito
+10182,2330,2022-12-26,Libros,Novela Histórica,2.0,14.82,29.64,Norte,Tarjeta de crédito
+11406,2323,2023-03-04,Hogar,Set de Cuchillos,6.0,61.38,368.28,Sur,Tarjeta de débito
+11251,2276,2023-06-23,Electrónica,"Monitor 24""",3.0,176.82,530.46,Oeste,Transferencia
+10805,2077,2022-01-21,Electrónica,Auriculares Bluetooth,4.0,41.51,166.04,Norte,Transferencia
+11344,2041,2022-08-21,Ropa,Jeans,3.0,53.99,161.97,Norte,Efectivo
+10548,2365,2024-06-22,Electrónica,Cargador USB-C,2.0,17.66,35.32,Este,Tarjeta de débito
+10858,2090,2022-11-30,Deportes,Pelota de Fútbol,4.0,19.92,79.68,Este,Efectivo
+11460,2277,2023-03-01,Hogar,Aspiradora,1.0,128.28,128.28,Norte,Transferencia
+10379,2027,2022-02-02,Hogar,Set de Cuchillos,,55.1,110.2,Este,Tarjeta de crédito
+10129,2377,2024-03-05,Electrónica,"Monitor 24""",2.0,163.98,327.96,Oeste,Tarjeta de débito
+11198,2386,,Ropa,Camiseta Algodón,4.0,14.2,56.8,Sur,Tarjeta de débito
+11250,2228,2022-10-23,Libros,Manual de Python,2.0,38.11,76.22,Oeste,Tarjeta de débito
+10889,2186,2024-01-15,Electrónica,Auriculares Bluetooth,4.0,41.17,164.68,Centro,Tarjeta de crédito
+10331,2035,2022-02-19,Ropa,Zapatillas,5.0,78.31,391.55,Norte,Efectivo
+10834,2260,2024-03-25,Ropa,Zapatillas,2.0,67.57,135.14,Oeste,Tarjeta de crédito
+11493,2107,2023-10-23,Ropa,Zapatillas,1.0,85.2,85.2,Centro,PayPal
+10152,2260,2023-01-02,Libros,Manual de Python,2.0,38.44,76.88,Norte,Tarjeta de crédito
+10987,2344,2024-06-17,Hogar,Juego de Sábanas,5.0,59.49,297.45,Centro,Tarjeta de crédito
+10327,2001,2024-05-18,Deportes,Pelota de Fútbol,4.0,21.81,87.24,Sur,Transferencia
+10654,2098,2023-12-20,Electrónica,"Monitor 24""",,203.11,203.11,Norte,Tarjeta de crédito
+11003,2187,2024-10-09,Electrónica,Auriculares Bluetooth,2.0,41.81,83.62,Este,Transferencia
+10947,2067,2023-12-07,Ropa,Camiseta Algodón,2.0,13.57,27.14,Norte,Tarjeta de crédito
+10638,2065,2024-10-28,Ropa,Chaqueta,2.0,89.05,178.1,Norte,Tarjeta de crédito
+10566,2196,2022-04-08,Ropa,Jeans,3.0,53.81,161.43,Este,Tarjeta de débito
+11286,2034,2024-01-10,Libros,Atlas Mundial,5.0,31.95,159.75,Este,Tarjeta de crédito
+10427,2329,2022-08-19,Electrónica,"Monitor 24""",2.0,188.28,376.56,Este,Efectivo
+10926,2252,2022-03-26,Electrónica,"Monitor 24""",3.0,176.47,529.41,Norte,PayPal
+11363,2181,2022-01-07,Ropa,Chaqueta,2.0,82.25,164.5,Oeste,Efectivo
+10673,2006,2024-01-24,Libros,Libro de Cocina,3.0,28.92,86.76,Oeste,Efectivo
+11117,2071,2024-05-08,Electrónica,Auriculares Bluetooth,4.0,43.74,174.96,Sur,Tarjeta de débito
+11021,2100,2022-08-28,Libros,Novela Histórica,3.0,16.51,49.53,Oeste,Transferencia
+11241,2232,2024-05-29,Deportes,Mancuernas 10kg,2.0,36.68,73.36,Oeste,Tarjeta de crédito
+10702,2238,2024-06-24,Hogar,Juego de Sábanas,65.0,58.55,3805.75,Norte,Tarjeta de débito
+10541,2275,2024-01-13,Libros,Atlas Mundial,1.0,37.94,37.94,Oeste,Tarjeta de débito
+10056,2093,2023-01-13,Deportes,Esterilla Yoga,6.0,22.43,134.58,Oeste,Tarjeta de débito
+11358,2270,2024-06-20,Hogar,Juego de Sábanas,2.0,61.29,122.58,Oeste,Tarjeta de crédito
+11289,2041,2023-07-09,Hogar,Aspiradora,3.0,148.81,446.43,Sur,Tarjeta de crédito
+11207,2390,2022-03-24,Ropa,Gorra,1.0,13.02,13.02,Norte,Efectivo
+10352,2397,2024-01-01,Electrónica,Cargador USB-C,3.0,19.65,58.95,Este,Efectivo
+10347,2146,2024-07-01,Libros,Atlas Mundial,3.0,38.38,115.14,Norte,Transferencia
+10902,2151,0000-00-00,Electrónica,Cargador USB-C,2.0,16.4,32.8,Este,Tarjeta de crédito
+10171,2166,2022-06-29,Hogar,Aspiradora,4.0,143.26,573.04,Este,PayPal
+10594,2309,2024-11-21,Ropa,Chaqueta,3.0,83.36,250.08,Este,Tarjeta de crédito
+10814,2161,2022-05-03,Ropa,Chaqueta,3.0,95.71,287.13,Norte,Efectivo
+11365,2328,2023-10-11,Hogar,Cafetera,3.0,79.38,238.14,Sur,Tarjeta de débito
+10309,2221,2022-06-08,Electrónica,Auriculares Bluetooth,1.0,48.47,48.47,Centro,Tarjeta de crédito
+10265,2086,2024-10-12,Libros,Libro de Cocina,5.0,31.68,158.4,Este,Transferencia
+10688,2330,2022-09-11,Libros,Cuento Infantil,4.0,8.84,35.36,Sur,Tarjeta de débito
+10740,2137,2024-05-01,Hogar,Set de Cuchillos,4.0,66.61,266.44,Norte,Efectivo
+10514,2126,2023-04-16,Hogar,Lámpara LED,5.0,27.02,135.1,Centro,Tarjeta de crédito
+10502,2167,2022-04-29,Libros,Atlas Mundial,3.0,35.2,105.6,Oeste,Tarjeta de crédito
+11419,2182,2023-03-10,Libros,Atlas Mundial,3.0,34.94,104.82,Norte,Tarjeta de débito
+11324,2209,2024-03-26,Deportes,Mancuernas 10kg,1.0,40.64,40.64,Centro,Transferencia
+10499,2017,2022-05-19,Hogar,Lámpara LED,2.0,25.32,50.64,Oeste,Efectivo
+10964,2205,2022-03-18,Electrónica,Teclado Mecánico,2.0,78.54,157.08,Sur,Tarjeta de débito
+10766,2060,2023-03-08,Electrónica,"Monitor 24""",2.0,176.37,352.74,Sur,Tarjeta de crédito
+10411,2239,2023-02-09,Ropa,Camiseta Algodón,4.0,13.82,55.28,Este,Tarjeta de débito
+10897,2302,2022-06-15,Deportes,Mancuernas 10kg,2.0,43.67,87.34,Sur,
+11279,2337,2022-10-22,Deportes,Bicicleta Estática,2.0,366.78,733.56,Este,Efectivo
+10214,2012,2024-01-02,Deportes,Botella Térmica,3.0,12.88,38.64,Este,Tarjeta de débito
+11161,2044,2023-03-01,Electrónica,"Monitor 24""",1.0,169.96,169.96,Sur,Tarjeta de crédito
+11167,2080,2024-01-31,Deportes,Esterilla Yoga,2.0,19.9,39.8,Centro,Tarjeta de crédito
+11492,2144,2024-01-27,Deportes,Pelota de Fútbol,3.0,20.87,62.61,Norte,Tarjeta de débito
+10341,2008,2024-10-25,Electrónica,"Monitor 24""",4.0,173.19,692.76,Centro,Tarjeta de crédito
+10706,2046,2024-04-27,Ropa,Chaqueta,2.0,91.99,183.98,Centro,PayPal
+10700,2317,2022-07-10,Hogar,Aspiradora,2.0,157.0,314.0,Oeste,Tarjeta de crédito
+10200,2227,2022-08-17,Hogar,Juego de Sábanas,3.0,58.0,174.0,Norte,PayPal
+10770,2187,2024-10-13,Ropa,Jeans,,46.26,46.26,Norte,Tarjeta de débito
+10368,2241,2023-08-23,Ropa,Jeans,,52.1,260.5,Sur,Tarjeta de débito
+11420,2038,2022-05-31,Libros,Novela Histórica,4.0,17.41,69.64,Sur,Tarjeta de débito
+11392,2272,2024-11-13,Deportes,Botella Térmica,3.0,14.05,42.15,Oeste,Tarjeta de crédito
+10464,2189,2023-02-13,Hogar,Lámpara LED,3.0,24.15,72.45,Este,Tarjeta de crédito
+10217,2063,2024-09-01,Electrónica,Auriculares Bluetooth,5.0,42.77,213.85,Sur,Tarjeta de débito
+10659,2309,2023-06-05,Ropa,Jeans,2.0,47.62,95.24,Sur,Efectivo
+10254,2278,,Electrónica,Teclado Mecánico,2.0,79.75,159.5,Oeste,
+10153,2226,2024-07-12,Electrónica,Auriculares Bluetooth,4.0,47.87,191.48,Sur,Transferencia
+10195,2117,2023-04-23,Electrónica,Webcam HD,2.0,36.15,72.3,Centro,Efectivo
+11441,2092,2022-10-07,Electrónica,Teclado Mecánico,3.0,66.97,200.91,Oeste,Efectivo
+10559,2348,2022-06-04,Ropa,Camiseta Algodón,2.0,15.47,30.94,Centro,Tarjeta de crédito
+10936,2009,2023-03-26,Electrónica,Cargador USB-C,3.0,19.05,57.15,Oeste,PayPal
+10069,2281,2024-05-12,Electrónica,Auriculares Bluetooth,5.0,43.13,215.65,Norte,Efectivo
+10131,2361,2024-04-30,Electrónica,Teclado Mecánico,4.0,78.92,315.68,Este,Tarjeta de débito
+10345,2110,2024-04-12,Deportes,Esterilla Yoga,2.0,22.1,44.2,Este,Tarjeta de crédito
+11225,2266,2024-07-27,Electrónica,Webcam HD,2.0,37.97,75.94,Este,PayPal
+10301,2184,2023-04-24,Deportes,Bicicleta Estática,5.0,333.91,1669.55,Sur,Efectivo
+10643,2122,2022-10-21,Electrónica,Cargador USB-C,6.0,19.39,116.34,Norte,Tarjeta de crédito
+11270,2353,,Hogar,Cafetera,4.0,89.75,359.0,Sur,Transferencia
+10743,2359,2024-08-22,Deportes,Botella Térmica,1.0,14.52,14.52,Este,Tarjeta de débito
+10371,2132,2022-04-13,Deportes,Botella Térmica,1.0,14.7,14.7,Norte,Tarjeta de débito
+10504,2234,2022-12-09,Hogar,Juego de Sábanas,2.0,1250.0,117.62,Norte,Tarjeta de débito
+10241,2014,,Deportes,Mancuernas 10kg,4.0,38.36,153.44,Este,Tarjeta de crédito
+10586,2361,2023-01-11,Ropa,Jeans,1.0,51.79,51.79,Norte,Efectivo
+11006,2191,2022-04-29,Hogar,Set de Cuchillos,5.0,68.24,341.2,Oeste,Transferencia
+10188,2031,2022-05-31,Electrónica,"Monitor 24""",2.0,205.61,411.22,Oeste,Tarjeta de crédito
+10879,2057,2024-02-29,Ropa,Camiseta Algodón,1.0,15.76,15.76,Sur,PayPal
+11123,2158,2024-01-06,Deportes,Botella Térmica,2.0,14.09,28.18,Este,Tarjeta de crédito
+11366,2261,2024-11-04,Ropa,Gorra,,12.24,61.2,Oeste,Tarjeta de débito
+11082,2227,2024-12-15,Libros,Manual de Python,3.0,40.28,120.84,Norte,Transferencia
+11411,2079,2022-11-04,Deportes,Pelota de Fútbol,3.0,24.42,73.26,Este,Tarjeta de crédito
+10303,2037,2022-05-01,Ropa,Zapatillas,2.0,79.57,159.14,Oeste,Tarjeta de débito
+10284,2194,2024-03-06,Electrónica,Auriculares Bluetooth,2.0,50.46,100.92,Sur,
+10669,2357,2022-01-25,Hogar,Cafetera,3.0,86.2,258.6,Norte,Transferencia
+11321,2110,2022-07-12,Hogar,Aspiradora,4.0,157.04,628.16,Sur,Efectivo
+11121,2209,2022-07-30,Ropa,Zapatillas,3.0,84.43,253.29,Este,Transferencia
+10531,2108,2024-02-28,Ropa,Jeans,2.0,50.05,100.1,Sur,Tarjeta de crédito
+10956,2027,2022-06-27,Libros,Cuento Infantil,3.0,10.34,31.02,Centro,Tarjeta de crédito
+10110,2087,2023-02-14,Libros,Manual de Python,3.0,41.6,124.8,Sur,Tarjeta de crédito
+11325,2010,2023-09-25,Hogar,Set de Cuchillos,3.0,59.4,178.2,Centro,Tarjeta de crédito
+10123,2105,2023-11-20,Electrónica,"Monitor 24""",2.0,181.73,363.46,Este,Tarjeta de débito
+10451,2211,2024-07-01,Electrónica,"Monitor 24""",2.0,197.77,395.54,Norte,Tarjeta de crédito
+10281,2243,2022-12-18,Electrónica,Auriculares Bluetooth,2.0,48.0,96.0,Oeste,Transferencia
+10569,2374,2023-12-19,Hogar,Aspiradora,2.0,139.1,278.2,Este,Tarjeta de débito
+11126,2284,2024-05-17,Ropa,Chaqueta,5.0,81.63,408.15,Sur,
+11049,2302,2022-06-15,Deportes,Mancuernas 10kg,2.0,43.67,87.34,Sur,
+10755,2241,2023-07-18,Ropa,Camiseta Algodón,4.0,15.56,62.24,Este,PayPal
+10512,2250,2023-10-01,Deportes,Esterilla Yoga,60.0,18.47,1108.2,Norte,Efectivo
+10547,2019,2024-12-05,Hogar,Cafetera,5.0,96.1,480.5,Norte,Tarjeta de débito
+11299,2000,,Ropa,Camiseta Algodón,1.0,14.61,14.61,Norte,Tarjeta de crédito
+10749,2143,2022-11-12,Deportes,Botella Térmica,1.0,13.85,13.85,Este,Tarjeta de débito
+11152,2071,2022-02-12,Deportes,Esterilla Yoga,3.0,19.11,57.33,Norte,Tarjeta de crédito
+11337,2382,2022-06-26,Electrónica,Webcam HD,6.0,36.87,221.22,Este,Tarjeta de crédito
+10651,2371,2022-11-23,Hogar,Lámpara LED,3.0,23.49,70.47,Sur,Tarjeta de débito
+11145,2038,2023-01-09,Hogar,Lámpara LED,4.0,23.75,95.0,Oeste,PayPal
+10068,2105,2024-01-06,Hogar,Aspiradora,4.0,145.48,581.92,Norte,Tarjeta de crédito
+10650,2250,2024-11-08,Electrónica,Webcam HD,2.0,36.86,73.72,Oeste,Tarjeta de débito
+10572,2049,2024-07-27,Deportes,Botella Térmica,1.0,16.04,16.04,Sur,Tarjeta de débito
+11375,2004,2024-03-13,Libros,Manual de Python,2.0,43.53,87.06,Oeste,Efectivo
+11077,2026,2022-04-03,Ropa,Gorra,3.0,11.92,35.76,Este,Tarjeta de crédito
+10831,2291,2024-09-19,Ropa,Gorra,3.0,10.92,32.76,Norte,
+10604,2393,2023-12-08,Ropa,Zapatillas,,82.16,164.32,Norte,PayPal
+10390,2327,2024-02-05,Deportes,Bicicleta Estática,2.0,366.38,732.76,Norte,Tarjeta de crédito
+10554,2092,2024-08-21,Libros,Atlas Mundial,3.0,35.02,105.06,Norte,Transferencia
+10919,2338,2023-10-01,Hogar,Lámpara LED,3.0,28.03,84.09,Centro,Tarjeta de débito
+10373,2285,2024-03-25,Hogar,Juego de Sábanas,4.0,61.74,246.96,Sur,Transferencia
+10526,2019,2022-03-08,Hogar,Juego de Sábanas,3.0,62.62,187.86,Oeste,
+10653,2101,2023-08-18,Ropa,Chaqueta,4.0,101.98,407.92,Norte,Efectivo
+10319,2086,2024-11-01,Hogar,Juego de Sábanas,1.0,57.69,57.69,Norte,Transferencia
+10961,2010,2024-02-10,Ropa,Gorra,3.0,13.26,39.78,Este,Tarjeta de crédito
+11202,2399,2023-02-19,Ropa,Zapatillas,1.0,80.5,80.5,Este,Tarjeta de crédito
+10588,2399,2023-08-27,Hogar,Aspiradora,4.0,132.85,531.4,Este,PayPal
+11212,2204,,Deportes,Bicicleta Estática,1.0,335.99,335.99,Oeste,Transferencia
+10133,2154,2023-05-16,Ropa,Zapatillas,5.0,73.45,367.25,Sur,Tarjeta de crédito
+10721,2224,2024-09-09,Hogar,Aspiradora,4.0,159.35,637.4,Este,
+10759,2174,2022-11-06,Electrónica,Auriculares Bluetooth,3.0,43.43,130.29,Este,Tarjeta de débito
+11465,2115,2022-01-27,Ropa,Chaqueta,2.0,82.74,165.48,Norte,PayPal
+10493,2157,2023-04-10,Ropa,Jeans,4.0,46.69,186.76,Norte,Transferencia
+11304,2197,2022-10-04,Electrónica,Auriculares Bluetooth,2.0,43.94,87.88,Norte,Tarjeta de débito
+10716,2384,2024-02-16,Electrónica,Teclado Mecánico,2.0,71.34,142.68,Este,Tarjeta de débito
+10466,2173,2023-08-30,Ropa,Zapatillas,2.0,73.79,147.58,Centro,Tarjeta de débito
+11132,2210,2023-01-28,Hogar,Set de Cuchillos,1.0,58.22,58.22,Oeste,Tarjeta de crédito
+10126,2314,2024-09-16,Hogar,Set de Cuchillos,2.0,67.28,134.56,Sur,Tarjeta de débito
+11057,2265,,Libros,Cuento Infantil,4.0,8.94,35.76,Sur,Tarjeta de crédito
+11196,2287,2023-02-02,Electrónica,"Monitor 24""",5.0,168.6,843.0,Sur,Tarjeta de crédito
+10747,2077,2023-01-09,Hogar,Cafetera,6.0,85.55,513.3,Sur,Tarjeta de crédito
+10652,2166,2024-09-04,Libros,Novela Histórica,3.0,14.93,44.79,Centro,Efectivo
+11297,2156,2022-11-22,Electrónica,"Monitor 24""",4.0,162.21,648.84,Oeste,PayPal
+10387,2226,2024-04-08,Ropa,Zapatillas,3.0,68.01,204.03,Norte,Tarjeta de crédito
+10290,2304,2023-04-08,Electrónica,Auriculares Bluetooth,,49.4,247.0,Sur,Tarjeta de crédito
+10913,2000,2023-10-11,Libros,Novela Histórica,2.0,16.6,33.2,Norte,Tarjeta de crédito
+10880,2112,2024-10-30,Ropa,Camiseta Algodón,1.0,15.54,15.54,Oeste,Tarjeta de crédito
+10869,2168,2024-01-08,Electrónica,Teclado Mecánico,2.0,71.78,143.56,Sur,Tarjeta de débito
+10054,2177,2022-09-22,Ropa,Jeans,7.0,47.43,332.01,Norte,Tarjeta de débito
+10596,2014,sin fecha,Electrónica,Teclado Mecánico,3.0,68.59,205.77,Norte,Efectivo
+10870,2354,2024-09-10,Electrónica,Webcam HD,4.0,43.32,173.28,Norte,Tarjeta de débito
+10829,2306,2024-07-30,Deportes,Bicicleta Estática,4.0,326.57,1306.28,Centro,Tarjeta de débito
+10807,2075,2023-11-26,Ropa,Camiseta Algodón,3.0,14.34,43.02,Centro,
+10041,2070,2024-01-21,Hogar,Juego de Sábanas,3.0,56.51,169.53,Centro,Transferencia
+10340,2232,2023-03-07,Libros,Cuento Infantil,3.0,8.91,26.73,Norte,Tarjeta de crédito
+10730,2188,2022-06-24,Hogar,Aspiradora,2.0,152.95,305.9,Sur,PayPal
+11260,2174,2022-04-22,Libros,Novela Histórica,5.0,18.04,90.2,Norte,Tarjeta de débito
+11139,2131,2022-09-02,Electrónica,Cargador USB-C,3.0,16.43,49.29,Norte,Transferencia
+10678,2391,2023-05-06,Hogar,Aspiradora,5.0,139.81,699.05,Norte,Transferencia
+10084,2137,2023-08-14,Electrónica,Teclado Mecánico,3.0,77.69,233.07,Sur,Tarjeta de crédito
+10116,2373,2024-05-27,Deportes,Esterilla Yoga,2.0,20.63,41.26,Oeste,Tarjeta de débito
+11470,2004,2022-04-09,Electrónica,Webcam HD,3.0,37.8,113.4,Norte,PayPal
+10354,2013,2023-02-10,Ropa,Zapatillas,1.0,79.3,79.3,Centro,Tarjeta de débito
+10452,2179,2022-05-07,Libros,Novela Histórica,2.0,15.23,30.46,Centro,Tarjeta de débito
+10798,2379,2023-12-05,Electrónica,Auriculares Bluetooth,3.0,50.95,152.85,Este,Transferencia
+10692,2310,2023-05-07,Libros,Atlas Mundial,4.0,39.64,158.56,Este,Efectivo
+10271,2036,2024-12-07,Electrónica,Auriculares Bluetooth,7.0,48.33,338.31,Este,Tarjeta de crédito
+11163,2074,2022-04-09,Deportes,Esterilla Yoga,3.0,21.17,63.51,Norte,Efectivo
+11273,2126,2022-04-20,Hogar,Set de Cuchillos,3.0,68.32,204.96,Norte,PayPal
+10737,2091,2024-10-03,Electrónica,Teclado Mecánico,2.0,78.99,157.98,Sur,Tarjeta de crédito
+10852,2371,2024-03-18,Electrónica,Auriculares Bluetooth,2.0,49.15,98.3,Este,Tarjeta de crédito
+10378,2086,2022-02-10,Hogar,Cafetera,3.0,87.73,263.19,Sur,Tarjeta de crédito
+10557,2018,2024-11-08,Hogar,Aspiradora,4.0,131.7,526.8,Norte,Tarjeta de débito
+10097,2349,2024-07-09,Hogar,Lámpara LED,3.0,27.2,81.6,Este,Efectivo
+11468,2175,2023-06-02,Electrónica,Cargador USB-C,3.0,20.39,61.17,Sur,Tarjeta de débito
+10485,2057,2022-10-06,Electrónica,"Monitor 24""",1.0,179.22,179.22,Centro,Tarjeta de crédito
+11390,2057,2024-02-29,Electrónica,"Monitor 24""",6.0,173.86,1043.16,Centro,Tarjeta de débito
+11463,2170,2023-03-16,Electrónica,"Monitor 24""",2.0,164.01,328.02,Norte,Efectivo
+10049,2364,2022-10-03,Ropa,Camiseta Algodón,3.0,15.98,47.94,Este,Tarjeta de crédito
+10803,2020,2024-12-01,Libros,Cuento Infantil,3.0,8.12,24.36,Norte,Transferencia
+11135,2150,2022-09-11,Libros,Cuento Infantil,2.0,9.74,19.48,Norte,Tarjeta de débito
+11076,2390,2024-08-31,Hogar,Lámpara LED,3.0,25.39,76.17,Este,Tarjeta de crédito
+10154,2000,2023-11-29,Ropa,Zapatillas,2.0,76.97,153.94,Este,
+10238,2349,2023-03-09,Deportes,Botella Térmica,2.0,14.57,29.14,Centro,Transferencia
+10055,2281,2022-10-15,Ropa,Zapatillas,3.0,85.16,255.48,Oeste,PayPal
+10395,2372,2024-04-24,Electrónica,Teclado Mecánico,2.0,73.49,146.98,Centro,Tarjeta de crédito
+10124,2306,2024-10-09,Hogar,Aspiradora,6.0,128.85,773.1,Sur,Tarjeta de crédito
+10356,2333,2024-11-28,Ropa,Chaqueta,5.0,82.23,411.15,Oeste,Transferencia
+10432,2155,31/02/2023,Deportes,Bicicleta Estática,4.0,292.95,1171.8,Norte,Tarjeta de crédito
+10135,2175,2024-10-26,Ropa,Zapatillas,3.0,83.1,249.3,Norte,Tarjeta de débito
+10269,2088,2023-10-30,Electrónica,Auriculares Bluetooth,3.0,44.55,133.65,Norte,Transferencia
+10386,2296,2024-08-07,Libros,Manual de Python,1.0,38.09,38.09,Oeste,Tarjeta de débito
+10098,2244,2022-10-06,Electrónica,Teclado Mecánico,2.0,73.11,146.22,Centro,Efectivo
+10221,2331,2022-07-14,Hogar,Aspiradora,3.0,150.82,452.46,Sur,Tarjeta de crédito
+10042,2313,2023-09-21,Deportes,Mancuernas 10kg,3.0,38.33,114.99,Sur,PayPal
+10220,2072,2024-11-14,Hogar,Cafetera,3.0,84.38,253.14,Este,Tarjeta de débito
+10361,2070,2023-03-13,Deportes,Botella Térmica,4.0,12.86,51.44,Oeste,Tarjeta de débito
+10899,2174,2022-04-30,Electrónica,Teclado Mecánico,4.0,64.94,259.76,Este,Tarjeta de crédito
+11200,2143,2023-08-05,Ropa,Jeans,2.0,51.43,102.86,Norte,Efectivo
+11201,2378,2023-10-10,Ropa,Zapatillas,1.0,69.19,69.19,Sur,Efectivo
+10769,2086,2023-11-12,Electrónica,Cargador USB-C,3.0,18.62,55.86,Centro,Tarjeta de crédito
+10708,2122,2024-07-06,Deportes,Bicicleta Estática,1.0,360.15,360.15,Este,Tarjeta de crédito
+10013,2331,2023-04-24,Ropa,Camiseta Algodón,2.0,15.86,31.72,Oeste,Tarjeta de crédito
+11028,2267,2023-02-20,Hogar,Cafetera,2.0,88.21,176.42,Sur,PayPal
+10904,2245,2022-01-03,Hogar,Lámpara LED,3.0,28.51,85.53,Sur,Transferencia
+10914,2231,2023-06-17,Libros,Libro de Cocina,4.0,27.34,109.36,Oeste,Efectivo
+11461,2351,2024-11-25,Deportes,Pelota de Fútbol,2.0,21.26,42.52,Este,Transferencia
+11290,2203,2023-05-06,Ropa,Jeans,2.0,47.93,95.86,Este,Tarjeta de crédito
+10810,2349,2022-05-02,Libros,Atlas Mundial,2.0,38.67,77.34,Sur,Tarjeta de débito
+10931,2121,2024-06-28,Hogar,Aspiradora,3.0,130.21,390.63,Oeste,
+11153,2309,2023-10-23,Electrónica,Cargador USB-C,3.0,17.91,53.73,Centro,Efectivo
+11347,2027,2022-08-09,Hogar,Lámpara LED,4.0,28.14,112.56,Sur,PayPal
+11354,2208,2024-09-22,Hogar,Cafetera,2.0,80.79,161.58,Norte,Efectivo
+10981,2039,2022-05-22,Libros,Libro de Cocina,4.0,29.88,119.52,Oeste,Efectivo
+10636,2199,2024-05-17,Electrónica,"Monitor 24""",1.0,190.3,190.3,Norte,Transferencia
+11351,2113,2022-01-28,Deportes,Bicicleta Estática,1.0,362.16,362.16,Norte,Tarjeta de crédito
+10955,2314,2024-08-08,Libros,Libro de Cocina,2.0,26.22,52.44,Este,Efectivo
+11380,2261,2023-03-15,Hogar,Set de Cuchillos,2.0,64.8,129.6,Oeste,Tarjeta de crédito
+11456,2146,2022-08-15,Electrónica,Auriculares Bluetooth,2.0,42.45,84.9,Este,Tarjeta de débito
+10518,2174,2024-01-03,Deportes,Botella Térmica,2.0,14.7,29.4,Este,Transferencia
+10225,2016,2022-01-31,Hogar,Aspiradora,3.0,134.17,402.51,Este,Tarjeta de débito
+10337,2189,2024-12-24,Electrónica,"Monitor 24""",3.0,188.89,566.67,Norte,Transferencia
+10233,2043,2023-07-01,Libros,Atlas Mundial,4.0,36.12,144.48,Norte,Efectivo
+11495,2178,2023-01-11,Hogar,Juego de Sábanas,3.0,55.27,165.81,Sur,Tarjeta de débito
+10573,2362,2022-07-16,Hogar,Aspiradora,2.0,147.23,294.46,Este,Tarjeta de crédito
+10713,2044,2022-11-18,Deportes,Botella Térmica,3.0,13.7,41.1,Sur,Tarjeta de débito
+10469,2058,2024-08-06,Electrónica,"Monitor 24""",2.0,177.28,354.56,Centro,Transferencia
+11088,2312,2024-03-09,Deportes,Botella Térmica,2.0,14.13,28.26,Este,Efectivo
+10906,2262,2024-07-18,Ropa,Zapatillas,3.0,82.92,248.76,Oeste,Tarjeta de débito
+10657,2003,2022-02-07,Deportes,Esterilla Yoga,1.0,20.87,20.87,Sur,Transferencia
+10298,2134,2023-06-02,Deportes,Botella Térmica,2.0,16.01,32.02,Sur,
+10894,2020,2023-11-12,Electrónica,Teclado Mecánico,3.0,899.0,201.09,Sur,Efectivo
+11086,2241,2022-05-20,Deportes,Bicicleta Estática,7.0,354.47,2481.29,Oeste,Tarjeta de crédito
+10474,2247,2023-01-02,Electrónica,Cargador USB-C,3.0,16.4,49.2,Norte,
+11459,2095,2024-05-15,Libros,Novela Histórica,3.0,15.76,47.28,Este,Efectivo
+10206,2238,2024-09-05,Electrónica,Webcam HD,2.0,42.36,84.72,Sur,Tarjeta de débito
+10004,2009,2024-06-21,Ropa,Gorra,2.0,11.59,23.18,Norte,PayPal
+11266,2070,2023-03-13,Deportes,Botella Térmica,4.0,12.86,51.44,Oeste,Tarjeta de débito
+11114,2207,2022-02-04,Libros,Cuento Infantil,1.0,9.41,9.41,Sur,Tarjeta de débito
+11376,2252,2024-09-08,Electrónica,"Monitor 24""",2.0,198.69,397.38,Este,Tarjeta de débito
+11481,2156,2022-11-08,Hogar,Cafetera,1.0,96.61,96.61,Norte,Tarjeta de crédito
+11369,2178,2023-07-27,Electrónica,Cargador USB-C,2.0,18.72,37.44,Oeste,Efectivo
+11016,2005,2022-01-16,Electrónica,Auriculares Bluetooth,1.0,44.83,44.83,Oeste,Transferencia
+11257,2064,2024-09-25,Deportes,Mancuernas 10kg,3.0,40.91,122.73,Sur,Transferencia
+10738,2096,2022-01-21,Hogar,Cafetera,2.0,96.17,192.34,Centro,Tarjeta de crédito
+10170,2202,2024-07-21,Libros,Atlas Mundial,3.0,37.31,111.93,Este,
+11065,2198,2024-07-23,Hogar,Aspiradora,4.0,137.12,548.48,Sur,Tarjeta de crédito
+10639,2217,2023-10-12,Deportes,Pelota de Fútbol,3.0,24.53,73.59,Este,Tarjeta de débito
+10929,2000,2024-12-12,Ropa,Zapatillas,5.0,84.64,423.2,Sur,Tarjeta de crédito
+10775,2121,2022-01-30,Electrónica,"Monitor 24""",3.0,205.17,615.51,Oeste,Efectivo
+10158,2097,2023-04-15,Ropa,Gorra,2.0,13.34,26.68,Centro,Tarjeta de crédito
+10463,2316,,Libros,Cuento Infantil,3.0,9.62,28.86,Oeste,Tarjeta de débito
+10161,2108,tbd,Electrónica,Auriculares Bluetooth,3.0,48.54,145.62,Norte,Tarjeta de crédito
+10306,2184,,Hogar,Juego de Sábanas,3.0,57.25,171.75,Norte,
+10396,2134,2023-06-05,Hogar,Aspiradora,1.0,134.79,134.79,Norte,Efectivo
+10400,2144,2023-12-02,Hogar,Aspiradora,1.0,134.01,134.01,Oeste,Tarjeta de crédito
+11168,2094,2022-01-30,Ropa,Camiseta Algodón,3.0,14.52,43.56,Oeste,Tarjeta de crédito
+10620,2117,2022-12-04,Electrónica,Auriculares Bluetooth,3.0,46.28,138.84,Centro,Tarjeta de crédito
+11045,2309,2022-08-25,Electrónica,"Monitor 24""",2.0,173.94,347.88,Sur,Tarjeta de débito
+11274,2122,2023-09-11,Ropa,Jeans,5.0,45.45,227.25,Norte,Efectivo
+11404,2329,2023-09-14,Hogar,Set de Cuchillos,2.0,66.99,133.98,Centro,PayPal
+11179,2394,2022-11-15,Electrónica,"Monitor 24""",2.0,167.98,335.96,Sur,PayPal
+11370,2098,2024-08-03,Hogar,Cafetera,1.0,95.58,95.58,Norte,Tarjeta de crédito
+11189,2288,2024-08-15,Electrónica,Auriculares Bluetooth,1.0,47.79,47.79,Centro,Tarjeta de débito
+10458,2393,2022-07-08,Hogar,Lámpara LED,3.0,24.55,73.65,Sur,Tarjeta de crédito
+11490,2089,2024-08-21,Hogar,Juego de Sábanas,3.0,57.46,172.38,Este,
+10479,2097,2023-04-01,Ropa,Chaqueta,3.0,102.55,307.65,Sur,
+10666,2002,2023-12-17,Ropa,Chaqueta,3.0,82.78,248.34,Sur,Tarjeta de crédito
+11128,2113,2023-06-21,Ropa,Camiseta Algodón,3.0,15.62,46.86,Centro,Transferencia
+11408,2341,2022-03-31,Electrónica,Auriculares Bluetooth,4.0,49.92,199.68,Oeste,Efectivo
+10784,2248,2023-03-31,Ropa,Zapatillas,75.0,83.17,6237.75,Centro,Transferencia
+11122,2282,2022-01-13,Electrónica,Cargador USB-C,2.0,20.02,40.04,Norte,Tarjeta de crédito
+11298,2216,2023-10-15,Electrónica,Webcam HD,1.0,42.93,42.93,Sur,Tarjeta de débito
+10348,2371,2022-05-11,Electrónica,Auriculares Bluetooth,,48.43,145.29,Norte,Transferencia
+10447,2376,2023-12-04,Libros,Manual de Python,1.0,39.01,39.01,Este,Efectivo
+11361,2213,2023-01-14,Ropa,Camiseta Algodón,3.0,13.85,41.55,Este,Tarjeta de débito
+10380,2128,2023-08-19,Ropa,Jeans,4.0,54.92,219.68,Sur,PayPal
+11317,2066,2024-05-29,Ropa,Gorra,2.0,11.66,23.32,Sur,Transferencia
+11437,2072,2022-10-27,Electrónica,Webcam HD,5.0,37.26,186.3,Sur,PayPal
+11012,2327,2023-03-06,Ropa,Gorra,2.0,12.91,25.82,Centro,Tarjeta de crédito
+10232,2185,2022-03-22,Hogar,Juego de Sábanas,,53.97,107.94,Centro,Tarjeta de crédito
+10383,2051,2024-05-01,Deportes,Botella Térmica,2.0,13.45,26.9,Centro,Tarjeta de crédito
+10881,2173,2024-11-04,Hogar,Set de Cuchillos,3.0,54.89,164.67,Norte,Transferencia
+10073,2078,2024-09-12,Deportes,Mancuernas 10kg,2.0,38.56,77.12,Sur,
+10071,2377,2023-08-27,Electrónica,"Monitor 24""",3.0,206.07,618.21,Centro,Efectivo
+10699,2256,2024-06-28,Ropa,Jeans,4.0,45.74,182.96,Sur,Tarjeta de crédito
+10778,2025,2023-11-08,Electrónica,Cargador USB-C,4.0,17.15,68.6,Norte,Efectivo
+10172,2127,2023-09-21,Hogar,Set de Cuchillos,2.0,59.69,119.38,Este,Transferencia
+10169,2375,2024-03-08,Hogar,Set de Cuchillos,6.0,60.11,360.66,Norte,
+10494,2112,2023-03-25,Hogar,Aspiradora,5.0,160.92,804.6,Sur,Tarjeta de crédito
+10603,2295,2023-05-05,Libros,Novela Histórica,3.0,16.82,50.46,Oeste,Transferencia
+10921,2233,2023-02-26,Electrónica,Cargador USB-C,2.0,17.54,35.08,Centro,Tarjeta de crédito
+10273,2249,2023-12-25,Electrónica,Webcam HD,1.0,40.78,40.78,Este,Efectivo
+11300,2255,2022-06-22,Hogar,Lámpara LED,1.0,25.98,25.98,Oeste,Transferencia
+10421,2153,2023-01-01,Ropa,Chaqueta,5.0,89.31,446.55,Este,Tarjeta de débito
+10095,2281,2022-11-05,Hogar,Set de Cuchillos,1.0,54.52,54.52,Norte,Tarjeta de crédito
+11040,2264,2024-11-04,Electrónica,Teclado Mecánico,5.0,66.04,330.2,Oeste,Transferencia
+11211,2033,2024-04-04,Deportes,Pelota de Fútbol,1.0,20.18,20.18,Norte,Tarjeta de crédito
+10043,2278,2023-07-24,Ropa,Jeans,2.0,51.4,102.8,Sur,Tarjeta de débito
+10057,2340,2024-01-17,Hogar,Set de Cuchillos,1.0,62.37,62.37,Norte,Tarjeta de crédito
+11462,2253,2024-07-23,Ropa,Jeans,3.0,55.08,165.24,Sur,Tarjeta de débito
+10705,2306,2023-02-17,Hogar,Set de Cuchillos,1.0,63.64,63.64,Este,Tarjeta de débito
+10039,2167,2022-08-30,Electrónica,Teclado Mecánico,1.0,69.43,69.43,Norte,Tarjeta de crédito
+10307,2036,2023-11-27,Hogar,Juego de Sábanas,2.0,50.43,100.86,Oeste,Transferencia
+10685,2152,2022-06-19,Ropa,Gorra,1.0,13.41,13.41,Sur,Efectivo
+10641,2298,2024-11-25,Ropa,Zapatillas,1.0,67.89,67.89,Este,Tarjeta de crédito
+10409,2219,2022-11-24,Electrónica,Webcam HD,4.0,42.6,170.4,Norte,Transferencia
+10167,2060,2022-03-28,Deportes,Bicicleta Estática,2.0,332.46,664.92,Norte,Efectivo
+10535,2086,2024-08-26,Electrónica,Auriculares Bluetooth,2.0,48.58,97.16,Centro,Efectivo
+10900,2018,2023-01-31,Ropa,Gorra,2.0,11.06,22.12,Norte,Efectivo
+11446,2073,2023-08-23,Ropa,Chaqueta,3.0,86.46,259.38,Sur,PayPal
+11085,2113,,Libros,Libro de Cocina,4.0,28.98,115.92,Sur,Tarjeta de débito
+11436,2216,2024-12-05,Libros,Cuento Infantil,5.0,9.03,45.15,Sur,Tarjeta de débito
+10719,2359,2023-08-15,Ropa,Zapatillas,1.0,68.19,68.19,Norte,Tarjeta de crédito
+11305,2032,2023-06-08,Deportes,Bicicleta Estática,2.0,305.18,610.36,Oeste,Tarjeta de crédito
+10317,2363,2024-12-10,Hogar,Aspiradora,1.0,151.04,151.04,Este,Efectivo
+10948,2124,2023-04-04,Deportes,Mancuernas 10kg,3.0,37.69,113.07,Norte,Tarjeta de débito
+11308,2141,2022-09-11,Ropa,Zapatillas,,79.18,237.54,Centro,Tarjeta de débito
+10517,2242,2022-03-29,Hogar,Lámpara LED,2.0,27.05,54.1,Sur,Tarjeta de crédito
+10661,2280,2023-08-30,Electrónica,"Monitor 24""",1.0,199.3,199.3,Oeste,Efectivo
+10534,2147,2024-12-11,Ropa,Gorra,3.0,12.05,36.15,Centro,Efectivo
+11178,2268,2024-05-28,Hogar,Aspiradora,3.0,127.07,381.21,Centro,Tarjeta de débito
+10867,2087,2023-05-19,Deportes,Esterilla Yoga,2.0,21.31,42.62,Este,Transferencia
+11400,2025,2023-09-01,Hogar,Aspiradora,2.0,138.77,277.54,Norte,Tarjeta de débito
+10549,2297,2022-11-23,Deportes,Mancuernas 10kg,1.0,36.66,36.66,Oeste,Tarjeta de débito
+10454,2324,2024-09-07,Electrónica,Teclado Mecánico,3.0,76.24,228.72,Oeste,PayPal
+11242,2252,2024-05-13,Hogar,Juego de Sábanas,2.0,50.65,101.3,Norte,Tarjeta de crédito
+10599,2249,2022-08-18,Libros,Manual de Python,3.0,40.98,122.94,Sur,Transferencia
+10674,2313,2023-07-27,Ropa,Camiseta Algodón,1.0,15.2,15.2,Este,Efectivo
+10571,2172,2024-10-11,Hogar,Aspiradora,3.0,126.2,378.6,Sur,Tarjeta de crédito
+10667,2318,2023-09-25,Deportes,Esterilla Yoga,2.0,22.54,45.08,Este,Tarjeta de crédito
+10062,2248,2022-09-12,Hogar,Juego de Sábanas,3.0,60.75,182.25,Norte,Tarjeta de débito
+11051,2286,2023-12-22,Ropa,Jeans,3.0,48.62,145.86,Oeste,PayPal
+10537,2050,2023-04-17,Ropa,Camiseta Algodón,4.0,15.5,62.0,Oeste,Tarjeta de débito
+11166,2390,2022-01-05,Deportes,Bicicleta Estática,4.0,358.08,1432.32,Sur,Tarjeta de crédito
+11039,2254,2023-10-23,Hogar,Juego de Sábanas,2.0,63.14,126.28,Norte,Tarjeta de débito
+10245,2264,2022-03-17,Ropa,Zapatillas,4.0,67.99,271.96,Oeste,Transferencia
+10026,2157,2023-10-25,Electrónica,Webcam HD,2.0,45.59,91.18,Norte,Transferencia
+10223,2314,2022-11-10,Ropa,Zapatillas,1.0,70.12,70.12,Norte,Tarjeta de débito
+10954,2242,2022-10-13,Electrónica,"Monitor 24""",3.0,178.98,536.94,Este,Transferencia
+10106,2323,2023-03-14,Ropa,Jeans,2.0,50.36,100.72,Norte,Transferencia
+10985,2216,2024-01-23,Electrónica,Cargador USB-C,3.0,17.52,52.56,Sur,Tarjeta de débito
+10510,2198,,Electrónica,Teclado Mecánico,3.0,75.48,226.44,Oeste,Tarjeta de crédito
+10132,2289,2022-08-22,Libros,Libro de Cocina,7.0,29.95,209.65,Norte,Tarjeta de crédito
+10331,2035,2022-02-19,Ropa,Zapatillas,5.0,78.31,391.55,Norte,Efectivo
+10445,2229,2023-07-28,Electrónica,Cargador USB-C,4.0,17.22,68.88,Este,Tarjeta de crédito
+10670,2392,2023-03-03,Hogar,Juego de Sábanas,2.0,58.57,117.14,Este,Tarjeta de débito
+10509,2043,2022-05-27,Hogar,Lámpara LED,4.0,25.14,100.56,Norte,Efectivo
+10935,2389,2023-01-19,Electrónica,Auriculares Bluetooth,2.0,50.02,100.04,Norte,Transferencia
+10076,2298,2023-03-07,Hogar,Aspiradora,1.0,144.61,144.61,Centro,Efectivo
+10037,2033,2023-10-19,Electrónica,Cargador USB-C,4.0,17.07,68.28,Centro,Efectivo
+11343,2011,2024-11-30,Hogar,Cafetera,4.0,93.07,372.28,Este,Tarjeta de débito
+10058,2147,2023-03-05,Ropa,Camiseta Algodón,2.0,15.28,30.56,Norte,Tarjeta de débito
+10197,2311,2022-06-14,Ropa,Jeans,3.0,50.64,151.92,Sur,Transferencia
+11261,2053,2024-06-10,Electrónica,Teclado Mecánico,2.0,64.8,129.6,Oeste,Transferencia
+10736,2331,2022-01-07,Ropa,Jeans,3.0,52.6,157.8,Sur,Transferencia
+10872,2134,2023-05-14,Electrónica,Auriculares Bluetooth,5.0,45.49,227.45,Este,PayPal
+11048,2244,2022-08-16,Deportes,Mancuernas 10kg,4.0,43.44,173.76,Sur,
+10478,2243,2023-04-08,Ropa,Chaqueta,2.0,84.32,168.64,Sur,Tarjeta de crédito
+10087,2247,2024-11-25,Ropa,Camiseta Algodón,1.0,15.84,15.84,Oeste,Tarjeta de débito
+10562,2271,2023-11-29,Electrónica,Auriculares Bluetooth,1.0,46.04,46.04,Sur,Tarjeta de crédito
+10335,2264,2022-04-29,Electrónica,Auriculares Bluetooth,,46.55,46.55,Sur,Tarjeta de débito
+11050,2195,2022-07-24,Electrónica,"Monitor 24""",2.0,192.14,384.28,Oeste,Transferencia
+11395,2243,2024-03-03,Deportes,Esterilla Yoga,5.0,19.94,99.7,Norte,Efectivo
+10984,2387,2024-01-15,Hogar,Aspiradora,,154.31,154.31,Sur,Tarjeta de crédito
+11180,2038,2023-06-24,Electrónica,"Monitor 24""",4.0,188.5,754.0,Este,Tarjeta de débito
+11194,2128,2022-05-18,Libros,Novela Histórica,4.0,15.23,60.92,Este,Tarjeta de crédito
+10539,2153,2023-11-06,Electrónica,"Monitor 24""",3.0,184.67,554.01,Sur,Tarjeta de débito
+10792,2018,2024-01-31,Hogar,Lámpara LED,7.0,25.6,179.2,Norte,Transferencia
+10729,2190,2022-01-14,Hogar,Juego de Sábanas,5.0,56.09,280.45,Oeste,PayPal
+10419,2013,2022-08-22,Electrónica,Auriculares Bluetooth,2.0,51.52,103.04,Norte,Tarjeta de crédito
+10986,2229,2023-01-11,Libros,Manual de Python,4.0,44.99,179.96,Este,Efectivo
+11424,2254,2023-10-18,Hogar,Cafetera,4.0,89.01,356.04,Este,Tarjeta de débito
+11401,2383,2023-08-24,Hogar,Juego de Sábanas,4.0,57.26,229.04,Centro,Tarjeta de débito
+10574,2065,2023-01-01,Deportes,Mancuernas 10kg,2.0,38.02,76.04,Este,Tarjeta de débito
+11272,2144,2024-12-14,Hogar,Cafetera,4.0,90.58,362.32,Sur,Tarjeta de débito
+11335,2204,2022-11-25,Libros,Cuento Infantil,1.0,9.25,9.25,Sur,Tarjeta de crédito
+10333,2180,2024-10-24,Ropa,Jeans,5.0,44.35,221.75,Norte,
+10857,2304,2024-09-09,Ropa,Jeans,3.0,45.13,135.39,Centro,PayPal
+10575,2288,2022-03-04,Deportes,Botella Térmica,3.0,14.5,43.5,Sur,Tarjeta de débito
+11306,2366,2024-03-06,Libros,Atlas Mundial,1.0,33.5,33.5,Este,Tarjeta de crédito
+11115,2221,2022-04-08,Libros,Manual de Python,2.0,43.49,86.98,Sur,Tarjeta de débito
+11110,2111,2024-05-05,Electrónica,Teclado Mecánico,4.0,71.01,284.04,Oeste,Tarjeta de crédito
+11388,2222,2024-08-17,Hogar,Lámpara LED,1.0,26.41,26.41,Este,Tarjeta de crédito
+11230,2030,2024-01-31,Electrónica,Auriculares Bluetooth,,40.94,204.7,Oeste,Tarjeta de débito
+10972,2326,2024-01-22,Electrónica,Cargador USB-C,4.0,18.78,75.12,Oeste,Efectivo
+11193,2254,2022-05-01,Deportes,Bicicleta Estática,3.0,367.03,1101.09,Norte,Tarjeta de débito
+10009,2282,2022-11-28,Electrónica,Webcam HD,3.0,36.24,108.72,Este,Tarjeta de crédito
+10962,2252,2023-12-05,Hogar,Set de Cuchillos,3.0,66.17,198.51,Sur,
+11309,2184,2022-09-15,Electrónica,Cargador USB-C,3.0,16.95,50.85,Este,Transferencia
+10977,2082,2022-04-04,Hogar,Aspiradora,3.0,137.29,411.87,Centro,Tarjeta de crédito
+10305,2125,2023-09-27,Deportes,Pelota de Fútbol,3.0,24.78,74.34,Norte,Tarjeta de crédito
+10017,2305,2024-05-09,Electrónica,Webcam HD,5.0,41.07,205.35,Este,Tarjeta de crédito
+10783,2040,2023-06-22,Hogar,Lámpara LED,3.0,26.61,79.83,Sur,PayPal
+10075,2360,2022-06-25,Electrónica,"Monitor 24""",5.0,169.51,847.55,Oeste,Tarjeta de débito
+11219,2171,2024-03-07,Ropa,Chaqueta,5.0,93.31,466.55,Sur,Transferencia
+10523,2020,2022-03-20,Electrónica,Cargador USB-C,3.0,19.84,59.52,Sur,Tarjeta de crédito
+10336,2157,2023-01-13,Ropa,Jeans,2.0,45.28,90.56,Este,Tarjeta de débito
+10570,2244,2024-10-29,Ropa,Jeans,1.0,47.33,47.33,Oeste,Transferencia
+10591,2018,2023-09-06,Libros,Novela Histórica,2.0,16.5,33.0,Este,
+10089,2100,2024-01-21,Electrónica,Teclado Mecánico,3.0,69.89,209.67,Este,Tarjeta de débito
+10758,2393,2022-11-12,Libros,Libro de Cocina,3.0,26.77,80.31,Norte,Tarjeta de crédito
+10218,2352,2022-03-06,Electrónica,"Monitor 24""",4.0,204.91,819.64,Norte,PayPal
+11043,2260,2023-03-29,Ropa,Zapatillas,3.0,76.27,228.81,Centro,PayPal
+10174,2365,2023-03-30,Libros,Manual de Python,1.0,45.91,45.91,Oeste,Tarjeta de débito
+11402,2089,2022-04-09,Electrónica,Auriculares Bluetooth,4.0,44.09,176.36,Sur,Tarjeta de débito
+10222,2056,2024-12-25,Hogar,Juego de Sábanas,2.0,55.11,110.22,Norte,Tarjeta de crédito
+10320,2055,2024-11-05,Libros,Novela Histórica,4.0,18.27,73.08,Centro,PayPal
+11327,2015,2023-02-17,Hogar,Set de Cuchillos,2.0,55.57,111.14,Sur,Transferencia
+11364,2250,2024-11-20,Electrónica,Cargador USB-C,2.0,17.73,35.46,Oeste,PayPal
+10826,2063,2023-01-10,Electrónica,Cargador USB-C,1.0,19.83,19.83,Norte,Tarjeta de crédito
+10267,2061,2023-09-29,Hogar,Aspiradora,3.0,147.07,441.21,Este,Tarjeta de crédito
+10007,2312,2022-03-14,Deportes,Esterilla Yoga,2.0,21.97,43.94,Este,Tarjeta de débito
+10811,2027,2022-09-30,Electrónica,Teclado Mecánico,1.0,75.49,75.49,Centro,Tarjeta de crédito
+10139,2002,2022-06-16,Deportes,Esterilla Yoga,3.0,19.74,59.22,Sur,Tarjeta de crédito
+10164,2222,2023-10-27,Electrónica,Teclado Mecánico,1.0,72.72,72.72,Este,Transferencia
+11372,2324,2024-05-17,Libros,Novela Histórica,1.0,14.5,14.5,Centro,Transferencia
+10595,2134,2023-09-26,Electrónica,Teclado Mecánico,2.0,63.47,126.94,Este,Tarjeta de débito
+11438,2211,2023-03-05,Hogar,Set de Cuchillos,3.0,68.71,206.13,Sur,Tarjeta de débito
+11346,2058,2024-05-06,Ropa,Chaqueta,2.0,102.56,205.12,Norte,Tarjeta de débito
+11106,2308,2022-09-27,Deportes,Esterilla Yoga,2.0,20.2,40.4,Sur,Tarjeta de crédito
+11448,2377,2022-07-21,Ropa,Camiseta Algodón,1.0,17.21,17.21,Oeste,Tarjeta de débito
+10524,2270,2024-02-08,Ropa,Camiseta Algodón,3.0,16.29,48.87,Sur,
+10886,2187,2024-11-07,Hogar,Cafetera,3.0,90.79,272.37,Este,
+10973,2373,,Electrónica,Auriculares Bluetooth,3.0,50.59,151.77,Sur,Efectivo
+10579,2150,2022-01-17,Deportes,Botella Térmica,2.0,14.4,28.8,Norte,Efectivo
+11453,2234,2024-11-21,Deportes,Esterilla Yoga,3.0,18.63,55.89,Sur,Efectivo
+10020,2282,2022-10-11,Ropa,Zapatillas,2.0,86.05,172.1,Oeste,Tarjeta de crédito
+10717,2002,2023-01-08,Ropa,Jeans,2.0,46.37,92.74,Sur,Tarjeta de crédito
+10634,2117,2022-05-01,Hogar,Aspiradora,2.0,127.91,255.82,Sur,Tarjeta de crédito
+11018,2251,2022-11-08,Deportes,Pelota de Fútbol,1.0,23.65,23.65,Norte,
+10619,2046,2024-01-14,Electrónica,"Monitor 24""",5.0,186.07,930.35,Oeste,Transferencia
+10800,2396,2022-02-11,Ropa,Camiseta Algodón,5.0,15.93,79.65,Este,Tarjeta de débito
+10656,2298,2023-08-27,Hogar,Cafetera,3.0,78.98,236.94,Oeste,Tarjeta de crédito
+10876,2038,2024-05-19,Libros,Atlas Mundial,2.0,38.92,77.84,Norte,PayPal
+10772,2341,2022-06-28,Ropa,Jeans,3.0,49.38,148.14,Este,Tarjeta de crédito
+10138,2118,2022-01-25,Hogar,Cafetera,4.0,84.83,339.32,Norte,Tarjeta de crédito
+10558,2130,2024-01-21,Hogar,Juego de Sábanas,5.0,58.56,292.8,Norte,Efectivo
+10698,2026,2022-01-22,Ropa,Chaqueta,1.0,90.59,90.59,Oeste,Tarjeta de crédito
+11467,2060,,Hogar,Aspiradora,5.0,141.82,709.1,Norte,Efectivo
+10745,2128,2023-03-17,Hogar,Juego de Sábanas,3.0,50.59,151.77,Este,Transferencia
+11080,2013,2023-01-18,Hogar,Aspiradora,3.0,153.28,459.84,Sur,Tarjeta de crédito
+11479,2296,2022-07-01,Hogar,Set de Cuchillos,7.0,58.44,409.08,Sur,Efectivo
+10369,2108,2023-01-29,Hogar,Cafetera,2.0,92.29,184.58,Este,Tarjeta de débito
+11433,2273,2024-04-20,Electrónica,Cargador USB-C,3.0,20.43,61.29,Norte,Tarjeta de débito
+10799,2091,2023-04-11,Ropa,Camiseta Algodón,1.0,16.62,16.62,Norte,Transferencia
+10328,2026,2023-03-31,Ropa,Jeans,2.0,54.11,108.22,Sur,Tarjeta de crédito
+10318,2044,2024-03-24,Ropa,Jeans,,53.88,53.88,Sur,Tarjeta de débito
+11159,2137,2023-05-29,Hogar,Lámpara LED,1.0,26.96,26.96,Centro,Efectivo
+11124,2119,2022-02-08,Electrónica,Teclado Mecánico,3.0,78.91,236.73,Sur,PayPal
+10529,2185,2023-12-31,Deportes,Pelota de Fútbol,4.0,23.02,92.08,Norte,Transferencia
+10527,2394,2022-01-04,Libros,Novela Histórica,2.0,15.17,30.34,Sur,Tarjeta de crédito
+10088,2187,2024-09-05,Hogar,Lámpara LED,1.0,25.31,25.31,Norte,Transferencia
+10480,2384,2023-08-24,Hogar,Aspiradora,1.0,146.45,146.45,Norte,Tarjeta de débito
+10339,2154,2022-06-11,Electrónica,Cargador USB-C,2.0,19.68,39.36,Este,Tarjeta de débito
+10780,2302,2023-02-05,Deportes,Esterilla Yoga,1.0,21.69,21.69,Norte,Transferencia
+10658,2378,2024-10-03,Hogar,Set de Cuchillos,2.0,56.81,113.62,Norte,Tarjeta de crédito
+10149,2086,2024-02-24,Hogar,Set de Cuchillos,4.0,59.71,238.84,Norte,Tarjeta de crédito
+11233,2307,2022-01-04,Electrónica,Webcam HD,3.0,43.46,130.38,Sur,
+11407,2135,2023-01-16,Libros,Manual de Python,4.0,38.68,154.72,Este,Transferencia
+10029,2226,2024-10-07,Electrónica,Teclado Mecánico,4.0,68.82,275.28,Sur,Tarjeta de crédito
+10247,2317,2024-04-04,Ropa,Zapatillas,3.0,80.21,240.63,Norte,Tarjeta de débito
+10366,2078,2022-08-13,Hogar,Aspiradora,4.0,139.7,558.8,Norte,PayPal
+10782,2368,2024-11-25,Libros,Manual de Python,3.0,44.05,132.15,Sur,Tarjeta de crédito
+11339,2096,2024-11-07,Deportes,Bicicleta Estática,2.0,338.96,677.92,Este,Efectivo
+11146,2213,2023-06-08,Hogar,Juego de Sábanas,5.0,61.51,307.55,Sur,Efectivo
+10199,2342,2023-08-16,Electrónica,Cargador USB-C,6.0,18.42,110.52,Oeste,
+11474,2238,2023-03-18,Hogar,Lámpara LED,3.0,22.66,67.98,Norte,Transferencia
+10957,2295,2022-10-02,Deportes,Esterilla Yoga,3.0,21.09,63.27,Norte,Tarjeta de crédito
+10405,2353,2022-07-08,Libros,Manual de Python,2.0,38.88,77.76,Oeste,Tarjeta de débito
+10821,2320,2022-11-11,Electrónica,Auriculares Bluetooth,3.0,45.21,135.63,Oeste,Tarjeta de crédito
+10484,2139,2023-03-20,Hogar,Juego de Sábanas,4.0,61.83,247.32,Sur,Tarjeta de crédito
+10159,2391,2022-05-29,Ropa,Zapatillas,2.0,74.53,149.06,Norte,Transferencia
+10316,2017,2022-10-01,Hogar,Set de Cuchillos,6.0,64.71,388.26,Norte,Tarjeta de crédito
+10257,2276,2023-07-07,Deportes,Pelota de Fútbol,4.0,23.15,92.6,Norte,Tarjeta de crédito
+10008,2061,2023-04-05,Deportes,Esterilla Yoga,4.0,19.93,79.72,Norte,Tarjeta de crédito
+11209,2390,2024-04-05,Electrónica,Teclado Mecánico,5.0,78.33,391.65,Oeste,Tarjeta de débito
+10385,2077,2023-06-17,Hogar,Aspiradora,3.0,139.35,418.05,Este,PayPal
+10849,2218,2023-01-19,Electrónica,Webcam HD,1.0,41.03,41.03,Centro,Tarjeta de débito
+10178,2346,2022-12-07,Libros,Manual de Python,6.0,46.07,276.42,Oeste,Tarjeta de crédito
+10907,2064,2023-10-03,Hogar,Aspiradora,4.0,130.52,522.08,Sur,Efectivo
+10315,2117,2024-03-15,Hogar,Cafetera,3.0,91.88,275.64,Oeste,Transferencia
+10358,2342,2024-09-06,Deportes,Botella Térmica,2.0,12.8,25.6,Sur,Efectivo
+10299,2207,2022-03-12,Deportes,Esterilla Yoga,1.0,19.21,19.21,Norte,Tarjeta de crédito
+10456,2152,2022-06-25,Electrónica,Cargador USB-C,4.0,17.42,69.68,Oeste,Tarjeta de crédito
+10544,2388,2024-07-02,Libros,Atlas Mundial,5.0,31.55,157.75,Este,Tarjeta de crédito
+10663,2172,2023-01-24,Electrónica,Cargador USB-C,3.0,19.11,57.33,Norte,Efectivo
+10597,2181,2022-07-12,Ropa,Jeans,6.0,45.5,273.0,Norte,Efectivo
+10888,2212,2023-07-29,Electrónica,Auriculares Bluetooth,1.0,40.72,40.72,Centro,Tarjeta de crédito
+11064,2384,2024-10-08,Ropa,Chaqueta,8.0,94.14,753.12,Norte,Tarjeta de crédito
+11034,2313,2023-05-19,Libros,Manual de Python,3.0,42.53,127.59,Este,Tarjeta de crédito
+10528,2287,2023-08-15,Libros,Novela Histórica,2.0,15.06,30.12,Este,PayPal
+11275,2367,,Electrónica,Auriculares Bluetooth,3.0,47.46,142.38,Este,Tarjeta de débito
+10160,2150,2024-12-01,Deportes,Botella Térmica,3.0,13.74,41.22,Norte,Tarjeta de débito
+10965,2012,2023-11-11,Libros,Novela Histórica,2.0,15.6,31.2,Norte,Tarjeta de débito
+10361,2196,2022-12-21,Libros,Cuento Infantil,5.0,10.14,50.7,Sur,Tarjeta de crédito
+11472,2028,2023-03-21,Electrónica,Cargador USB-C,2.0,19.47,38.94,Este,Tarjeta de crédito
+10203,2377,2022-12-01,Hogar,Aspiradora,4.0,140.03,560.12,Oeste,Tarjeta de crédito
+11195,2394,2024-11-07,Deportes,Esterilla Yoga,6.0,21.95,131.7,Este,Tarjeta de débito
+10801,2178,2024-09-26,Ropa,Gorra,2.0,12.95,25.9,Norte,Tarjeta de crédito
+10113,2237,2023-06-29,Hogar,Lámpara LED,2.0,23.09,46.18,Oeste,Transferencia
+10923,2140,2023-01-26,Ropa,Chaqueta,1.0,96.37,96.37,Oeste,PayPal
+10308,2115,2022-07-03,Ropa,Camiseta Algodón,1.0,14.52,14.52,Este,Transferencia
+10873,2379,2024-06-25,Libros,Cuento Infantil,2.0,9.3,18.6,Oeste,Tarjeta de crédito
+10423,2380,2024-10-07,Electrónica,Webcam HD,5.0,37.25,186.25,Oeste,Efectivo
+11362,2022,2023-10-05,Hogar,Aspiradora,,156.24,312.48,Norte,Transferencia
+11127,2159,2023-10-01,Hogar,Lámpara LED,4.0,24.67,98.68,Centro,Tarjeta de crédito
+10978,2355,2024-10-22,Hogar,Set de Cuchillos,3.0,67.45,202.35,Oeste,Tarjeta de crédito
+10460,2145,2024-09-13,Ropa,Jeans,5.0,50.09,250.45,Norte,Tarjeta de crédito
+11014,2095,2023-08-12,Libros,Libro de Cocina,2.0,26.98,53.96,Sur,Tarjeta de crédito
+11316,2035,2024-06-15,Ropa,Jeans,3.0,48.17,144.51,Oeste,Efectivo
+10763,2087,2022-11-19,Electrónica,"Monitor 24""",1.0,200.49,200.49,Este,Tarjeta de crédito
+10846,2005,2024-05-16,Libros,Libro de Cocina,1.0,27.12,27.12,Sur,Tarjeta de débito
+10952,2259,2024-03-27,Electrónica,Teclado Mecánico,3.0,76.84,230.52,Sur,Efectivo
+10450,2080,2024-01-09,Ropa,Chaqueta,2.0,99.88,199.76,Norte,Transferencia
+11191,2355,2024-01-10,Hogar,Cafetera,1.0,83.25,83.25,Norte,Tarjeta de crédito
+10680,2131,2024-05-28,Hogar,Aspiradora,3.0,135.8,407.4,Sur,Tarjeta de débito
+10693,2315,2022-03-07,Electrónica,Auriculares Bluetooth,3.0,48.72,146.16,Norte,Efectivo
+11011,2134,2024-03-26,Ropa,Jeans,1.0,47.13,47.13,Oeste,Transferencia
+10081,2110,2022-09-13,Ropa,Chaqueta,3.0,88.01,264.03,Oeste,Tarjeta de crédito
+11331,2358,2023-10-04,Deportes,Pelota de Fútbol,2.0,23.6,47.2,Centro,Tarjeta de crédito
+11022,2221,2022-03-04,Deportes,Pelota de Fútbol,1.0,20.02,20.02,Norte,Tarjeta de débito
+11412,2211,2024-03-11,Libros,Libro de Cocina,2.0,28.4,56.8,Norte,Tarjeta de débito
+10216,2154,2023-02-13,Ropa,Jeans,4.0,48.21,192.84,Sur,Tarjeta de crédito
+11391,2063,2023-07-26,Libros,Novela Histórica,4.0,18.19,72.76,Centro,PayPal
+10031,2224,2024-12-11,Deportes,Bicicleta Estática,2.0,298.86,597.72,Norte,Tarjeta de crédito
+10243,2197,2023-10-28,Electrónica,Cargador USB-C,2.0,17.22,34.44,Norte,Tarjeta de crédito
+11019,2165,2023-07-18,Electrónica,Auriculares Bluetooth,2.0,49.72,99.44,Este,Tarjeta de crédito
+10642,2178,2022-06-17,Deportes,Botella Térmica,3.0,13.44,40.32,Sur,Efectivo
+10697,2371,2022-04-25,Deportes,Mancuernas 10kg,2.0,36.83,73.66,Sur,Tarjeta de crédito
+10210,2112,2023-00-10,Hogar,Juego de Sábanas,2.0,63.12,126.24,Norte,Tarjeta de crédito
+10861,2042,2024-11-11,Deportes,Esterilla Yoga,2.0,21.81,43.62,Centro,Transferencia
+10771,2293,2022-09-10,Electrónica,"Monitor 24""",5.0,176.46,882.3,Sur,Tarjeta de débito
+10753,2108,2022-09-26,Electrónica,Cargador USB-C,4.0,16.74,66.96,Oeste,Tarjeta de crédito
+11326,2239,2023-09-05,Deportes,Mancuernas 10kg,1.0,36.64,36.64,Este,Tarjeta de débito
+10436,2388,2022-02-25,Electrónica,Webcam HD,3.0,45.47,136.41,Centro,Efectivo
+11334,2210,2022-05-29,Libros,Cuento Infantil,2.0,9.93,19.86,Norte,Transferencia
+11426,2197,2024-05-02,Hogar,Set de Cuchillos,5.0,58.57,292.85,Norte,Tarjeta de crédito
+11134,2098,2022-07-01,Ropa,Chaqueta,4.0,81.09,324.36,Norte,Tarjeta de crédito
+11389,2241,2022-02-22,Libros,Manual de Python,5.0,39.85,199.25,Sur,Tarjeta de débito
+10689,2361,2023-07-15,Deportes,Botella Térmica,4.0,12.77,51.08,Oeste,Transferencia
+10552,2043,2024-02-20,Electrónica,"Monitor 24""",6.0,178.06,1068.36,Norte,PayPal
+10545,2292,2024-01-23,Electrónica,Auriculares Bluetooth,2.0,41.8,83.6,Norte,Tarjeta de crédito
+11246,2231,2022-05-31,Electrónica,Teclado Mecánico,2.0,76.6,153.2,Sur,Transferencia
+11068,2224,2023-12-20,Ropa,Chaqueta,3.0,94.0,282.0,Oeste,Transferencia
+11222,2353,2022-07-06,Electrónica,"Monitor 24""",4.0,183.76,735.04,Este,Efectivo
+10715,2263,2022-05-08,Deportes,Bicicleta Estática,1.0,315.19,315.19,Sur,Transferencia
+10404,2082,2023-10-03,Electrónica,Cargador USB-C,5.0,19.02,95.1,Centro,Tarjeta de crédito
+11350,2145,2022-01-26,Electrónica,Teclado Mecánico,2.0,78.68,157.36,Norte,Efectivo
+10363,2072,2022-07-05,Electrónica,Auriculares Bluetooth,3.0,49.47,148.41,Sur,Efectivo
+10272,2156,2022-08-02,Electrónica,"Monitor 24""",3.0,176.27,528.81,Sur,Tarjeta de crédito
+10467,2161,2024-09-07,Ropa,Chaqueta,2.0,86.29,172.58,Norte,Efectivo
+11359,2085,2023-02-24,Ropa,Zapatillas,4.0,78.02,312.08,Este,Tarjeta de crédito
+11119,2071,2023-09-17,Electrónica,Teclado Mecánico,3.0,77.99,233.97,Sur,Tarjeta de crédito
+10971,2163,2023-02-25,Electrónica,"Monitor 24""",2.0,185.07,370.14,Oeste,Tarjeta de débito
+10278,2121,2023-06-18,Hogar,Juego de Sábanas,2.0,54.59,109.18,Oeste,Tarjeta de crédito
+11393,2181,,Electrónica,Auriculares Bluetooth,2.0,43.26,86.52,Norte,Efectivo
+11444,2156,2023-10-17,Electrónica,"Monitor 24""",1.0,183.99,183.99,Sur,Tarjeta de débito
+11318,2394,2024-08-27,Electrónica,"Monitor 24""",6.0,202.69,1216.14,Norte,Tarjeta de débito
+10442,2192,2024-06-03,Electrónica,Auriculares Bluetooth,3.0,46.46,139.38,Oeste,PayPal
+11023,2050,2022-07-29,Libros,Libro de Cocina,2.0,26.7,53.4,Sur,Efectivo
+10787,2007,2022-02-27,Deportes,Pelota de Fútbol,3.0,22.34,67.02,Norte,PayPal
+11170,2080,2022-08-02,Electrónica,Webcam HD,2.0,44.04,88.08,Norte,Tarjeta de débito
+10443,2101,2024-03-21,Ropa,Chaqueta,2.0,98.92,197.84,Norte,Transferencia
+10300,2367,2023-10-12,Ropa,Gorra,1.0,12.97,12.97,Este,Tarjeta de crédito
+11428,2193,2023-10-16,Electrónica,"Monitor 24""",4.0,201.69,806.76,Norte,
+10376,2138,2023-04-15,Electrónica,"Monitor 24""",4.0,164.42,657.68,Centro,Tarjeta de crédito
+11254,2289,2023-03-06,Ropa,Jeans,3.0,47.52,142.56,Norte,Tarjeta de débito
+11138,2376,2022-10-30,Hogar,Juego de Sábanas,2.0,59.01,118.02,Oeste,Tarjeta de crédito
+11245,2372,2022-12-24,Hogar,Juego de Sábanas,3.0,58.41,175.23,Norte,Tarjeta de crédito
+11029,2138,2023-11-27,Ropa,Zapatillas,2.0,75.43,150.86,Norte,Tarjeta de crédito
+11024,2084,2022-12-16,Ropa,Jeans,4.0,52.34,209.36,Norte,Tarjeta de crédito
+10473,2398,2023-08-21,Electrónica,Webcam HD,2.0,38.71,77.42,Este,Tarjeta de crédito
+11349,2282,2024-05-10,Hogar,Aspiradora,3.0,139.94,419.82,Sur,Transferencia
+10564,2231,2022-11-19,Ropa,Zapatillas,2.0,85.42,170.84,Centro,Transferencia
+11381,2159,2024-04-10,Hogar,Set de Cuchillos,1.0,64.15,64.15,Este,Tarjeta de crédito
+10751,2081,2023-10-21,Electrónica,"Monitor 24""",3.0,204.52,613.56,Norte,Tarjeta de débito
+10389,2140,2024-07-24,Electrónica,Teclado Mecánico,2.0,80.27,160.54,Norte,Tarjeta de débito
+10023,2086,2024-01-16,Libros,Manual de Python,1.0,43.27,43.27,Oeste,
+11497,2392,2022-06-09,Deportes,Mancuernas 10kg,1.0,39.98,39.98,Norte,Tarjeta de crédito
+11199,2219,2022-01-23,Hogar,Set de Cuchillos,2.0,68.51,137.02,Oeste,Tarjeta de crédito
+10125,2349,2024-07-13,Electrónica,"Monitor 24""",4.0,197.94,791.76,Este,Tarjeta de crédito
+10424,2089,2023-01-24,Electrónica,Teclado Mecánico,3.0,69.7,209.1,Norte,Tarjeta de débito
+10774,2362,2023-08-26,Deportes,Pelota de Fútbol,4.0,19.88,79.52,Norte,Efectivo
+11367,2397,2023-01-22,Electrónica,Auriculares Bluetooth,2.0,43.11,86.22,Sur,Tarjeta de crédito
+10471,2056,2022-12-02,Hogar,Juego de Sábanas,4.0,57.36,229.44,Centro,Tarjeta de crédito
+10722,2011,2023-03-19,Hogar,Cafetera,2.0,88.73,177.46,Este,Transferencia
+11039,2254,2023-10-23,Hogar,Juego de Sábanas,2.0,63.14,126.28,Norte,Tarjeta de débito
+11056,2271,2023-05-26,Libros,Novela Histórica,2.0,15.42,30.84,Norte,Tarjeta de débito
+10143,2070,2024-02-08,Libros,Libro de Cocina,3.0,28.81,86.43,Oeste,Tarjeta de crédito
+10051,2031,2023-11-24,Electrónica,Cargador USB-C,4.0,18.87,75.48,Centro,Efectivo
+10864,2228,,Ropa,Zapatillas,2.0,81.45,162.9,Oeste,Transferencia
+11421,2041,2023-01-25,Ropa,Zapatillas,3.0,84.54,253.62,Oeste,Efectivo
+11062,2098,2024-12-22,Ropa,Camiseta Algodón,,14.34,57.36,Norte,Tarjeta de débito
+10624,2103,2023-03-28,Hogar,Cafetera,4.0,77.54,310.16,Sur,Efectivo
+11105,2374,2023-05-07,Electrónica,Auriculares Bluetooth,1.0,48.81,48.81,Sur,Efectivo
+10082,2002,2023-10-11,Hogar,Set de Cuchillos,4.0,63.46,253.84,Oeste,Tarjeta de crédito
+10704,2363,2023-08-26,Deportes,Botella Térmica,3.0,15.76,47.28,Centro,Transferencia
+10483,2393,2024-08-29,Ropa,Zapatillas,2.0,82.62,165.24,Norte,Transferencia
+10322,2145,2023-05-18,Hogar,Lámpara LED,2.0,26.45,52.9,Sur,Tarjeta de crédito
+11271,2162,2024-10-03,Libros,Atlas Mundial,2.0,39.77,79.54,Sur,Efectivo
+10506,2010,2022-07-08,Deportes,Botella Térmica,7.0,13.41,93.87,Este,Efectivo
+11447,2227,2023-10-24,Libros,Manual de Python,6.0,48.07,288.42,Norte,Tarjeta de crédito
+10842,2097,2024-05-25,Deportes,Esterilla Yoga,3.0,20.3,60.9,Oeste,Tarjeta de crédito
+10067,2388,2023-03-20,Ropa,Gorra,3.0,12.97,38.91,Norte,Tarjeta de crédito
+11302,2384,2024-11-15,Ropa,Zapatillas,2.0,70.7,141.4,Sur,PayPal
+11204,2255,2023-06-11,Ropa,Camiseta Algodón,3.0,14.77,44.31,Norte,Tarjeta de débito
+11348,2008,2023-08-26,Hogar,Lámpara LED,4.0,25.28,101.12,Este,Tarjeta de débito
+10802,2190,2022-08-04,Hogar,Cafetera,2.0,79.35,158.7,Sur,Efectivo
+10883,2132,2023-07-09,Libros,Libro de Cocina,2.0,30.21,60.42,Centro,Tarjeta de débito
+10032,2121,2022-08-15,Libros,Manual de Python,4.0,46.72,186.88,Oeste,PayPal
+10796,2370,2022-10-17,Hogar,Juego de Sábanas,2.0,51.72,103.44,Oeste,Efectivo
+10418,2264,2022-06-29,Deportes,Botella Térmica,6.0,13.62,81.72,Este,Efectivo
+10882,2054,2024-05-28,Ropa,Jeans,2.0,51.58,103.16,Sur,Tarjeta de crédito
+10633,2107,2022-11-21,Electrónica,Auriculares Bluetooth,3.0,46.83,140.49,Sur,PayPal
+11183,2316,2022-11-18,Electrónica,Auriculares Bluetooth,2.0,46.73,93.46,Norte,Efectivo
+11118,2225,2023-07-09,Deportes,Pelota de Fútbol,4.0,24.27,97.08,Norte,Tarjeta de débito
+10065,2313,2024-10-03,Ropa,Zapatillas,5.0,73.93,369.65,Sur,Tarjeta de crédito
+10140,2200,2024-12-10,Electrónica,"Monitor 24""",5.0,188.23,941.15,Este,Tarjeta de crédito
+11226,2032,2023-09-14,Libros,Novela Histórica,3.0,15.37,46.11,Este,Tarjeta de crédito
+11486,2313,2022-01-25,Electrónica,Teclado Mecánico,2.0,68.83,137.66,Sur,Tarjeta de débito
+10078,2164,2024-11-22,Ropa,Gorra,4.0,11.27,45.08,Este,Tarjeta de crédito
+10492,2244,2024-07-04,Ropa,Zapatillas,5.0,83.78,418.9,Norte,Efectivo
+11073,2255,2022-11-18,Hogar,Set de Cuchillos,2.0,60.41,120.82,Norte,Tarjeta de débito
+11451,2062,2022-01-14,Deportes,Botella Térmica,3.0,12.87,38.61,Norte,Efectivo
+10533,2022,2024-08-12,Hogar,Lámpara LED,3.0,28.32,84.96,Norte,Efectivo
+10066,2172,2023-02-22,Ropa,Chaqueta,2.0,83.77,167.54,Sur,Tarjeta de crédito
+11283,2326,2023-06-25,Hogar,Lámpara LED,2.0,28.13,56.26,Centro,Efectivo
+11322,2176,2022-12-29,Hogar,Cafetera,1.0,77.74,77.74,Oeste,Efectivo
+11278,2366,2022-04-23,Electrónica,Webcam HD,6.0,39.62,237.72,Centro,Tarjeta de débito
+10297,2144,2023-07-26,Libros,Manual de Python,3.0,41.04,123.12,Oeste,Tarjeta de crédito
+10592,2198,2022-09-14,Hogar,Juego de Sábanas,2.0,51.36,102.72,Este,Tarjeta de crédito
+10420,2216,2023-09-13,Libros,Manual de Python,4.0,40.12,160.48,Norte,Transferencia
+10768,2285,2023-09-08,Electrónica,Webcam HD,2.0,43.69,87.38,Oeste,PayPal
+10893,2205,2022-11-04,Electrónica,"Monitor 24""",3.0,170.52,511.56,Oeste,Efectivo
+10439,2393,2023-03-25,Deportes,Botella Térmica,4.0,14.93,59.72,Sur,Transferencia
+10262,2355,2024-06-25,Deportes,Esterilla Yoga,4.0,19.05,76.2,Oeste,Tarjeta de débito
+11430,2072,2024-06-05,Hogar,Set de Cuchillos,1.0,57.5,57.5,Este,Tarjeta de crédito
+10725,2385,2024-09-09,Electrónica,Auriculares Bluetooth,2.0,48.47,96.94,Sur,Tarjeta de crédito
+11410,2130,2023-12-11,Ropa,Jeans,2.0,48.13,96.26,Sur,Tarjeta de débito
+10282,2363,2024-12-03,Electrónica,Webcam HD,3.0,43.4,130.2,Norte,Tarjeta de débito
+10627,2087,2024-04-28,Deportes,Bicicleta Estática,4.0,344.94,1379.76,Sur,Tarjeta de crédito
+11038,2265,,Hogar,Aspiradora,7.0,143.91,1007.37,Norte,Efectivo
+11071,2177,2023-06-26,Deportes,Pelota de Fútbol,3.0,22.84,68.52,Norte,Efectivo
+11475,2368,2023-06-29,Hogar,Set de Cuchillos,2.0,57.9,115.8,Oeste,
+10189,2033,2024-06-01,Deportes,Pelota de Fútbol,5.0,23.42,117.1,Oeste,Tarjeta de débito
+11224,2236,2024-03-04,Ropa,Chaqueta,4.0,98.82,395.28,Norte,Tarjeta de débito
+10252,2219,,Deportes,Bicicleta Estática,5.0,352.15,1760.75,Sur,Tarjeta de débito
+10584,2064,2024-11-24,Hogar,Juego de Sábanas,2.0,50.44,100.88,Este,Transferencia
+11450,2202,2024-08-23,Electrónica,Cargador USB-C,2.0,18.97,37.94,Este,Tarjeta de crédito
+11378,2048,2023-02-25,Deportes,Mancuernas 10kg,1.0,39.79,39.79,Oeste,Efectivo
+11000,2167,2023-07-21,Hogar,Cafetera,4.0,91.42,365.68,Norte,Tarjeta de crédito
+10515,2376,2023-10-04,Hogar,Juego de Sábanas,,54.17,54.17,Norte,Tarjeta de débito
+10958,2111,2022-06-19,Hogar,Aspiradora,2.0,141.38,282.76,Este,Efectivo
+10983,2057,2023-12-06,Deportes,Bicicleta Estática,3.0,320.26,960.78,Este,Efectivo
+11452,2211,2024-11-13,Ropa,Jeans,4.0,50.13,200.52,Este,Transferencia
+10707,2097,2024-01-31,Deportes,Pelota de Fútbol,7.0,20.53,143.71,Sur,Efectivo
+10488,2383,2023-09-24,Electrónica,Cargador USB-C,3.0,19.13,57.39,Sur,
+10664,2043,2024-07-12,Electrónica,Cargador USB-C,2.0,20.63,41.26,Este,Efectivo
+11154,2234,2022-02-08,Electrónica,Cargador USB-C,2.0,20.54,41.08,Oeste,Tarjeta de crédito
+11491,2005,2022-02-22,Electrónica,Auriculares Bluetooth,1.0,48.49,48.49,Este,Transferencia
+10274,2284,2024-03-11,Ropa,Chaqueta,4.0,99.38,397.52,Este,Tarjeta de débito
+10686,2019,2022-11-06,Hogar,Lámpara LED,1.0,28.57,28.57,Sur,Tarjeta de crédito
+11141,2242,2023-06-29,Hogar,Aspiradora,4.0,129.09,516.36,Sur,Tarjeta de crédito
+11267,2210,2024-03-24,Electrónica,Teclado Mecánico,3.0,79.77,239.31,Norte,Tarjeta de crédito
+10878,2296,2023-11-19,Hogar,Juego de Sábanas,5.0,57.53,287.65,Oeste,Tarjeta de débito
+11355,2193,2024-10-12,Deportes,Esterilla Yoga,2.0,22.72,45.44,Norte,Tarjeta de crédito
+10825,2309,2022-07-10,Libros,Atlas Mundial,4.0,33.33,133.32,Oeste,Transferencia
+10449,2136,2022-05-04,Electrónica,Webcam HD,1.0,44.09,44.09,Sur,Tarjeta de débito
+10412,2327,2022-04-30,Ropa,Gorra,3.0,11.5,34.5,Este,Transferencia
+10459,2004,2024-02-08,Deportes,Botella Térmica,1.0,14.28,14.28,Este,Tarjeta de débito
+10377,2259,,Libros,Libro de Cocina,3.0,25.21,75.63,Norte,Transferencia
+11330,2269,2023-06-07,Electrónica,Cargador USB-C,3.0,17.37,52.11,Norte,Tarjeta de débito
+10668,2297,2023-07-06,Libros,Novela Histórica,6.0,16.97,101.82,Centro,Tarjeta de crédito
+11262,2100,2022-10-23,Hogar,Juego de Sábanas,1.0,51.56,51.56,Sur,Tarjeta de crédito
+10150,2269,2023-03-12,Electrónica,Auriculares Bluetooth,2.0,44.82,89.64,Sur,Efectivo
+10963,2226,2024-07-31,Electrónica,Webcam HD,3.0,42.16,126.48,Oeste,Tarjeta de débito
+11218,2158,2022-01-10,Ropa,Jeans,2.0,51.64,103.28,Sur,Tarjeta de crédito
+10734,2249,2023-09-02,Hogar,Set de Cuchillos,1.0,55.37,55.37,Norte,Tarjeta de débito
+10219,2365,2022-02-05,Libros,Cuento Infantil,4.0,10.34,41.36,Norte,Tarjeta de crédito
+10240,2098,2022-06-01,Electrónica,Auriculares Bluetooth,6.0,46.88,281.28,Oeste,Tarjeta de débito
+11098,2198,2022-05-29,Deportes,Pelota de Fútbol,2.0,20.64,41.28,Oeste,Efectivo
+10868,2376,2023-02-07,Deportes,Botella Térmica,4.0,12.68,50.72,Oeste,Efectivo
+10726,2149,2023-10-25,Electrónica,Cargador USB-C,2.0,16.84,33.68,Este,Tarjeta de débito
+10193,2288,2022-01-25,Electrónica,Webcam HD,2.0,41.74,83.48,Sur,Tarjeta de crédito
+10793,2161,2024-11-07,Hogar,Juego de Sábanas,4.0,59.8,239.2,Este,Tarjeta de crédito
+10192,2367,2022-06-28,Electrónica,Webcam HD,3.0,36.33,108.99,Sur,Transferencia
+10968,2105,2023-11-26,Electrónica,Teclado Mecánico,3.0,73.5,220.5,Oeste,Efectivo
+10994,2134,2023-03-27,Electrónica,Teclado Mecánico,4.0,63.97,255.88,Este,Transferencia
+10998,2185,2023-07-11,Electrónica,Cargador USB-C,2.0,19.97,39.94,Este,Transferencia
+10645,2010,2023-07-06,Ropa,Gorra,5.0,11.98,59.9,Este,Tarjeta de crédito
+10360,2366,2022-12-13,Ropa,Chaqueta,2.0,86.8,173.6,Sur,Tarjeta de crédito
+10993,2058,2022-10-07,Deportes,Pelota de Fútbol,4.0,22.1,88.4,Sur,PayPal
+11477,2013,2024-04-16,Hogar,Set de Cuchillos,5.0,63.01,315.05,Sur,Tarjeta de crédito
+10017,2117,2022-06-29,Ropa,Chaqueta,3.0,101.62,304.86,Norte,Tarjeta de crédito
+10334,2396,2022-01-03,Deportes,Botella Térmica,4.0,14.58,58.32,Norte,Efectivo
+11227,2059,2024-03-12,Hogar,Cafetera,4.0,94.38,377.52,Este,PayPal
+10583,2105,2023-12-17,Electrónica,Teclado Mecánico,5.0,77.27,386.35,Este,Transferencia
+11445,2331,2023-03-04,Electrónica,Webcam HD,3.0,36.09,108.27,Norte,Tarjeta de débito
+11089,2218,2022-02-08,Hogar,Set de Cuchillos,4.0,56.94,227.76,Norte,Efectivo
+10840,2147,2023-12-13,Hogar,Set de Cuchillos,3.0,66.21,198.63,Este,Tarjeta de crédito
+10628,2058,2022-01-25,Electrónica,Teclado Mecánico,1.0,63.89,63.89,Centro,Tarjeta de débito
+11415,2399,2023-09-20,Electrónica,"Monitor 24""",3.0,194.19,582.57,Oeste,Transferencia
+10324,2242,2022-01-10,Ropa,Zapatillas,4.0,76.45,305.8,Sur,Tarjeta de crédito
+10825,2087,99-99-9999,Deportes,Esterilla Yoga,1.0,21.66,21.66,Sur,Transferencia
+11247,2344,2024-08-19,Ropa,Jeans,2.0,54.85,109.7,Sur,Transferencia
+10632,2098,2024-01-15,Deportes,Esterilla Yoga,1.0,18.11,18.11,Norte,Tarjeta de crédito
+11054,2280,2023-09-10,Electrónica,Cargador USB-C,1.0,19.95,19.95,Sur,Tarjeta de débito
+11197,2378,2022-05-01,Electrónica,"Monitor 24""",5.0,198.2,991.0,Este,Tarjeta de crédito
+10779,2290,2022-09-24,Deportes,Botella Térmica,4.0,15.28,61.12,Sur,Transferencia
+11055,2358,2024-07-11,Hogar,Lámpara LED,3.0,25.61,76.83,Oeste,Tarjeta de crédito
+10940,2202,2022-02-25,Electrónica,"Monitor 24""",2.0,204.75,409.5,Sur,
+10856,2256,2024-08-15,Hogar,Aspiradora,2.0,126.68,253.36,Norte,Tarjeta de crédito
+10438,2125,2024-09-16,Hogar,Aspiradora,4.0,150.77,603.08,Norte,Tarjeta de débito
+10120,2046,2024-07-19,Ropa,Gorra,2.0,11.61,23.22,Oeste,Transferencia
+11075,2173,2022-09-24,Deportes,Mancuernas 10kg,5.0,35.92,179.6,Centro,Tarjeta de débito
+11184,2032,2024-04-02,Electrónica,Cargador USB-C,1.0,17.63,17.63,Norte,Tarjeta de débito
+10791,2071,2022-09-28,Electrónica,Auriculares Bluetooth,,43.68,87.36,Sur,Efectivo
+10342,2367,2022-08-28,Libros,Manual de Python,7.0,47.79,334.53,Sur,Tarjeta de crédito
+10816,2031,2022-10-09,Libros,Novela Histórica,1.0,15.88,15.88,Norte,Tarjeta de débito
+10003,2047,2022-07-27,Deportes,Botella Térmica,5.0,15.37,76.85,Este,
+10230,2334,2022-06-19,Electrónica,Cargador USB-C,2.0,20.28,40.56,Sur,Tarjeta de débito
+11142,2320,2022-08-18,Deportes,Botella Térmica,6.0,15.93,95.58,Este,Tarjeta de crédito
+11466,2020,2022-03-15,Ropa,Camiseta Algodón,1.0,15.48,15.48,Este,Tarjeta de débito
+10077,2189,2024-07-03,Hogar,Lámpara LED,2.0,26.29,52.58,Oeste,Transferencia
+11409,2005,2023-09-13,Deportes,Mancuernas 10kg,3.0,35.82,107.46,Centro,Tarjeta de crédito
+10901,2391,2022-12-03,Hogar,Cafetera,3.0,84.81,254.43,Sur,Transferencia
+11229,2311,2024-02-02,Libros,Manual de Python,2.0,44.24,88.48,Sur,Tarjeta de crédito
+10372,2238,2024-08-11,Electrónica,Teclado Mecánico,3.0,72.25,216.75,Norte,Efectivo
+10181,2385,2023-01-06,Libros,Manual de Python,2.0,41.35,82.7,Este,Tarjeta de débito
+11094,2275,2024-04-29,Electrónica,"Monitor 24""",3.0,179.69,539.07,Centro,Tarjeta de crédito
+11498,2315,2024-03-01,Ropa,Jeans,2.0,48.48,96.96,Oeste,Efectivo
+10942,2138,2022-11-24,Deportes,Mancuernas 10kg,3.0,37.61,112.83,Sur,Tarjeta de crédito
+10578,2068,2022-11-03,Ropa,Gorra,2.0,12.67,25.34,Sur,Efectivo
+10979,2391,2022-07-17,Ropa,Chaqueta,1.0,98.29,98.29,Norte,Tarjeta de débito
+10820,2346,2022-01-09,Electrónica,Cargador USB-C,4.0,17.61,70.44,Oeste,Tarjeta de débito
+11258,2236,2023-10-15,Deportes,Pelota de Fútbol,2.0,23.43,46.86,Norte,Transferencia
+11131,2271,2023-05-26,Libros,Novela Histórica,2.0,15.42,30.84,Norte,Tarjeta de débito
+11310,2342,2023-11-06,Libros,Atlas Mundial,2.0,34.67,69.34,Centro,Efectivo
+11301,2199,2023-09-18,Electrónica,Teclado Mecánico,5.0,64.23,321.15,Este,Tarjeta de crédito
+10063,2299,2022-12-02,Ropa,Jeans,6.0,48.68,292.08,Sur,Efectivo
+10590,2195,2024-05-15,Electrónica,Cargador USB-C,2.0,17.09,34.18,Este,Tarjeta de débito
+10887,2298,2022-08-13,Hogar,Lámpara LED,1.0,24.77,24.77,Este,Tarjeta de débito
+10969,2158,2024-04-12,Ropa,Chaqueta,3.0,103.46,310.38,Este,Tarjeta de crédito
+11140,2100,2023-08-25,Ropa,Chaqueta,1.0,83.08,83.08,Sur,Tarjeta de crédito
+10786,2240,2022-05-30,Hogar,Cafetera,3.0,95.15,285.45,Norte,Efectivo
+11166,2390,2022-01-05,Deportes,Bicicleta Estática,4.0,358.08,1432.32,Sur,Tarjeta de crédito
+10312,2224,2024-09-28,Hogar,Cafetera,1.0,89.18,89.18,Este,Tarjeta de crédito
+10854,2078,2022-06-14,Libros,Manual de Python,3.0,43.4,130.2,Norte,PayPal
+10302,2159,2023-03-07,Electrónica,Teclado Mecánico,4.0,75.2,300.8,Norte,Transferencia
+10723,2304,2022-01-05,Electrónica,Webcam HD,2.0,40.89,81.78,Sur,Tarjeta de crédito
+10690,2398,2024-05-18,Ropa,Camiseta Algodón,4.0,13.64,54.56,Sur,Tarjeta de crédito
+10813,2384,2024-03-24,Libros,Atlas Mundial,4.0,31.92,127.68,Sur,Tarjeta de crédito
+10237,2290,2023-07-22,Hogar,Juego de Sábanas,2.0,58.42,116.84,Norte,Efectivo
+11396,2029,2024-11-06,Electrónica,"Monitor 24""",3.0,194.83,584.49,Oeste,Tarjeta de crédito
+10500,2293,2023-09-13,Hogar,Cafetera,4.0,90.64,362.56,Norte,Tarjeta de débito
+11398,2285,2022-03-12,Libros,Manual de Python,3.0,44.01,132.03,Centro,Tarjeta de crédito
+10795,2393,2024-03-09,Electrónica,Cargador USB-C,,20.67,62.01,Norte,Tarjeta de débito
+11160,2010,2022-05-24,Deportes,Pelota de Fútbol,3.0,22.55,67.65,Oeste,Efectivo
+10991,2008,2023-11-11,Ropa,Zapatillas,,69.5,69.5,Centro,Tarjeta de crédito
+11042,2210,2024-12-08,Ropa,Zapatillas,3.0,75.03,225.09,Oeste,Tarjeta de débito
+10935,2293,2022-03-09,Deportes,Pelota de Fútbol,2.0,20.0,40.0,Norte,Tarjeta de crédito
+10388,2050,2022-08-23,Libros,Atlas Mundial,7.0,36.34,254.38,Este,Tarjeta de débito
+10391,2173,2022-01-14,Ropa,Jeans,2.0,47.25,94.5,Sur,Transferencia
+10744,2311,2023-10-18,Electrónica,"Monitor 24""",4.0,168.57,674.28,Oeste,Tarjeta de débito
+10353,2077,2023-11-28,Ropa,Camiseta Algodón,1.0,14.69,14.69,Este,Tarjeta de crédito
+10236,2256,2022-02-27,Deportes,Esterilla Yoga,3.0,18.22,54.66,Oeste,Transferencia
+11293,2212,2022-11-27,Ropa,Chaqueta,3.0,100.02,300.06,Norte,Tarjeta de crédito
+10481,2315,2022-10-26,Hogar,Aspiradora,4.0,149.77,599.08,Sur,Tarjeta de crédito
+10568,2158,2024-06-25,Electrónica,Auriculares Bluetooth,4.0,48.29,193.16,Oeste,Transferencia
+11277,2340,2024-11-08,Electrónica,Auriculares Bluetooth,5.0,46.23,231.15,Oeste,Efectivo
+11413,2356,2024-10-24,Deportes,Mancuernas 10kg,3.0,43.05,129.15,Este,Tarjeta de débito
+11187,2115,2023-04-29,Hogar,Juego de Sábanas,6.0,62.88,377.28,Norte,Tarjeta de débito
+10121,2121,2022-02-20,Ropa,Zapatillas,3.0,82.08,246.24,Sur,Tarjeta de crédito
+11307,2333,,Ropa,Zapatillas,3.0,71.53,214.59,Sur,Tarjeta de débito
+11025,2069,2022-08-13,Ropa,Chaqueta,3.0,98.85,296.55,Este,Transferencia
+10927,2005,2022-12-15,Electrónica,"Monitor 24""",4.0,200.44,801.76,Oeste,Tarjeta de débito
+10516,2058,2023-09-12,Electrónica,Cargador USB-C,2.0,19.64,39.28,Norte,Tarjeta de crédito
+10224,2146,2023-02-04,Libros,Atlas Mundial,4.0,34.45,137.8,Norte,Tarjeta de crédito
+11352,2255,2024-05-13,Deportes,Esterilla Yoga,3.0,22.86,68.58,Norte,Transferencia
+10614,2301,2024-10-23,Libros,Novela Histórica,3.0,18.35,55.05,Oeste,PayPal
+10844,2227,2024-02-17,Hogar,Juego de Sábanas,3.0,56.67,170.01,Norte,Tarjeta de crédito
+10053,2347,2024-04-10,Deportes,Bicicleta Estática,1.0,305.82,305.82,Norte,Tarjeta de crédito
+11397,2092,2022-01-18,Ropa,Jeans,4.0,54.75,219.0,Sur,Efectivo
+10486,2343,2023-11-28,Hogar,Lámpara LED,1.0,26.81,26.81,Sur,Tarjeta de crédito
+11449,2176,2022-11-22,Ropa,Chaqueta,5.0,85.74,428.7,Este,Tarjeta de crédito
+10819,2042,2023-09-19,Ropa,Zapatillas,4.0,72.0,288.0,Sur,Transferencia
+10156,2247,2024-11-18,Ropa,Gorra,3.0,12.96,38.88,Sur,PayPal
+10601,2245,2023-05-11,Hogar,Cafetera,4.0,80.68,322.72,Sur,PayPal
+11216,2361,2023-12-02,Ropa,Gorra,3.0,11.66,34.98,Norte,Tarjeta de crédito
+10249,2326,2023-08-11,Hogar,Lámpara LED,2.0,22.89,45.78,Norte,Efectivo
+10762,2282,2023-07-03,Electrónica,"Monitor 24""",3.0,195.22,585.66,Este,Transferencia
+11385,2297,2024-12-22,Libros,Manual de Python,3.0,45.82,137.46,Sur,Tarjeta de débito
+10543,2077,2023-07-24,Deportes,Pelota de Fútbol,2.0,21.77,43.54,Norte,Tarjeta de crédito
+10794,2125,2024-03-30,Electrónica,Webcam HD,3.0,37.87,113.61,Sur,Tarjeta de crédito
+11144,2266,2023-01-12,Deportes,Esterilla Yoga,3.0,20.14,60.42,Sur,Tarjeta de débito
+10629,2158,2022-05-20,Ropa,Gorra,5.0,13.45,67.25,Oeste,Tarjeta de débito
+10151,2308,2024-01-06,Deportes,Bicicleta Estática,80.0,337.36,26988.8,Este,Tarjeta de débito
+10292,2330,2024-03-29,Electrónica,"Monitor 24""",4.0,184.89,739.56,Norte,Tarjeta de crédito
+10382,2265,2022-03-11,Libros,Atlas Mundial,5.0,37.78,188.9,Norte,Tarjeta de crédito
+10687,2391,2023-03-01,Hogar,Lámpara LED,1.0,25.37,25.37,Centro,Tarjeta de crédito
+10898,2249,2023-10-02,Electrónica,Auriculares Bluetooth,5.0,42.44,212.2,Sur,Tarjeta de débito
+10855,2369,2024-09-23,Electrónica,"Monitor 24""",5.0,173.89,869.45,Norte,Tarjeta de crédito
+11072,2294,2024-01-25,Ropa,Zapatillas,2.0,79.54,159.08,Este,PayPal
+10693,2315,2022-03-07,Electrónica,Auriculares Bluetooth,3.0,48.72,146.16,Norte,Efectivo
+11157,2154,2023-11-05,Electrónica,Webcam HD,2.0,41.41,82.82,Norte,PayPal
+11282,2012,2024-01-14,Hogar,Set de Cuchillos,1.0,67.1,67.1,Este,PayPal
+10892,2023,2022-10-12,Libros,Cuento Infantil,2.0,8.48,16.96,Sur,Tarjeta de crédito
+10927,2005,2022-12-15,Electrónica,"Monitor 24""",4.0,200.44,801.76,Oeste,Tarjeta de débito
+10616,2263,2022-07-08,Ropa,Chaqueta,2.0,85.43,170.86,Sur,Tarjeta de crédito
+10155,2255,2022-11-13,Electrónica,Auriculares Bluetooth,3.0,45.6,136.8,Norte,PayPal
+11221,2060,2024-01-02,Electrónica,Auriculares Bluetooth,3.0,47.04,141.12,Este,Tarjeta de débito
+10323,2281,2024-03-26,Hogar,Aspiradora,2.0,151.09,302.18,Este,Efectivo
+11172,2248,2022-03-03,Ropa,Jeans,6.0,49.0,294.0,Norte,Tarjeta de débito
+10083,2029,2022-07-21,Deportes,Mancuernas 10kg,5.0,40.15,200.75,Norte,Tarjeta de crédito
+10513,2300,,Electrónica,Auriculares Bluetooth,2.0,50.08,100.16,Sur,Tarjeta de débito
+11175,2237,2024-12-24,Hogar,Cafetera,2.0,93.1,186.2,Norte,Tarjeta de crédito
+10930,2159,2023-12-24,Ropa,Zapatillas,2.0,73.0,146.0,Sur,Efectivo
+11429,2091,2024-01-19,Deportes,Bicicleta Estática,3.0,339.71,1019.13,Sur,Tarjeta de crédito
+10011,2106,2022-03-31,Hogar,Juego de Sábanas,4.0,52.33,209.32,Oeste,Efectivo
+10832,2373,2023-08-27,Ropa,Jeans,5.0,54.07,270.35,Este,Tarjeta de crédito
+10033,2381,2022-06-01,Hogar,Cafetera,3.0,81.92,245.76,Norte,Transferencia
+10414,2210,2023-03-15,Libros,Novela Histórica,55.0,18.25,1003.75,Sur,Efectivo
+10581,2166,2023-08-01,Hogar,Set de Cuchillos,2.0,63.88,127.76,Norte,Tarjeta de crédito
+11174,2222,2023-08-05,Deportes,Mancuernas 10kg,5.0,40.72,203.6,Este,Tarjeta de débito
+11442,2276,2022-05-29,Electrónica,Teclado Mecánico,5.0,70.86,354.3,Sur,Tarjeta de crédito
+10615,2190,2022-07-24,Hogar,Aspiradora,4.0,156.77,627.08,Norte,Tarjeta de crédito
+11046,2283,2023-01-12,Hogar,Lámpara LED,4.0,28.52,114.08,Oeste,Transferencia
+11015,2390,2022-07-18,Hogar,Juego de Sábanas,,50.38,251.9,Sur,Tarjeta de débito
+10090,2299,2023-11-16,Hogar,Cafetera,2.0,84.55,169.1,Centro,Efectivo
+11288,2229,2022-07-16,Hogar,Set de Cuchillos,1.0,60.42,60.42,Norte,Tarjeta de crédito
+10602,2160,2024-08-24,Deportes,Bicicleta Estática,2.0,317.91,635.82,Norte,Tarjeta de crédito
+10134,2179,2023-05-06,Hogar,Lámpara LED,2.0,26.52,53.04,Sur,Tarjeta de crédito
+10556,2163,2024-01-16,Electrónica,"Monitor 24""",4.0,176.62,706.48,Sur,Tarjeta de crédito
+11032,2345,2022-09-29,Ropa,Chaqueta,,102.04,306.12,Oeste,Efectivo
+11188,2390,2024-10-10,Libros,Manual de Python,4.0,42.58,170.32,Sur,Transferencia
+10321,2283,2022-04-30,Libros,Novela Histórica,2.0,14.88,29.76,Oeste,Tarjeta de débito
+11338,2367,2022-07-14,Ropa,Jeans,2.0,43.71,87.42,Sur,Tarjeta de crédito
+11315,2084,2024-08-02,Electrónica,Webcam HD,5.0,45.33,226.65,Centro,Efectivo
+10635,2295,2022-12-26,Electrónica,Cargador USB-C,,17.64,52.92,Sur,
+10553,2115,2024-08-04,Electrónica,Cargador USB-C,4.0,16.5,66.0,Norte,Transferencia
+11056,2258,2023-04-12,Ropa,Jeans,2.0,51.28,102.56,Oeste,Tarjeta de crédito
+11181,2062,2024-07-07,Deportes,Bicicleta Estática,1.0,344.11,344.11,Sur,Tarjeta de crédito
+10797,2223,2023-10-17,Electrónica,Webcam HD,6.0,41.99,251.94,Sur,Efectivo
+11264,2322,2023-12-30,Libros,Atlas Mundial,4.0,37.24,148.96,Centro,Tarjeta de débito
+11295,2043,2022-01-17,Hogar,Set de Cuchillos,1.0,56.77,56.77,Este,Efectivo
+10175,2307,2024-05-15,Electrónica,Cargador USB-C,3.0,18.57,55.71,Este,Tarjeta de crédito
+10767,2068,2022-01-11,Electrónica,Webcam HD,1.0,46.0,46.0,Centro,Tarjeta de débito
+10246,2003,2024-01-24,Deportes,Botella Térmica,4.0,13.75,55.0,Oeste,Tarjeta de crédito
+11081,2136,2023-10-26,Electrónica,Cargador USB-C,3.0,18.12,54.36,Sur,Efectivo
+11314,2282,2022-12-26,Electrónica,Auriculares Bluetooth,1.0,43.32,43.32,Centro,
+10146,2189,2022-11-25,Electrónica,"Monitor 24""",4.0,186.66,746.64,Este,Tarjeta de crédito
+10091,2289,2022-09-20,Electrónica,Teclado Mecánico,2.0,70.32,140.64,Sur,Tarjeta de crédito
+10683,2002,2024-05-17,Electrónica,Teclado Mecánico,3.0,68.45,205.35,Este,Tarjeta de débito
+10311,2131,2023-03-03,Hogar,Cafetera,2.0,88.16,176.32,Oeste,Tarjeta de crédito
+10094,2151,2023-08-14,Hogar,Juego de Sábanas,6.0,54.85,329.1,Oeste,Tarjeta de crédito
+11190,2218,2024-12-20,Ropa,Gorra,2.0,12.53,25.06,Norte,Tarjeta de débito
+10925,2285,2022-08-31,Electrónica,Webcam HD,1.0,38.99,38.99,Sur,Tarjeta de débito
+11281,2342,2023-09-01,Hogar,Cafetera,7.0,85.23,596.61,Este,PayPal
+11036,2267,2023-12-08,Ropa,Camiseta Algodón,3.0,14.88,44.64,Norte,PayPal
+10244,2011,2024-07-01,Ropa,Chaqueta,2.0,92.25,184.5,Sur,Tarjeta de crédito
+11112,2301,2022-10-08,Hogar,Cafetera,3.0,95.86,287.58,Oeste,Transferencia
+10215,2046,,Ropa,Chaqueta,3.0,85.99,257.97,Oeste,Efectivo
+10999,2143,2022-12-31,Libros,Atlas Mundial,2.0,35.95,71.9,Norte,Tarjeta de débito
+10854,2137,2022-11-25,Libros,Manual de Python,3.0,46.1,138.3,Este,Tarjeta de crédito
+10426,2089,2024-06-30,Deportes,Botella Térmica,,13.09,26.18,Sur,PayPal
+11333,2174,2022-12-28,Ropa,Gorra,2.0,11.28,22.56,Sur,Transferencia
+10227,2329,2023-01-29,Electrónica,"Monitor 24""",1.0,171.68,171.68,Sur,Tarjeta de crédito
+11237,2177,2023-07-23,Electrónica,Cargador USB-C,3.0,18.85,56.55,Este,Tarjeta de débito
+10001,2320,2022-01-19,Deportes,Bicicleta Estática,4.0,358.47,1433.88,Norte,Tarjeta de crédito
+10402,2046,2022-03-29,Libros,Cuento Infantil,1.0,8.38,8.38,Norte,Efectivo
+11104,2181,2024-08-05,Deportes,Pelota de Fútbol,,21.98,65.94,Sur,PayPal
+10085,2272,2022-08-01,Electrónica,Teclado Mecánico,5.0,75.95,379.75,Norte,Transferencia
+10163,2192,2024-07-01,Electrónica,Auriculares Bluetooth,2.0,47.61,95.22,Norte,Tarjeta de débito
+10115,2120,2023-04-01,Electrónica,Teclado Mecánico,4.0,73.69,294.76,Este,Tarjeta de crédito
+10671,2385,2022-02-22,Electrónica,Auriculares Bluetooth,3.0,50.39,151.17,Este,Efectivo
+11158,2350,2024-02-27,Electrónica,Teclado Mecánico,1.0,67.18,67.18,Norte,Tarjeta de crédito
+10890,2208,2022-01-25,Ropa,Gorra,3.0,11.86,35.58,Este,Tarjeta de débito
+10626,2194,2024-08-03,Hogar,Aspiradora,5.0,157.78,788.9,Sur,Tarjeta de crédito
+11485,2299,2023-02-28,Ropa,Chaqueta,,94.1,94.1,Norte,Tarjeta de débito
+10953,2227,2023-12-17,Electrónica,Webcam HD,2.0,41.54,83.08,Sur,Transferencia
+10808,2040,2022-09-10,Electrónica,Auriculares Bluetooth,2.0,50.81,101.62,Sur,Efectivo
+10259,2339,2022-02-18,Electrónica,"Monitor 24""",2.0,190.01,380.02,Este,Tarjeta de crédito
+10625,2282,2024-10-06,Libros,Cuento Infantil,6.0,9.11,54.66,Oeste,PayPal
+10827,2212,2023-08-01,Ropa,Jeans,3.0,44.56,133.68,Sur,Transferencia
+10235,2316,2022-02-10,Libros,Libro de Cocina,5.0,28.82,144.1,Norte,Tarjeta de crédito
+10136,2063,2022-08-10,Electrónica,Auriculares Bluetooth,2.0,45.85,91.7,Este,Efectivo
+10617,2245,2024-02-24,Deportes,Pelota de Fútbol,3.0,24.13,72.39,Norte,Tarjeta de crédito
+10837,2117,2023-01-03,Deportes,Pelota de Fútbol,4.0,24.1,96.4,Sur,Tarjeta de débito
+10843,2337,2023-09-18,Ropa,Chaqueta,3.0,89.71,269.13,Sur,Tarjeta de crédito
+10960,2178,2024-03-09,Ropa,Jeans,4.0,54.07,216.28,Oeste,Tarjeta de crédito
+10593,2230,2023-09-11,Hogar,Set de Cuchillos,2.0,63.89,127.78,Este,Tarjeta de crédito
+10344,2314,2023-05-24,Ropa,Zapatillas,2.0,68.01,136.02,Norte,Tarjeta de crédito
+11253,2184,2022-06-24,Electrónica,Cargador USB-C,2.0,16.47,32.94,Oeste,Tarjeta de débito
+10294,2009,2024-10-10,Electrónica,Teclado Mecánico,3.0,65.96,197.88,Centro,Efectivo
+10365,2126,2024-12-17,Ropa,Camiseta Algodón,4.0,16.26,65.04,Sur,Tarjeta de crédito
+10179,2342,2024-11-04,Libros,Manual de Python,5.0,39.56,197.8,Sur,Tarjeta de débito
+10660,2152,2023-12-19,Hogar,Cafetera,3.0,82.18,246.54,Oeste,Efectivo
+10997,2341,2022-09-15,Ropa,Camiseta Algodón,1.0,13.68,13.68,Oeste,Tarjeta de crédito
+10015,2213,2022-12-11,Hogar,Cafetera,1.0,78.03,78.03,Sur,Tarjeta de crédito
+11111,2214,2024-04-24,Electrónica,Auriculares Bluetooth,3.0,49.68,149.04,Norte,Tarjeta de débito
+10166,2147,2023-02-30,Hogar,Cafetera,7.0,80.54,563.78,Norte,Transferencia
+11425,2378,2022-12-27,Hogar,Juego de Sábanas,2.0,57.44,114.88,Norte,Tarjeta de crédito
+10060,2200,2023-08-29,Electrónica,Teclado Mecánico,2.0,64.03,128.06,Norte,Tarjeta de crédito
+10710,2144,2024-10-28,Hogar,Set de Cuchillos,5.0,58.28,291.4,Centro,Transferencia
+10677,2054,2022-12-02,Libros,Manual de Python,5.0,39.13,195.65,Este,Tarjeta de crédito
+10781,2370,2024-03-17,Electrónica,Auriculares Bluetooth,2.0,41.57,83.14,Norte,PayPal
+10425,2033,2023-08-28,Ropa,Zapatillas,1.0,83.56,83.56,Norte,Tarjeta de crédito
+10293,2371,2024-04-25,Libros,Manual de Python,3.0,41.31,123.93,Norte,Tarjeta de crédito
+11066,2344,2022-03-25,Libros,Manual de Python,2.0,1100.5,93.04,Este,Tarjeta de crédito
+11356,2269,2024-08-22,Electrónica,Cargador USB-C,,20.46,40.92,Centro,Tarjeta de débito
+10330,2105,2024-01-08,Hogar,Set de Cuchillos,3.0,56.64,169.92,Sur,Tarjeta de débito
+10430,2184,2023-11-18,Deportes,Mancuernas 10kg,3.0,34.32,102.96,Sur,Tarjeta de débito
+11013,2097,2022-01-13,Hogar,Aspiradora,,150.3,150.3,Este,Tarjeta de débito
+10080,2298,2024-01-26,Deportes,Esterilla Yoga,3.0,22.28,66.84,Sur,Transferencia
+11053,2154,2022-02-11,Electrónica,Webcam HD,3.0,36.24,108.72,Este,Efectivo
+10938,2310,2023-08-11,Electrónica,"Monitor 24""",120.0,205.95,24714.0,Centro,Efectivo
+10835,2203,2024-03-20,Ropa,Camiseta Algodón,2.0,14.3,28.6,Sur,Efectivo
+10750,2215,2023-09-16,Deportes,Botella Térmica,,13.93,55.72,Este,Transferencia
+10891,2383,2023-11-27,Hogar,Cafetera,4.0,86.32,345.28,Norte,Tarjeta de crédito
+10255,2262,2022-01-11,Electrónica,Teclado Mecánico,4.0,70.45,281.8,Este,Tarjeta de crédito
+11345,2259,2023-03-08,Libros,Manual de Python,4.0,46.61,186.44,Sur,Efectivo
+11484,2297,2024-04-27,Electrónica,Auriculares Bluetooth,2.0,51.05,102.1,Sur,Transferencia
+11109,2361,2023-03-20,Libros,Libro de Cocina,2.0,28.75,57.5,Centro,Efectivo
+10137,2092,2022-12-24,Libros,Libro de Cocina,4.0,30.94,123.76,Este,Tarjeta de crédito
+11136,2139,2022-05-04,Hogar,Set de Cuchillos,,59.66,178.98,Sur,
+10853,2223,2023-06-01,Deportes,Pelota de Fútbol,4.0,21.41,85.64,Norte,Tarjeta de crédito
+10724,2101,2024-08-29,Libros,Cuento Infantil,4.0,8.96,35.84,Este,Tarjeta de crédito
+10860,2224,2022-09-24,Hogar,Cafetera,1.0,97.75,97.75,Sur,Tarjeta de crédito
+10970,2280,2023-09-18,Electrónica,Webcam HD,7.0,45.85,320.95,Oeste,Tarjeta de débito
+10497,2014,2023-12-30,Hogar,Lámpara LED,3.0,27.82,83.46,Norte,Tarjeta de crédito
+10951,2025,2022-02-07,Ropa,Jeans,2.0,45.13,90.26,Sur,Tarjeta de crédito
+10806,2195,2024-03-20,Electrónica,Cargador USB-C,2.0,17.81,35.62,Centro,PayPal
+10130,2021,2023-11-16,Ropa,Zapatillas,3.0,78.58,235.74,Norte,Transferencia
+10338,2035,2024-02-11,Ropa,Camiseta Algodón,1.0,15.63,15.63,Sur,Transferencia
+10102,2056,2023-07-12,Ropa,Camiseta Algodón,,16.49,32.98,Norte,Transferencia
+10609,2192,,Ropa,Zapatillas,5.0,78.17,390.85,Norte,
+11149,2236,2023-09-30,Hogar,Set de Cuchillos,100.0,65.45,6545.0,Sur,Tarjeta de crédito
+10196,2250,2023-12-19,Electrónica,Auriculares Bluetooth,2.0,50.19,100.38,Sur,Tarjeta de crédito
+11500,2387,2024-10-23,Ropa,Jeans,3.0,54.03,162.09,Norte,Efectivo
+10910,2168,2022-06-03,Hogar,Set de Cuchillos,4.0,59.75,239.0,Sur,Transferencia
+10585,2160,2022-06-11,Libros,Atlas Mundial,1.0,37.55,37.55,Este,Tarjeta de crédito
+10104,2384,2022-02-07,Libros,Libro de Cocina,1.0,32.04,32.04,Este,Tarjeta de débito
+11403,2205,2023-09-19,Libros,Manual de Python,3.0,37.81,113.43,Oeste,Tarjeta de crédito
+11417,2300,2022-01-21,Ropa,Chaqueta,3.0,93.37,280.11,Sur,
+10720,2197,2024-10-17,Libros,Manual de Python,,39.46,118.38,Sur,Tarjeta de crédito
+10885,2388,2023-04-29,Electrónica,Auriculares Bluetooth,2.0,50.29,100.58,Norte,PayPal
+10777,2100,2023-06-05,Ropa,Chaqueta,1.0,94.26,94.26,Este,Tarjeta de débito
+10850,2337,2024-01-13,Libros,Manual de Python,1.0,47.42,47.42,Norte,Tarjeta de crédito
+10895,2350,2022-01-10,Deportes,Bicicleta Estática,3.0,350.44,1051.32,Centro,PayPal
+10228,2373,2022-07-03,Ropa,Jeans,2.0,44.55,89.1,Sur,Tarjeta de crédito
+11427,2083,2022-01-21,Electrónica,Teclado Mecánico,2.0,75.42,150.84,Centro,Efectivo
+10127,2198,2022-06-13,Hogar,Set de Cuchillos,2.0,60.2,120.4,Norte,Tarjeta de débito
+10406,2009,2022-08-21,Deportes,Mancuernas 10kg,1.0,41.22,41.22,Este,Tarjeta de crédito
+10776,2348,2022-04-26,Deportes,Pelota de Fútbol,2.0,22.97,45.94,Este,Transferencia
+10822,2281,2022-12-10,Ropa,Camiseta Algodón,2.0,15.76,31.52,Norte,PayPal
+10712,2273,2022-03-11,Ropa,Gorra,4.0,10.96,43.84,Centro,Tarjeta de débito
+11431,2324,2022-09-01,Libros,Cuento Infantil,1.0,9.32,9.32,Norte,Efectivo
+11061,2020,2024-10-09,Libros,Novela Histórica,1.0,16.03,16.03,Norte,Tarjeta de crédito
+11164,2062,2024-02-23,Electrónica,Teclado Mecánico,1.0,75.87,75.87,Este,Transferencia
+10304,2355,2023-07-07,Hogar,Juego de Sábanas,7.0,59.22,414.54,Norte,Tarjeta de débito
+10268,2337,2024-11-22,Electrónica,Webcam HD,3.0,45.47,136.41,Centro,PayPal
+10546,2188,2024-10-17,Hogar,Aspiradora,5.0,160.06,800.3,Este,PayPal
+10213,2028,2023-09-20,Electrónica,Teclado Mecánico,3.0,73.52,220.56,Norte,Efectivo
+10897,2018,2023-05-14,Electrónica,"Monitor 24""",2.0,999.99,358.46,Norte,Tarjeta de crédito
+11223,2168,2024-03-11,Libros,Cuento Infantil,3.0,8.69,26.07,Oeste,Tarjeta de crédito
+10917,2072,2022-01-26,Electrónica,Auriculares Bluetooth,3.0,41.76,125.28,Este,Tarjeta de débito
+10676,2064,2023-01-31,Hogar,Cafetera,5.0,93.23,466.15,Norte,Tarjeta de débito
+10815,2073,2022-06-07,Electrónica,Teclado Mecánico,2.0,74.24,148.48,Oeste,Tarjeta de crédito
+10343,2206,2023-09-23,Deportes,Pelota de Fútbol,3.0,22.89,68.67,Este,Tarjeta de crédito
+10550,2184,2022-07-26,Hogar,Aspiradora,2.0,141.27,282.54,Este,Tarjeta de débito
+11215,2305,2024-05-09,Electrónica,Webcam HD,5.0,41.07,205.35,Este,Tarjeta de crédito
+10967,2014,2024-11-12,Libros,Atlas Mundial,4.0,35.04,140.16,Norte,Transferencia
+11231,2244,2024-05-03,Electrónica,Auriculares Bluetooth,2.0,41.93,83.86,Sur,Tarjeta de crédito
+10296,2031,2022-12-18,Libros,Atlas Mundial,1.0,39.48,39.48,Norte,Tarjeta de crédito
+10696,2156,2024-06-06,Ropa,Zapatillas,3.0,75.54,226.62,Norte,Tarjeta de crédito
+10074,2347,2022-08-10,Electrónica,Webcam HD,5.0,40.94,204.7,Norte,Tarjeta de crédito
+10606,2301,2024-04-15,Deportes,Pelota de Fútbol,4.0,23.24,92.96,Norte,Transferencia
+10105,2250,2023-08-09,Deportes,Bicicleta Estática,5.0,289.18,1445.9,Norte,Tarjeta de débito
+10646,2011,2022-08-05,Deportes,Esterilla Yoga,1.0,21.28,21.28,Sur,Tarjeta de crédito
+11488,2280,2022-11-30,Hogar,Juego de Sábanas,2.0,59.47,118.94,Este,PayPal
+11041,2171,2024-08-05,Electrónica,Teclado Mecánico,2.0,79.37,158.74,Norte,Tarjeta de crédito
+10440,2208,2024-08-24,Ropa,Gorra,2.0,11.45,22.9,Centro,PayPal
+11020,2337,2024-12-19,Hogar,Aspiradora,1.0,133.79,133.79,Sur,Transferencia
+10092,2385,2023-09-18,Ropa,Jeans,3.0,44.75,134.25,Sur,Tarjeta de débito
+11113,2109,2022-07-02,Ropa,Camiseta Algodón,4.0,16.45,65.8,Oeste,Transferencia
+11329,2116,2023-06-05,Electrónica,Auriculares Bluetooth,2.0,42.1,84.2,Norte,Transferencia
+10909,2168,2023-06-13,Electrónica,Auriculares Bluetooth,2.0,51.15,102.3,Centro,Tarjeta de crédito
+10103,2212,2022-09-02,Electrónica,Auriculares Bluetooth,2.0,41.61,83.22,Norte,Efectivo
+10239,2057,2022-05-23,Electrónica,Cargador USB-C,3.0,19.26,57.78,Norte,Tarjeta de crédito
+11292,2033,2024-05-23,Ropa,Gorra,5.0,12.53,62.65,Sur,Tarjeta de crédito
+10943,2272,2023-01-29,Electrónica,Cargador USB-C,6.0,16.24,97.44,Oeste,Tarjeta de débito
+10939,2171,2024-04-14,Libros,Atlas Mundial,5.0,37.19,185.95,Este,Efectivo
+11182,2007,2024-03-08,Electrónica,Teclado Mecánico,,67.39,202.17,Este,Tarjeta de débito
+10006,2199,2022-10-10,Libros,Manual de Python,4.0,45.18,180.72,Oeste,PayPal
+11377,2265,2022-03-05,Ropa,Jeans,2.0,53.28,106.56,Sur,Transferencia
+10966,2305,2022-05-06,Hogar,Set de Cuchillos,3.0,64.56,193.68,Sur,
+10019,2032,2022-11-24,Deportes,Esterilla Yoga,2.0,21.3,42.6,Oeste,Tarjeta de crédito
+10122,2027,2022-05-05,Ropa,Gorra,5.0,13.53,67.65,Norte,Tarjeta de crédito
+10662,2053,2023-12-22,Libros,Libro de Cocina,2.0,26.21,52.42,Sur,Tarjeta de crédito
+11280,2251,2024-11-26,Ropa,Gorra,1.0,11.22,11.22,Este,Transferencia
+10275,2348,2024-06-16,Ropa,Jeans,2.0,52.14,104.28,Sur,Efectivo
+10434,2222,2022-01-26,Deportes,Mancuernas 10kg,4.0,41.9,167.6,Centro,Tarjeta de débito
+10812,2224,2024-11-05,Electrónica,"Monitor 24""",2.0,168.93,337.86,Este,Tarjeta de crédito
+11418,2289,2022-07-16,Ropa,Camiseta Algodón,3.0,16.1,48.3,Norte,Tarjeta de débito
+11432,2138,2023-10-10,Ropa,Camiseta Algodón,3.0,16.33,48.99,Norte,PayPal
+10182,2330,2022-12-26,Libros,Novela Histórica,2.0,14.82,29.64,Norte,Tarjeta de crédito
+10185,2052,2022-08-11,Deportes,Bicicleta Estática,1.0,338.73,338.73,Norte,Tarjeta de crédito
+10407,2005,2022-11-08,Hogar,Juego de Sábanas,5.0,61.7,308.5,Sur,Transferencia
+10866,2068,2023-03-31,Libros,Atlas Mundial,3.0,35.89,107.67,Este,Tarjeta de débito
+10521,2280,2023-02-04,Deportes,Botella Térmica,3.0,16.1,48.3,Norte,Tarjeta de débito
+11004,2371,2023-11-29,Electrónica,"Monitor 24""",5.0,162.12,810.6,Norte,Tarjeta de débito
+10381,2271,2024-10-16,Ropa,Gorra,4.0,10.82,43.28,Norte,Tarjeta de débito
+10428,2239,2023-07-14,Deportes,Botella Térmica,1.0,14.02,14.02,Centro,Tarjeta de débito
+10079,2266,2024-02-09,Ropa,Jeans,1.0,45.06,45.06,Oeste,Efectivo
+11010,2354,2022-10-13,Hogar,Lámpara LED,1.0,28.22,28.22,Oeste,Efectivo
+11496,2264,2023-06-22,Ropa,Zapatillas,3.0,80.6,241.8,Norte,Tarjeta de crédito
+10608,2394,,Electrónica,Webcam HD,2.0,44.46,88.92,Sur,Efectivo
+10092,2385,2023-09-18,Ropa,Jeans,3.0,44.75,134.25,Sur,Tarjeta de débito
+10686,2019,2022-11-06,Hogar,Lámpara LED,1.0,28.57,28.57,Sur,Tarjeta de crédito
+11383,2104,2024-04-04,Ropa,Jeans,2.0,43.23,86.46,Centro,Tarjeta de débito
+11058,2136,2022-10-26,Electrónica,"Monitor 24""",4.0,178.59,714.36,Centro,Tarjeta de crédito
+11092,2176,2024-01-07,Ropa,Camiseta Algodón,4.0,15.0,60.0,Norte,Efectivo
+11102,2234,2024-04-30,Hogar,Set de Cuchillos,2.0,57.61,115.22,Centro,Tarjeta de crédito
+11130,2217,2022-06-13,Libros,Libro de Cocina,4.0,31.79,127.16,Este,Tarjeta de débito
+11236,2084,2023-08-21,Electrónica,Auriculares Bluetooth,2.0,42.57,85.14,Norte,Tarjeta de crédito
+11336,2059,2023-03-24,Deportes,Esterilla Yoga,5.0,22.24,111.2,Centro,Tarjeta de crédito
+10959,2061,2022-07-23,Hogar,Lámpara LED,2.0,24.82,49.64,Norte,Tarjeta de débito
+10560,2346,2023-07-02,Hogar,Cafetera,3.0,82.26,246.78,Norte,Efectivo
+10847,2313,2024-05-28,Hogar,Aspiradora,2.0,140.86,281.72,Norte,Tarjeta de crédito
+10691,2005,2023-05-15,Hogar,Cafetera,1.0,84.85,84.85,Norte,Transferencia
+11265,2186,2024-07-06,Ropa,Chaqueta,3.0,94.14,282.42,Norte,Tarjeta de crédito
+11471,2277,2024-07-08,Libros,Libro de Cocina,4.0,30.44,121.76,Este,PayPal
+10437,2150,2024-02-13,Electrónica,Teclado Mecánico,5.0,70.47,352.35,Norte,Tarjeta de débito
+10491,2141,2022-07-30,Ropa,Camiseta Algodón,,17.08,119.56,Norte,Tarjeta de débito
+11127,2159,2023-10-01,Hogar,Lámpara LED,4.0,24.67,98.68,Centro,Tarjeta de crédito
+11394,2047,2022-07-15,Electrónica,Auriculares Bluetooth,2.0,45.98,91.96,Este,Tarjeta de crédito
+10070,2214,2024-01-24,Hogar,Lámpara LED,2.0,26.39,52.78,Norte,Tarjeta de crédito
+10809,2242,2024-06-08,Hogar,Cafetera,3.0,95.2,285.6,Sur,Tarjeta de débito
+11185,2366,2024-01-10,Electrónica,Auriculares Bluetooth,5.0,46.73,233.65,Este,Transferencia
+10012,2239,2022-02-18,Libros,Libro de Cocina,4.0,27.57,110.28,Norte,Tarjeta de crédito
+10145,2271,2024-09-19,Hogar,Aspiradora,2.0,139.82,279.64,Norte,Tarjeta de crédito
+10918,2021,2023-07-29,Electrónica,Cargador USB-C,4.0,16.23,64.92,Sur,Efectivo
+10640,2384,2022-04-10,Deportes,Bicicleta Estática,3.0,361.47,1084.41,Oeste,Tarjeta de débito
+10177,2190,2024-11-04,Hogar,Aspiradora,2.0,140.85,281.7,Sur,Tarjeta de crédito
+10995,2051,2024-06-26,Libros,Libro de Cocina,2.0,31.83,63.66,Norte,Tarjeta de crédito
+10441,2068,2024-03-10,Deportes,Botella Térmica,3.0,13.66,40.98,Sur,Tarjeta de crédito
+10522,2091,2023-05-06,Hogar,Juego de Sábanas,4.0,57.46,229.84,Sur,Tarjeta de débito
+10076,2298,2023-03-07,Hogar,Aspiradora,1.0,144.61,144.61,Centro,Efectivo
+11005,2014,2023-05-21,Ropa,Gorra,1.0,12.29,12.29,Centro,Tarjeta de débito
+11256,2029,,Deportes,Mancuernas 10kg,2.0,36.28,72.56,Oeste,Tarjeta de débito
+11235,2165,2024-05-17,Electrónica,Teclado Mecánico,2.0,63.3,126.6,Norte,PayPal
+10144,2387,2023-10-12,Ropa,Chaqueta,7.0,89.67,627.69,Norte,Tarjeta de débito
+10754,2156,2024-11-02,Hogar,Juego de Sábanas,2.0,60.36,120.72,Sur,
+10520,2377,2023-04-22,Deportes,Botella Térmica,2.0,15.17,30.34,Oeste,Tarjeta de débito
+11323,2196,2023-09-01,Electrónica,"Monitor 24""",2.0,199.7,399.4,Centro,Tarjeta de débito
+10823,2033,2024-11-29,Hogar,Cafetera,3.0,96.81,290.43,Sur,Transferencia
+10429,2327,2022-12-01,Electrónica,Webcam HD,2.0,37.71,75.42,Oeste,Transferencia
+10613,2153,2023-03-24,Libros,Atlas Mundial,3.0,35.57,106.71,Sur,Tarjeta de débito
+11033,2004,2023-04-01,Hogar,Juego de Sábanas,5.0,51.5,257.5,Norte,Tarjeta de crédito
+10157,2164,2024-02-16,Hogar,Aspiradora,3.0,152.54,457.62,Norte,Tarjeta de débito
+10540,2140,2022-07-05,Deportes,Botella Térmica,1.0,14.51,14.51,Sur,Efectivo
+11291,2014,2022-06-17,Hogar,Lámpara LED,1.0,27.59,27.59,Este,Tarjeta de débito
+10462,2199,2023-06-15,Electrónica,Cargador USB-C,2.0,19.66,39.32,Este,Efectivo
+10577,2111,2022-09-11,Libros,Atlas Mundial,2.0,33.02,66.04,Norte,Tarjeta de débito
+10256,2012,2023-09-14,Deportes,Pelota de Fútbol,2.0,21.25,42.5,Oeste,Efectivo
+10980,2033,2023-10-21,Electrónica,Auriculares Bluetooth,2.0,48.85,97.7,Norte,Tarjeta de débito
+11186,2145,2023-07-09,Deportes,Esterilla Yoga,1.0,21.3,21.3,Este,Tarjeta de débito
+11007,2299,2022-03-20,Libros,Manual de Python,3.0,43.81,131.43,Sur,Transferencia
+10561,2003,2023-01-28,Electrónica,Auriculares Bluetooth,1.0,46.73,46.73,Sur,Tarjeta de crédito
+10209,2201,2024-12-15,Electrónica,"Monitor 24""",3.0,193.59,580.77,Este,Efectivo
+10911,2321,2022-09-17,Deportes,Mancuernas 10kg,3.0,40.36,121.08,Norte,PayPal
+11312,2094,2023-12-23,Libros,Cuento Infantil,3.0,9.26,27.78,Sur,Tarjeta de crédito
+10002,2253,2024-05-26,Hogar,Aspiradora,5.0,146.28,731.4,Sur,PayPal
+10270,2260,2024-10-19,Electrónica,Cargador USB-C,3.0,18.57,55.71,Norte,Tarjeta de débito
+10266,2389,2023-12-31,Electrónica,Webcam HD,2.0,36.14,72.28,Oeste,Efectivo
+10915,2258,2024-11-20,Libros,Atlas Mundial,2.0,36.15,72.3,Este,Efectivo
+10231,2117,2024-05-14,Electrónica,Cargador USB-C,5.0,16.58,82.9,Norte,Transferencia
+11499,2299,2022-10-31,Hogar,Juego de Sábanas,4.0,58.43,233.72,Norte,Tarjeta de crédito
+11120,2379,2022-12-24,Libros,Novela Histórica,1.0,15.47,15.47,Norte,Tarjeta de crédito
+11494,2379,2022-07-08,Deportes,Mancuernas 10kg,2.0,37.58,75.16,Sur,Tarjeta de débito
+10865,2309,2023-08-28,Electrónica,Webcam HD,2.0,39.32,78.64,Sur,Tarjeta de crédito
+11067,2311,2023-06-22,Hogar,Set de Cuchillos,6.0,55.67,334.02,Oeste,Tarjeta de débito
+10874,2310,2024-01-31,Hogar,Cafetera,4.0,92.13,368.52,Oeste,Tarjeta de crédito
+11360,2056,2024-12-22,Electrónica,Cargador USB-C,2.0,20.45,40.9,Este,Tarjeta de crédito
+10399,2230,2022-04-08,Hogar,Lámpara LED,3.0,22.51,67.53,Este,Tarjeta de débito
+11386,2020,2024-08-21,Electrónica,Webcam HD,2.0,43.1,86.2,Sur,Tarjeta de crédito
+10046,2379,2023-11-15,Deportes,Botella Térmica,4.0,15.72,62.88,Este,Efectivo
+10162,2282,2024-01-02,Libros,Cuento Infantil,3.0,9.41,28.23,Norte,Tarjeta de débito
+10992,2069,2024-09-18,Deportes,Bicicleta Estática,,299.04,897.12,Este,PayPal
+10728,2237,2023-07-31,Electrónica,"Monitor 24""",2.0,191.52,383.04,Este,Tarjeta de débito
+10630,2226,2023-04-21,Deportes,Botella Térmica,2.0,15.49,30.98,Centro,Tarjeta de débito
+10289,2085,2024-07-17,Ropa,Camiseta Algodón,1.0,16.32,16.32,Norte,Efectivo
+11060,2142,2022-11-02,Ropa,Chaqueta,3.0,90.54,271.62,Sur,Tarjeta de crédito
+11482,2379,2022-01-18,Electrónica,Teclado Mecánico,4.0,75.74,302.96,Sur,Efectivo
+10576,2121,2022-04-13,Hogar,Aspiradora,2.0,127.42,254.84,Norte,Tarjeta de crédito
+10851,2224,2024-08-14,Electrónica,Webcam HD,4.0,41.5,166.0,Oeste,Tarjeta de débito
+11340,2046,2022-11-03,Hogar,Cafetera,1.0,79.69,79.69,Oeste,Tarjeta de crédito
+10912,2219,2023-04-25,Deportes,Botella Térmica,4.0,16.02,64.08,Oeste,Tarjeta de crédito
+11255,2034,2022-08-27,Electrónica,Teclado Mecánico,3.0,68.22,204.66,Sur,Tarjeta de crédito
+11379,2009,2022-04-08,Ropa,Camiseta Algodón,4.0,17.12,68.48,Este,Tarjeta de crédito
+10933,2390,2023-12-23,Hogar,Aspiradora,1.0,136.35,136.35,Este,Tarjeta de crédito
+11101,2304,2023-11-08,Electrónica,Auriculares Bluetooth,3.0,44.26,132.78,Este,Tarjeta de crédito
+11208,2100,2022-10-28,Hogar,Set de Cuchillos,4.0,58.91,235.64,Este,Efectivo
+10248,2282,2022-08-08,Hogar,Lámpara LED,3.0,23.18,69.54,Sur,Tarjeta de crédito
+10477,2240,2022-12-30,Hogar,Cafetera,2.0,83.67,167.34,Oeste,Tarjeta de crédito
+10086,2176,2022-03-24,Electrónica,Teclado Mecánico,6.0,77.71,466.26,Norte,Tarjeta de débito
+10470,2062,2022-05-11,Hogar,Set de Cuchillos,2.0,57.84,115.68,Oeste,Tarjeta de crédito
+10226,2171,2024-10-30,Libros,Atlas Mundial,5.0,34.37,171.85,Este,PayPal
+10775,2121,2022-01-30,Electrónica,"Monitor 24""",3.0,205.17,615.51,Oeste,Efectivo
+10332,2163,2022-11-01,Electrónica,Cargador USB-C,1.0,17.98,17.98,Centro,
+10234,2389,2023-03-05,Ropa,Camiseta Algodón,1.0,14.83,14.83,Sur,PayPal
+10589,2045,2023-07-31,Electrónica,Webcam HD,2.0,38.14,76.28,Oeste,Tarjeta de crédito
+10476,2340,2022-05-09,Hogar,Juego de Sábanas,4.0,57.31,229.24,Centro,Tarjeta de débito
+11285,2383,2022-03-31,Libros,Novela Histórica,2.0,17.94,35.88,Sur,PayPal
+10600,2039,2022-01-28,Ropa,Zapatillas,2.0,71.66,143.32,Oeste,Tarjeta de débito
+10422,2052,2024-01-06,Electrónica,Webcam HD,6.0,40.29,241.74,Sur,Tarjeta de crédito
+10183,2338,2022-04-28,Hogar,Aspiradora,2.0,143.56,287.12,Centro,Tarjeta de crédito
+10989,2222,2024-07-24,Hogar,Cafetera,2.0,83.3,166.6,Sur,Tarjeta de débito
+11001,2388,2023-02-20,Electrónica,Teclado Mecánico,1.0,78.52,78.52,Centro,Tarjeta de crédito
+11357,2249,2024-12-27,Ropa,Gorra,1.0,12.8,12.8,Norte,Transferencia
+10050,2162,2024-08-12,Electrónica,Webcam HD,2.0,44.88,89.76,Norte,Tarjeta de crédito
+10488,2379,2023-11-15,Deportes,Botella Térmica,4.0,15.72,62.88,Este,Efectivo
+11030,2226,2024-01-20,Hogar,Cafetera,3.0,97.57,292.71,Este,Efectivo
+10530,2095,2023-08-23,Hogar,Lámpara LED,6.0,25.31,151.86,Este,Tarjeta de débito
+11259,2095,2022-01-16,Ropa,Zapatillas,2.0,77.54,155.08,Norte,Tarjeta de débito
+10487,2189,ayer,Hogar,Juego de Sábanas,3.0,52.66,157.98,Sur,Tarjeta de crédito
+11480,2293,2024-08-15,Hogar,Cafetera,2.0,82.03,164.06,Sur,Tarjeta de crédito
+10498,2037,2023-06-28,Ropa,Chaqueta,4.0,87.85,351.4,Sur,Efectivo
+10107,2187,2022-05-05,Hogar,Set de Cuchillos,1.0,65.89,65.89,Este,Efectivo
+10444,2286,2022-08-07,Electrónica,Teclado Mecánico,6.0,71.08,426.48,Este,Tarjeta de crédito
+10647,2310,2023-07-04,Electrónica,Webcam HD,1.0,42.12,42.12,Norte,Tarjeta de débito
+11037,2074,2022-11-26,Hogar,Aspiradora,4.0,148.14,592.56,Norte,Tarjeta de crédito
+10727,2075,2023-11-20,Electrónica,Auriculares Bluetooth,4.0,43.61,174.44,Este,Efectivo
+10191,2076,fecha pendiente,Libros,Novela Histórica,4.0,16.36,65.44,Sur,Tarjeta de débito
+10283,2173,2024-02-24,Electrónica,Cargador USB-C,4.0,19.57,78.28,Sur,PayPal
+10030,2095,2022-10-08,Ropa,Gorra,2.0,13.45,26.9,Oeste,Efectivo
+10170,2202,2024-07-21,Libros,Atlas Mundial,3.0,37.31,111.93,Este,
+11002,2196,2022-01-06,Hogar,Set de Cuchillos,2.0,62.65,125.3,Este,
+11205,2240,2024-11-17,Electrónica,Teclado Mecánico,4.0,67.56,270.24,Sur,Tarjeta de crédito
+10101,2005,2024-09-01,Libros,Manual de Python,5.0,46.77,233.85,Centro,Tarjeta de crédito
+10198,2212,2022-09-10,Deportes,Botella Térmica,3.0,15.21,45.63,Sur,
+10496,2259,2023-04-09,Ropa,Chaqueta,2.0,91.32,182.64,Centro,PayPal
+10648,2337,2022-03-28,Hogar,Aspiradora,2.0,151.89,303.78,Centro,PayPal
+10988,2086,2022-02-23,Electrónica,Auriculares Bluetooth,2.0,50.0,100.0,Oeste,
+10045,2134,2022-09-04,Deportes,Pelota de Fútbol,2.0,22.2,44.4,Este,Tarjeta de débito
+10711,2087,2024-04-22,Libros,Manual de Python,3.0,47.02,141.06,Norte,Efectivo
+10374,2270,2022-12-01,Hogar,Cafetera,2.0,86.16,172.32,Norte,Tarjeta de crédito
+10679,2353,2022-09-08,Electrónica,"Monitor 24""",1.0,179.41,179.41,Norte,PayPal
+10567,2085,2022-11-18,Deportes,Esterilla Yoga,,21.52,86.08,Este,Transferencia
+10848,2186,2022-06-09,Ropa,Jeans,3.0,54.1,162.3,Oeste,Transferencia
+10461,2295,2023-06-30,Ropa,Chaqueta,4.0,99.83,399.32,Norte,PayPal
+11156,2389,2023-01-19,Electrónica,Auriculares Bluetooth,2.0,50.02,100.04,Norte,Transferencia
+10040,2360,2023-07-25,Ropa,Camiseta Algodón,5.0,14.7,73.5,Centro,Efectivo
+10435,2107,2022-01-14,Electrónica,Teclado Mecánico,5.0,75.59,377.95,Sur,Tarjeta de débito
+10974,2306,2022-07-14,Libros,Manual de Python,2.0,48.15,96.3,Norte,Efectivo
+11240,2254,2023-03-30,Electrónica,Teclado Mecánico,1.0,63.76,63.76,Norte,Tarjeta de crédito
+11008,2205,2023-06-09,Hogar,Aspiradora,2.0,139.05,278.1,Sur,Transferencia
+10457,2272,2024-05-30,Libros,Atlas Mundial,5.0,33.08,165.4,Norte,Tarjeta de crédito
+10261,2029,2024-04-01,Electrónica,"Monitor 24""",2.0,164.87,329.74,Norte,Efectivo
+10036,2070,2022-04-12,Electrónica,Cargador USB-C,3.0,18.35,55.05,Centro,Transferencia
+10828,2156,2023-07-07,Electrónica,"Monitor 24""",5.0,191.39,956.95,Este,Tarjeta de crédito
+10310,2360,2023-03-16,Electrónica,Cargador USB-C,3.0,18.42,55.26,Norte,Tarjeta de crédito
+10277,2207,2024-08-01,Hogar,Lámpara LED,1.0,28.67,28.67,Sur,Tarjeta de débito
+10637,2187,2024-12-16,Ropa,Chaqueta,2.0,101.54,203.08,Oeste,Tarjeta de crédito
+10655,2094,2024-02-09,Deportes,Bicicleta Estática,2.0,351.79,703.58,Oeste,Efectivo
+10623,2254,2023-05-26,Libros,Manual de Python,5.0,43.45,217.25,Este,Efectivo
+10845,2172,2022-08-31,Electrónica,Cargador USB-C,4.0,18.36,73.44,Sur,Tarjeta de crédito
+10394,2012,2024-05-27,Ropa,Camiseta Algodón,5.0,15.46,77.3,Norte,Transferencia
+10108,2383,2024-10-13,Electrónica,Teclado Mecánico,3.0,68.81,206.43,Este,Tarjeta de crédito
+10350,2254,2024-01-28,Electrónica,Webcam HD,4.0,45.66,182.64,Norte,Efectivo
+10525,2218,2023-04-04,Electrónica,Teclado Mecánico,4.0,77.98,311.92,Sur,Tarjeta de crédito
+10785,2281,2023-01-31,Libros,Cuento Infantil,2.0,8.56,17.12,Sur,Transferencia
+10048,2095,2024-12-02,Hogar,Aspiradora,1.0,142.01,142.01,Sur,Tarjeta de débito
+10204,2330,2023-10-28,Electrónica,Auriculares Bluetooth,3.0,42.33,126.99,Norte,Tarjeta de crédito
+10022,2300,2022-11-07,Hogar,Lámpara LED,3.0,25.78,77.34,Este,Transferencia
+10403,2358,2024-02-09,Deportes,Pelota de Fútbol,3.0,20.71,62.13,Centro,Tarjeta de crédito
+11108,2222,2022-05-20,Hogar,Set de Cuchillos,1.0,60.61,60.61,Sur,Transferencia
+11155,2152,2022-07-11,Ropa,Jeans,4.0,51.52,206.08,Este,Tarjeta de débito
+11440,2078,2022-06-14,Libros,Manual de Python,3.0,43.4,130.2,Norte,PayPal
+10990,2399,2022-11-28,Deportes,Esterilla Yoga,1.0,21.71,21.71,Sur,Efectivo
+10742,2281,2022-06-27,Electrónica,Teclado Mecánico,2.0,77.4,154.8,Norte,Tarjeta de crédito
+11311,2118,2022-04-01,Hogar,Cafetera,1.0,91.12,91.12,Sur,Tarjeta de débito
+11148,2055,2023-04-05,Deportes,Botella Térmica,5.0,15.07,75.35,Sur,Efectivo
+10034,2127,2024-06-23,Hogar,Lámpara LED,1.0,26.97,26.97,Este,Tarjeta de débito
+10788,2018,2024-07-02,Hogar,Lámpara LED,3.0,23.1,69.3,Este,Tarjeta de débito
+10924,2080,2023-05-15,Ropa,Chaqueta,2.0,101.69,203.38,Centro,Tarjeta de débito
+11044,2185,2022-05-12,Ropa,Camiseta Algodón,6.0,15.48,92.88,Este,Tarjeta de crédito
+11464,2093,2023-10-15,Hogar,Aspiradora,4.0,156.06,624.24,Oeste,Efectivo
+11244,2082,2024-06-26,Electrónica,Auriculares Bluetooth,2.0,41.89,83.78,Este,Tarjeta de crédito
+10580,2270,2024-07-11,Hogar,Lámpara LED,3.0,27.42,82.26,Sur,Tarjeta de crédito
+10482,2348,2022-08-14,Electrónica,Teclado Mecánico,1.0,72.3,72.3,Oeste,Transferencia
+10932,2333,,Hogar,Lámpara LED,2.0,25.25,50.5,Norte,Transferencia
+10357,2368,2024-06-23,Deportes,Pelota de Fútbol,1.0,19.83,19.83,Sur,Tarjeta de crédito
+11249,2182,2022-08-11,Libros,Cuento Infantil,1.0,8.72,8.72,Norte,Transferencia
+10760,2045,2023-08-03,Hogar,Cafetera,2.0,76.8,153.6,Centro,Tarjeta de crédito
+10093,2330,2024-03-30,Hogar,Aspiradora,3.0,140.84,422.52,Este,Tarjeta de crédito
+11176,2090,2022-02-13,Deportes,Mancuernas 10kg,2.0,37.42,74.84,Norte,Transferencia
+11416,2054,2024-01-31,Deportes,Esterilla Yoga,6.0,22.89,137.34,Sur,Tarjeta de crédito
+11342,2251,2022-05-20,Deportes,Esterilla Yoga,5.0,18.07,90.35,Sur,Tarjeta de crédito
+11473,2056,2023-05-30,Electrónica,"Monitor 24""",2.0,193.46,386.92,Oeste,Tarjeta de crédito
+10804,2070,2024-10-17,Ropa,Camiseta Algodón,4.0,15.13,60.52,Centro,Efectivo
+10746,2330,2024-01-16,Hogar,Set de Cuchillos,2.0,68.36,136.72,Norte,Tarjeta de crédito
+10280,2397,2022-06-21,Deportes,Bicicleta Estática,5.0,336.22,1681.1,Este,Tarjeta de crédito
+10765,2156,2023-09-19,Libros,Libro de Cocina,4.0,27.93,111.72,Norte,
+10605,2091,2024-07-25,Libros,Cuento Infantil,5.0,8.92,44.6,Oeste,Transferencia
+11286,2034,2024-01-10,Libros,Atlas Mundial,5.0,31.95,159.75,Este,Tarjeta de crédito
+11374,2030,2024-04-29,Deportes,Botella Térmica,4.0,15.06,60.24,Norte,
+11399,2088,2023-12-26,Ropa,Camiseta Algodón,3.0,15.72,47.16,Sur,Tarjeta de crédito
+10401,2341,2024-11-16,Hogar,Set de Cuchillos,3.0,57.15,171.45,Este,Tarjeta de crédito
+10258,2179,2023-02-06,Electrónica,Auriculares Bluetooth,2.0,47.57,95.14,Centro,Tarjeta de crédito
+10945,2096,?,Hogar,Lámpara LED,2.0,28.14,56.28,Oeste,Tarjeta de débito
+11097,2107,2022-07-25,Electrónica,"Monitor 24""",1.0,189.0,189.0,Oeste,Transferencia
+11220,2378,2023-12-24,Electrónica,Auriculares Bluetooth,2.0,49.95,99.9,Sur,Tarjeta de débito
+11162,2109,,Ropa,Jeans,5.0,48.15,240.75,Centro,Efectivo
+10495,2083,2023-03-02,Deportes,Botella Térmica,5.0,13.71,68.55,Norte,Tarjeta de crédito
+10773,2195,2024-12-30,Ropa,Chaqueta,3.0,93.2,279.6,Norte,Tarjeta de crédito
+10551,2064,2022-11-24,Hogar,Cafetera,4.0,91.16,364.64,Norte,Transferencia
+11487,2059,2024-06-07,Libros,Libro de Cocina,1.0,27.98,27.98,Sur,Tarjeta de crédito
+10202,2255,N/A,Libros,Cuento Infantil,2.0,10.29,20.58,Este,Tarjeta de débito
+10313,2350,2022-03-16,Electrónica,Cargador USB-C,4.0,17.92,71.68,Sur,Tarjeta de crédito
+10291,2011,2024-07-25,Deportes,Esterilla Yoga,1.0,20.1,20.1,Este,Efectivo
+11214,2382,2024-05-09,Hogar,Aspiradora,4.0,135.68,542.72,Centro,Tarjeta de débito
+10764,2340,2024-11-17,Electrónica,Webcam HD,3.0,44.98,134.94,Sur,Tarjeta de crédito
+11137,2081,2023-04-10,Hogar,Set de Cuchillos,3.0,68.67,206.01,Oeste,Tarjeta de crédito
+10950,2393,2022-09-01,Hogar,Lámpara LED,2.0,27.79,55.58,Sur,Transferencia
+10184,2022,2024-10-05,Hogar,Lámpara LED,3.0,23.7,71.1,Norte,Tarjeta de crédito
+11177,2229,2023-05-20,Hogar,Juego de Sábanas,1.0,62.49,62.49,Norte,Efectivo
+11350,2145,2022-01-26,Electrónica,Teclado Mecánico,2.0,78.68,157.36,Norte,Efectivo
+11069,2321,2023-04-08,Electrónica,Webcam HD,4.0,37.6,150.4,Oeste,Transferencia
+11469,2056,2023-03-13,Ropa,Gorra,2.0,11.4,22.8,Oeste,Efectivo
+11031,2349,2022-05-23,Ropa,Chaqueta,1.0,95.72,95.72,Centro,Tarjeta de crédito
+10251,2348,2023-10-23,Ropa,Jeans,1.0,47.97,47.97,Este,Tarjeta de débito
+10824,2032,2024-12-02,Ropa,Camiseta Algodón,1.0,15.52,15.52,Oeste,Efectivo
+11100,2082,2023-10-29,Electrónica,Teclado Mecánico,2.0,70.67,141.34,Norte,PayPal
+10941,2276,2022-08-09,Electrónica,"Monitor 24""",3.0,165.4,496.2,Sur,Tarjeta de débito
+10392,2275,2023-09-14,Electrónica,"Monitor 24""",2.0,183.72,367.44,Centro,Tarjeta de crédito
+11457,2258,2023-09-06,Electrónica,"Monitor 24""",2.0,182.82,365.64,Oeste,Tarjeta de débito
+11093,2098,2024-06-11,Hogar,Juego de Sábanas,1.0,61.28,61.28,Centro,Tarjeta de crédito
+11192,2301,2023-01-29,Hogar,Juego de Sábanas,5.0,52.98,264.9,Sur,Tarjeta de débito
+10905,2150,2023-08-04,Libros,Cuento Infantil,3.0,9.24,27.72,Este,Tarjeta de débito
+10731,2379,2022-06-07,Hogar,Aspiradora,2.0,157.4,314.8,Norte,
+10555,2083,2024-01-19,Electrónica,"Monitor 24""",3.0,173.73,521.19,Este,Tarjeta de crédito
+10367,2147,2023-07-11,Deportes,Bicicleta Estática,1.0,357.11,357.11,Sur,Tarjeta de débito
+10346,2334,2024-04-03,Deportes,Bicicleta Estática,,303.74,607.48,Oeste,Transferencia
+10536,2045,2024-05-21,Electrónica,Auriculares Bluetooth,2.0,42.71,85.42,Oeste,Transferencia
+11423,2118,2024-09-08,Hogar,Aspiradora,2.0,158.76,317.52,Sur,PayPal
+11210,2257,2023-08-12,Hogar,Aspiradora,7.0,135.41,947.87,Este,PayPal
+11373,2128,2022-08-23,Hogar,Juego de Sábanas,6.0,60.17,361.02,Este,Tarjeta de débito
+10920,2001,2022-02-17,Ropa,Zapatillas,3.0,80.09,240.27,Norte,Tarjeta de crédito
+10212,2390,2023-07-24,Ropa,Jeans,1.0,47.27,47.27,Este,Tarjeta de crédito
+10503,2048,2024-07-08,Libros,Manual de Python,3.0,41.05,123.15,Este,Tarjeta de débito
+10538,2138,2023-07-06,Electrónica,Auriculares Bluetooth,3.0,40.75,122.25,Norte,Efectivo
+11221,2060,2024-01-02,Electrónica,Auriculares Bluetooth,3.0,47.04,141.12,Este,Tarjeta de débito
+10176,2213,2024-06-08,Electrónica,"Monitor 24""",5.0,204.75,1023.75,Norte,Transferencia

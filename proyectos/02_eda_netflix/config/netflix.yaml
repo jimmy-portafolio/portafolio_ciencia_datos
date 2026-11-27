@@ -1,0 +1,150 @@
+# =============================================================================
+# Configuración por defecto de la plantilla EDA (CRISP-DM: Data Understanding)
+#
+# - Cualquier YAML que pases con --config se fusiona SOBRE este archivo, por lo
+#   que en tu YAML solo necesitas escribir lo que quieras cambiar.
+# - Las rutas relativas se interpretan desde la raíz del proyecto.
+# - En Windows usa "/" en las rutas ("data/raw/ventas.csv") o comillas simples
+#   para rutas absolutas ('C:\Datos\ventas.csv').
+# - Las claves marcadas con (+) son extensiones opcionales respecto al esquema base.
+# =============================================================================
+
+project:
+  name: "Analisis de netflix"
+  version: "1.0.0"
+
+dataset:
+  path: "data/raw/netflix_titles.csv"
+  format: "csv"                 # csv | xlsx | parquet
+  csv_options:
+    separator: ","
+    encoding: "utf-8"
+    decimal: "."
+  excel_options:
+    sheet_name: 0               # índice (0 = primera hoja) o nombre de la hoja
+  parquet_options:
+    engine: "pyarrow"
+
+validation:
+  enabled: true
+  required_columns: 
+    - show_id
+    - type
+    - title
+    - director
+    - cast
+    - country
+    - date_added
+    - release_year
+    - rating
+    - duration
+    - listed_in
+    - description          # ej: [order_id, order_date
+  forbidden_columns: []         # ej: [password, ssn]
+  expected_types: 
+    show_id: int
+    type: str
+    title: str
+    director: str
+    cast: str
+    country: str
+    date_added: str
+    release_year: int
+    rating: str
+    duration: str
+    listed_in: str
+    description: str
+                                # tipos: int, float, numeric, str, category, bool, datetime
+  max_missing_percentage: 
+    default: 35
+    director: 35
+    cast: 10
+    country: 10
+    date_added: 1
+    rating: 1
+    duration: 1
+  key_columns: []               # columnas llave que NO deben repetirse
+  numeric_ranges: {}            # ej: {quantity: {min: 1, max: 1000}}
+  allowed_categories: 
+    type:
+      - Movie
+      - TV Show        # ej: {region: [Norte, Sur]}
+  date_columns: []              # (+) columnas que deben poder interpretarse como fecha
+
+analysis:
+  exclude_columns:  
+    - show_id
+  overview:                     # (+)
+    enabled: true
+    head_rows: 5
+    tail_rows: 5
+    text_unique_ratio_threshold: 0.5   # texto = columna de strings con ratio únicos/filas mayor a este valor...
+    text_min_unique: 20                # ...y al menos este número de valores únicos
+  missing_values:               # (+)
+    enabled: true
+    heatmap_max_rows: 500       # filas máximas dibujadas en el mapa de calor (muestreo uniforme)
+  duplicates:                   # (+)
+    enabled: true
+    key_columns:
+      - show_id
+    max_examples: 10
+  numeric:
+    enabled: true
+    outlier_method: "iqr"       # iqr | zscore
+    iqr_factor: 1.5
+    zscore_threshold: 3
+    zscore_enabled: false       # (+) añade columnas de outliers por z-score a la tabla numérica
+    max_plots: 50               # (+) máximo de variables con gráficos individuales
+    density_min_unique: 10      # (+) valores únicos mínimos para dibujar el gráfico de densidad
+    coerce_columns: []          # (+) columnas de texto a convertir a número (datos crudos); lo no numérico -> NaN y se reporta
+  categorical:
+    enabled: true
+    max_categories_to_plot: 20
+    rare_category_threshold: 0.01
+    high_cardinality_threshold: 50     # (+) categorías únicas a partir de las cuales se emite un hallazgo
+    horizontal_bar_threshold: 10       # (+) con más categorías que esto se usan barras horizontales
+    n_least_frequent: 5                # (+) cuántas categorías de menor frecuencia listar
+  datetime:
+    enabled: true
+    date_columns: 
+     - date_added
+    autodetect: true            # (+) detectar columnas de texto con formato de fecha
+    time_resolution: "M"     # (+) auto | D | W | M | Y  (resolución del gráfico de evolución)
+  correlation:
+    enabled: true
+    method: "pearson"           # pearson | spearman
+    high_correlation_threshold: 0.8
+  outliers:                     # (+) usa el método y umbrales de analysis.numeric
+    enabled: true
+  findings:                     # (+) umbrales de los hallazgos automáticos del reporte
+    missing_warning_percentage: 5
+    missing_critical_percentage: 30
+    duplicate_warning_percentage: 1
+    outlier_warning_percentage: 0
+    skewness_warning: 1.0
+
+outputs:
+  figures_directory: "outputs/figures"
+  reports_directory: "outputs/reports"
+  tables_directory: "outputs/tables"
+  save_csv_tables: true
+  generate_html_report: true
+  generate_markdown_report: true
+  figure_dpi: 120               # (+)
+  figure_format: "png"          # (+) png | jpg | svg
+  report_max_table_rows: 50     # (+) filas máximas por tabla dentro de los reportes
+
+report:                          # (+) contenido y apariencia de los reportes
+  include_findings: false        # incluir la sección "Hallazgos automáticos"
+  include_recommendations: false # incluir "Recomendaciones preliminares para la preparación de datos"
+  html_theme: "auto"             # tema inicial del HTML: auto (sigue a tu sistema) | light | dark
+                                 # (el botón de la esquina superior derecha permite cambiarlo)
+
+profiling:
+  enabled: false
+  minimal: true
+  output_file: "outputs/reports/netflix_profile.html"
+
+logging:
+  level: "INFO"
+  log_file: "outputs/eda.log"

@@ -1,0 +1,40 @@
+{
+  "algorithm": "tsne",
+  "params_used": {
+    "n_components": 2,
+    "perplexity": 30.0,
+    "learning_rate": "auto",
+    "max_iter": 1000,
+    "init": "pca",
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "early_exaggeration": 12.0,
+    "n_iter_without_progress": 300,
+    "min_grad_norm": 1e-07,
+    "metric": "euclidean",
+    "metric_params": null,
+    "verbose": 0,
+    "method": "barnes_hut",
+    "angle": 0.5,
+    "n_jobs": null
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": false,
+    "only_fit_predict": false,
+    "needs_refit": true,
+    "reusable": false,
+    "limitations": "scikit-learn solo ofrece fit_transform: no proyecta observaciones nuevas. Con datos nuevos hay que volver a ejecutar t-SNE con TODOS los datos y el dibujo cambia. No se guarda como modelo.",
+    "has_inverse_transform": false,
+    "only_fit_transform": true,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "kl_divergence": 0.35202693939208984,
+    "n_iter": 999
+  },
+  "warnings": []
+}

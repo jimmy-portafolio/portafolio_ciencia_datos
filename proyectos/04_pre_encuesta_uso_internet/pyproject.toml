@@ -1,0 +1,10 @@
+# Configuración de herramientas del proyecto (por ahora, solo pytest).
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+filterwarnings = [
+    # Si pandas o Python anuncian que algo se va a eliminar, queremos enterarnos en las pruebas.
+    "error::DeprecationWarning",
+    "error::FutureWarning",
+]

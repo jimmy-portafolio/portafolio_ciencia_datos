@@ -1,0 +1,5 @@
+﻿algoritmo,roc_auc,average_precision,precision,recall,f1,precision_at_k
+Isolation Forest,,,,,,
+Local Outlier Factor (LOF),,,,,,
+One-Class SVM,,,,,,
+Elliptic Envelope,,,,,,

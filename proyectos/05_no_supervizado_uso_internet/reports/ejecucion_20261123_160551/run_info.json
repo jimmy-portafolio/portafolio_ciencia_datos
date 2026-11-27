@@ -1,0 +1,429 @@
+{
+  "run_id": "ejecucion_20261123_160551",
+  "template_version": "0.6.0-fase6",
+  "phase": 6,
+  "started_at": "2026-11-23T16:05:51",
+  "random_seed": 42,
+  "config_file": "C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\portafolio_ciencia_datos\\proyectos\\05_no_supervizado_uso_internet\\config\\encuesta.yaml",
+  "config_sha256": "308f295c979b15b7c22c96b66b865e46f6db6cde56a83f075c49cf9128db9857",
+  "input": {
+    "file": "C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\portafolio_ciencia_datos\\proyectos\\05_no_supervizado_uso_internet\\data\\clean\\dataset_limpio.csv",
+    "dataset_name": "dataset_limpio",
+    "format": "csv",
+    "sha256": "701a5848541c71855ad00aff767c89f5ca088fc8f79cbe27ceb863bb8751f17c",
+    "n_rows": 5032,
+    "n_columns": 15
+  },
+  "columns": {
+    "used_for_modeling": [
+      "q038_paga_mes_promedio_servicio_internet",
+      "q039_megas_consume_promedio_cantidad",
+      "q043_promedio_dias_semana_utiliza_internet",
+      "q050_recabar_informacion_requisitos_formularios_tramites",
+      "q054_realizar_tramites_completamente_traves_internet",
+      "q069_realizado_curso_diplomado_maestria_internet",
+      "q077_realizado_compra_traves_internet",
+      "q086_vez_vendido_algo_ofertandolo_internet",
+      "q095_consulta_movimientos_saldos_cuenta_banco",
+      "q096_transferencia_cuentas_bancarias",
+      "q097_pagos_servicios_productos_traves_cuenta",
+      "q099_utiliza_redes_sociales_internet",
+      "q102_promedio_dias_semana_utiliza_redes",
+      "q125_utiliza_correo_electronico"
+    ],
+    "id": [
+      "id_boleta"
+    ],
+    "excluded_by_user": [],
+    "auxiliary": [],
+    "date_excluded": [],
+    "unresolved": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 5,
+    "infos": 0
+  },
+  "preparation": {
+    "kmeans": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_kmeans.joblib"
+    },
+    "kprototypes": {
+      "status": "preparado",
+      "n_columns": 14,
+      "model_file": "preparation_kprototypes.joblib"
+    },
+    "dbscan": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_dbscan.joblib"
+    },
+    "pca": {
+      "status": "preparado",
+      "n_columns": 4,
+      "model_file": "preparation_pca.joblib"
+    },
+    "tsne": {
+      "status": "preparado",
+      "n_columns": 4,
+      "model_file": "preparation_tsne.joblib"
+    },
+    "nmf": {
+      "status": "preparado",
+      "n_columns": 4,
+      "model_file": "preparation_nmf.joblib"
+    },
+    "truncated_svd": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_truncated_svd.joblib"
+    },
+    "isolation_forest": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_isolation_forest.joblib"
+    },
+    "local_outlier_factor": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_local_outlier_factor.joblib"
+    },
+    "one_class_svm": {
+      "status": "preparado",
+      "n_columns": 24,
+      "model_file": "preparation_one_class_svm.joblib"
+    },
+    "elliptic_envelope": {
+      "status": "preparado",
+      "n_columns": 4,
+      "model_file": "preparation_elliptic_envelope.joblib"
+    }
+  },
+  "clustering": {
+    "kmeans": {
+      "status": "ajustado",
+      "n_clusters": 3,
+      "evaluation_space": "matriz_preparada_euclidean",
+      "reusable": true,
+      "model_file": "clustering_kmeans.joblib",
+      "reason": ""
+    },
+    "kprototypes": {
+      "status": "ajustado",
+      "n_clusters": 3,
+      "evaluation_space": "disimilitud_kprototypes",
+      "reusable": true,
+      "model_file": "clustering_kprototypes.joblib",
+      "reason": ""
+    },
+    "dbscan": {
+      "status": "ajustado",
+      "n_clusters": 7,
+      "evaluation_space": "matriz_preparada_euclidean",
+      "reusable": false,
+      "model_file": null,
+      "reason": ""
+    }
+  },
+  "dimensionality_reduction": {
+    "pca": {
+      "status": "ajustado",
+      "n_components": 3,
+      "reusable": true,
+      "only_fit_transform": false,
+      "model_file": "dimensionality_pca.joblib",
+      "reason": ""
+    },
+    "tsne": {
+      "status": "ajustado",
+      "n_components": 2,
+      "reusable": false,
+      "only_fit_transform": true,
+      "model_file": null,
+      "reason": ""
+    },
+    "nmf": {
+      "status": "ajustado",
+      "n_components": 3,
+      "reusable": true,
+      "only_fit_transform": false,
+      "model_file": "dimensionality_nmf.joblib",
+      "reason": ""
+    },
+    "truncated_svd": {
+      "status": "ajustado",
+      "n_components": 3,
+      "reusable": true,
+      "only_fit_transform": false,
+      "model_file": "dimensionality_truncated_svd.joblib",
+      "reason": ""
+    }
+  },
+  "anomaly_detection": {
+    "isolation_forest": {
+      "status": "ajustado",
+      "detection_mode": "outlier_and_novelty",
+      "n_anomalies": 252,
+      "threshold": -0.6364854461686473,
+      "reusable": true,
+      "model_file": "anomaly_isolation_forest.joblib",
+      "reference_status": "no_configurada",
+      "reason": ""
+    },
+    "local_outlier_factor": {
+      "status": "ajustado",
+      "detection_mode": "outlier_detection",
+      "n_anomalies": 1004,
+      "threshold": -1.5,
+      "reusable": false,
+      "model_file": null,
+      "reference_status": "no_configurada",
+      "reason": ""
+    },
+    "one_class_svm": {
+      "status": "ajustado",
+      "detection_mode": "outlier_and_novelty",
+      "n_anomalies": 257,
+      "threshold": 29.281762542116258,
+      "reusable": true,
+      "model_file": "anomaly_one_class_svm.joblib",
+      "reference_status": "no_configurada",
+      "reason": ""
+    },
+    "elliptic_envelope": {
+      "status": "ajustado",
+      "detection_mode": "outlier_and_novelty",
+      "n_anomalies": 252,
+      "threshold": -174046.36505230892,
+      "reusable": true,
+      "model_file": "anomaly_elliptic_envelope.joblib",
+      "reference_status": "no_configurada",
+      "reason": ""
+    }
+  },
+  "stability": {
+    "clustering/kmeans": {
+      "family": "clustering",
+      "algorithm": "kmeans",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "ari",
+      "primary_mean": 1.0,
+      "primary_min": 1.0,
+      "level": "alta",
+      "identical_runs": true,
+      "reason": ""
+    },
+    "clustering/kprototypes": {
+      "family": "clustering",
+      "algorithm": "kprototypes",
+      "status": "no_ejecutada",
+      "n_runs": 0,
+      "primary_measure": "ari",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "no calculable",
+      "identical_runs": false,
+      "reason": "El ajuste principal tardó 121 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+    },
+    "clustering/dbscan": {
+      "family": "clustering",
+      "algorithm": "dbscan",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "ari",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "dimensionality_reduction/pca": {
+      "family": "dimensionality_reduction",
+      "algorithm": "pca",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 1.0,
+      "primary_min": 1.0,
+      "level": "alta",
+      "identical_runs": true,
+      "reason": ""
+    },
+    "dimensionality_reduction/tsne": {
+      "family": "dimensionality_reduction",
+      "algorithm": "tsne",
+      "status": "no_ejecutada",
+      "n_runs": 0,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "no calculable",
+      "identical_runs": false,
+      "reason": "El ajuste principal tardó 79 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+    },
+    "dimensionality_reduction/nmf": {
+      "family": "dimensionality_reduction",
+      "algorithm": "nmf",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 0.9936299999999999,
+      "primary_min": 0.9923333333333333,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "dimensionality_reduction/truncated_svd": {
+      "family": "dimensionality_reduction",
+      "algorithm": "truncated_svd",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 0.9979133333333333,
+      "primary_min": 0.9965666666666666,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "anomaly_detection/isolation_forest": {
+      "family": "anomaly_detection",
+      "algorithm": "isolation_forest",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": 0.806476144043297,
+      "primary_min": 0.7622377622377622,
+      "level": "moderada",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "anomaly_detection/local_outlier_factor": {
+      "family": "anomaly_detection",
+      "algorithm": "local_outlier_factor",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "anomaly_detection/one_class_svm": {
+      "family": "anomaly_detection",
+      "algorithm": "one_class_svm",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "anomaly_detection/elliptic_envelope": {
+      "family": "anomaly_detection",
+      "algorithm": "elliptic_envelope",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": 0.9874446349686121,
+      "primary_min": 0.96875,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    }
+  },
+  "sweeps": {
+    "clustering/kmeans": {
+      "family": "clustering",
+      "algorithm": "kmeans",
+      "parameter": "n_clusters",
+      "status": "barrido",
+      "values_tried": 7,
+      "values_fitted": 7,
+      "min_value": 2,
+      "max_value": 8,
+      "reason": ""
+    },
+    "clustering/kprototypes": {
+      "family": "clustering",
+      "algorithm": "kprototypes",
+      "parameter": "n_clusters",
+      "status": "omitido",
+      "values_tried": 0,
+      "values_fitted": 0,
+      "min_value": null,
+      "max_value": null,
+      "reason": "el ajuste principal tardó 121 s (límite: 30 s, sweeps.max_fit_seconds) y el barrido lo ajustaría muchas veces."
+    },
+    "dimensionality_reduction/pca": {
+      "family": "dimensionality_reduction",
+      "algorithm": "pca",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 4,
+      "values_fitted": 4,
+      "min_value": 1,
+      "max_value": 4,
+      "reason": ""
+    },
+    "dimensionality_reduction/nmf": {
+      "family": "dimensionality_reduction",
+      "algorithm": "nmf",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 4,
+      "values_fitted": 4,
+      "min_value": 1,
+      "max_value": 4,
+      "reason": ""
+    },
+    "dimensionality_reduction/truncated_svd": {
+      "family": "dimensionality_reduction",
+      "algorithm": "truncated_svd",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 10,
+      "values_fitted": 10,
+      "min_value": 1,
+      "max_value": 10,
+      "reason": ""
+    }
+  },
+  "export": {
+    "export/dataset_enriquecido.csv": "escrito",
+    "export/column_dictionary.csv": "escrito",
+    "export/dataset_enriquecido.parquet": "escrito",
+    "export/dataset_enriquecido.xlsx": "escrito",
+    "export/resumen_resultados.xlsx": "escrito (11 hojas)"
+  },
+  "preproc_template_trace": null,
+  "generated_files": [
+    "validation\\column_roles.csv",
+    "validation\\validation_issues.csv",
+    "validation\\input_summary.json",
+    "validation\\informe_validacion.md"
+  ],
+  "environment": {
+    "python": "3.13.17",
+    "platform": "Windows-11-10.0.22000-SP0",
+    "lib.numpy": "2.5.3",
+    "lib.pandas": "3.0.5",
+    "lib.scipy": "1.18.1",
+    "lib.scikit-learn": "1.9.1",
+    "lib.PyYAML": "6.0.3",
+    "lib.joblib": "1.6.0",
+    "lib.pyarrow": "26.0.1",
+    "lib.openpyxl": "3.1.5",
+    "lib.matplotlib": "3.11.2",
+    "lib.seaborn": "no instalada",
+    "lib.plotly": "no instalada",
+    "lib.kmodes": "0.12.2",
+    "lib.umap-learn": "0.6.0",
+    "lib.pytest": "9.1.1"
+  }
+}

@@ -1,0 +1,95 @@
+2026-11-23 16:05:51 | INFO     | Inicio de ejecucion_20261123_160551 (plantilla 0.6.0-fase6). Semilla=42
+2026-11-23 16:05:51 | INFO     | Dataset leido: formato=csv, filas=5032, columnas=15, sha256=701a5848541c...
+2026-11-23 16:05:51 | INFO     | Preparacion de kmeans                : 14 columnas -> 24 (sparse), escalado=standard
+2026-11-23 16:05:51 | INFO     | Preparacion de kprototypes           : 14 columnas -> 14 (mixed_object_array), escalado=standard
+2026-11-23 16:05:52 | INFO     | Preparacion de dbscan                : 14 columnas -> 24 (sparse), escalado=standard
+2026-11-23 16:05:52 | INFO     | Preparacion de pca                   : 4 columnas -> 4 (dense), escalado=standard
+2026-11-23 16:05:52 | INFO     | Preparacion de tsne                  : 4 columnas -> 4 (dense), escalado=standard
+2026-11-23 16:05:52 | INFO     | Preparacion de nmf                   : 4 columnas -> 4 (dense), escalado=minmax
+2026-11-23 16:05:52 | WARNING  | nmf: El algoritmo exige datos no negativos: se comprueba sobre la matriz preparada.
+2026-11-23 16:05:52 | INFO     | Preparacion de truncated_svd         : 14 columnas -> 24 (sparse), escalado=standard
+2026-11-23 16:05:52 | INFO     | Preparacion de isolation_forest      : 14 columnas -> 24 (sparse), escalado=none
+2026-11-23 16:05:53 | INFO     | Preparacion de local_outlier_factor  : 14 columnas -> 24 (sparse), escalado=standard
+2026-11-23 16:05:53 | INFO     | Preparacion de one_class_svm         : 14 columnas -> 24 (sparse), escalado=standard
+2026-11-23 16:05:53 | INFO     | Preparacion de elliptic_envelope     : 4 columnas -> 4 (dense), escalado=standard
+2026-11-23 16:05:53 | INFO     | Clustering kmeans            : 3 grupos, ruido=0, 0.31 s
+2026-11-23 16:07:57 | INFO     | Clustering kprototypes       : 3 grupos, ruido=0, 120.76 s
+2026-11-23 16:08:40 | INFO     | Clustering dbscan            : 7 grupos, ruido=377, 1.70 s
+2026-11-23 16:08:41 | WARNING  | dbscan: Hay un grupo con solo 0.08% de las observaciones (umbral de aviso 1.0%): puede ser ruido o un grupo poco fiable.
+2026-11-23 16:08:41 | WARNING  | dbscan: Las métricas internas se calcularon sin las 377 observaciones de ruido; miden solo la calidad de lo que SÍ se agrupó.
+2026-11-23 16:08:45 | WARNING  | Comparación: Las métricas se calcularon en ESPACIOS DISTINTOS (matriz_preparada_euclidean, disimilitud_kprototypes): sus valores (Silhouette, Davies-Bouldin, Calinski-Harabasz) no son directamente comparables.
+2026-11-23 16:08:45 | WARNING  | Comparación: Los algoritmos usaron preparaciones distintas (escalado, codificación o representación): cada uno vio los datos de forma diferente.
+2026-11-23 16:08:45 | WARNING  | Comparación: Los algoritmos produjeron distinto número de grupos; Silhouette, Davies-Bouldin y Calinski-Harabasz dependen de ese número.
+2026-11-23 16:08:45 | WARNING  | Comparación: Algunos algoritmos marcaron ruido: sus métricas se calcularon con otro conjunto de observaciones (columna observaciones_evaluadas) y el ARI/NMI excluye ese ruido.
+2026-11-23 16:08:45 | WARNING  | Comparación: El coste/inercia lo define cada algoritmo; no se compara entre algoritmos.
+2026-11-23 16:08:45 | INFO     | Reducción pca           : 3 dimensiones desde 4 columnas, 0.01 s
+2026-11-23 16:08:50 | WARNING  | pca: Las métricas de vecindad se calcularon con una muestra de 3000 filas de 5032 (evaluation.dimensionality_reduction.max_rows_neighborhood=3000).
+2026-11-23 16:10:11 | INFO     | Reducción tsne          : 2 dimensiones desde 4 columnas, 78.86 s
+2026-11-23 16:10:16 | WARNING  | tsne: Las métricas de vecindad se calcularon con una muestra de 3000 filas de 5032 (evaluation.dimensionality_reduction.max_rows_neighborhood=3000).
+2026-11-23 16:10:17 | INFO     | Reducción nmf           : 3 dimensiones desde 4 columnas, 0.14 s
+2026-11-23 16:10:22 | WARNING  | nmf: Las métricas de vecindad se calcularon con una muestra de 3000 filas de 5032 (evaluation.dimensionality_reduction.max_rows_neighborhood=3000).
+2026-11-23 16:10:24 | INFO     | Reducción truncated_svd : 3 dimensiones desde 24 columnas, 0.03 s
+2026-11-23 16:10:35 | WARNING  | truncated_svd: TruncatedSVD no centra los datos: su varianza explicada no es comparable con la de PCA.
+2026-11-23 16:10:35 | WARNING  | truncated_svd: Las métricas de vecindad se calcularon con una muestra de 3000 filas de 5032 (evaluation.dimensionality_reduction.max_rows_neighborhood=3000).
+2026-11-23 16:10:38 | WARNING  | Comparación: Los métodos produjeron distinto número de dimensiones: la varianza explicada, el error de reconstrucción y la vecindad dependen de ese número.
+2026-11-23 16:10:38 | WARNING  | Comparación: Los métodos usaron preparaciones distintas (escalado, codificación o representación): la vecindad 'original' de cada uno se mide en SU propia matriz preparada.
+2026-11-23 16:10:38 | WARNING  | Comparación: pca NO usó estas columnas que otros sí usaron: q050_recabar_informacion_requisitos_formularios_tramites, q054_realizar_tramites_completamente_traves_internet, q069_realizado_curso_diplomado_maestria_internet, q077_realizado_compra_traves_internet, q086_vez_vendido_algo_ofertandolo_internet, q095_consulta_movimientos_saldos_cuenta_banco, q096_transferencia_cuentas_bancarias, q097_pagos_servicios_productos_traves_cuenta, q099_utiliza_redes_sociales_internet, q125_utiliza_correo_electronico.
+2026-11-23 16:10:38 | WARNING  | Comparación: tsne NO usó estas columnas que otros sí usaron: q050_recabar_informacion_requisitos_formularios_tramites, q054_realizar_tramites_completamente_traves_internet, q069_realizado_curso_diplomado_maestria_internet, q077_realizado_compra_traves_internet, q086_vez_vendido_algo_ofertandolo_internet, q095_consulta_movimientos_saldos_cuenta_banco, q096_transferencia_cuentas_bancarias, q097_pagos_servicios_productos_traves_cuenta, q099_utiliza_redes_sociales_internet, q125_utiliza_correo_electronico.
+2026-11-23 16:10:38 | WARNING  | Comparación: nmf NO usó estas columnas que otros sí usaron: q050_recabar_informacion_requisitos_formularios_tramites, q054_realizar_tramites_completamente_traves_internet, q069_realizado_curso_diplomado_maestria_internet, q077_realizado_compra_traves_internet, q086_vez_vendido_algo_ofertandolo_internet, q095_consulta_movimientos_saldos_cuenta_banco, q096_transferencia_cuentas_bancarias, q097_pagos_servicios_productos_traves_cuenta, q099_utiliza_redes_sociales_internet, q125_utiliza_correo_electronico.
+2026-11-23 16:10:38 | WARNING  | Comparación: La varianza explicada de PCA y de TruncatedSVD no es equivalente (SVD no centra los datos).
+2026-11-23 16:10:38 | WARNING  | Comparación: Se mezclan métodos lineales y no lineales: los primeros ofrecen pesos por variable; los segundos solo describen vecindad local y sus ejes no tienen significado propio.
+2026-11-23 16:10:38 | WARNING  | Comparación: tsne: solo fit_transform; no proyecta datos nuevos ni se guarda como modelo.
+2026-11-23 16:10:38 | WARNING  | Comparación: El solapamiento de vecindades usa una muestra de 3000 de 5032 observaciones (semilla 42).
+2026-11-23 16:10:41 | INFO     | Detector isolation_forest    : 252 marcadas de 5032 (5.01 %), 1.77 s
+2026-11-23 16:10:41 | WARNING  | isolation_forest: 45.1 % de las puntuaciones están empatadas (duplicados o valores idénticos): el orden entre filas empatadas es arbitrario.
+2026-11-23 16:10:45 | INFO     | Detector local_outlier_factor: 1004 marcadas de 5032 (19.95 %), 1.73 s
+2026-11-23 16:10:45 | WARNING  | local_outlier_factor: UserWarning: Duplicate values are leading to incorrect results. Increase the number of neighbors for more accurate results.
+2026-11-23 16:10:45 | WARNING  | local_outlier_factor: Se incluyeron categóricas codificadas en LOF: las columnas 0/1 aportan distancia y su peso depende de la codificación; interpreta con cuidado.
+2026-11-23 16:10:45 | WARNING  | local_outlier_factor: 39.9 % de las puntuaciones están empatadas (duplicados o valores idénticos): el orden entre filas empatadas es arbitrario.
+2026-11-23 16:10:47 | INFO     | Detector one_class_svm       : 257 marcadas de 5032 (5.11 %), 0.30 s
+2026-11-23 16:10:47 | WARNING  | one_class_svm: Se incluyeron categóricas codificadas en One-Class SVM: el kernel usa distancias y las columnas 0/1 aportan según la codificación; interpreta con cuidado.
+2026-11-23 16:10:47 | WARNING  | one_class_svm: 39.2 % de las puntuaciones están empatadas (duplicados o valores idénticos): el orden entre filas empatadas es arbitrario.
+2026-11-23 16:10:51 | INFO     | Detector elliptic_envelope   : 252 marcadas de 5032 (5.01 %), 3.09 s
+2026-11-23 16:10:51 | WARNING  | elliptic_envelope: 63.6 % de las puntuaciones están empatadas (duplicados o valores idénticos): el orden entre filas empatadas es arbitrario.
+2026-11-23 16:10:53 | WARNING  | Comparación: Los detectores marcaron porcentajes distintos (5.0 %–20.0 %): el índice de Jaccard penaliza esa diferencia aunque ordenen parecido. Mira también el solapamiento top-k y la correlación de rangos.
+2026-11-23 16:10:53 | WARNING  | Comparación: Los detectores no usaron las mismas variables (Isolation Forest: 14 variables; Local Outlier Factor (LOF): 14 variables; One-Class SVM: 14 variables; Elliptic Envelope: 4 variables): ven datos distintos y no son del todo comparables (por ejemplo, Elliptic Envelope solo admite numéricas).
+2026-11-23 16:10:53 | WARNING  | Comparación: Algún detector (LOF con novelty=false) solo detecta atípicos en estos datos y no puede puntuar observaciones nuevas; los demás sí.
+2026-11-23 16:11:02 | INFO     | Estabilidad kmeans              : ari = 1.000 (nivel alta, 5 repeticiones)
+2026-11-23 16:11:02 | WARNING  | Estabilidad kprototypes: no se repite (el ajuste tardó 121 s > 30 s).
+2026-11-23 16:11:02 | INFO     | Estabilidad dbscan              : determinista (sin semilla); no se repite.
+2026-11-23 16:11:27 | INFO     | Estabilidad pca                 : neighbor_overlap = 1.000 (nivel alta, 5 repeticiones)
+2026-11-23 16:11:27 | WARNING  | Estabilidad tsne: no se repite (el ajuste tardó 79 s > 30 s).
+2026-11-23 16:11:52 | INFO     | Estabilidad nmf                 : neighbor_overlap = 0.994 (nivel alta, 5 repeticiones)
+2026-11-23 16:12:44 | INFO     | Estabilidad truncated_svd       : neighbor_overlap = 0.998 (nivel alta, 5 repeticiones)
+2026-11-23 16:12:46 | INFO     | Estabilidad isolation_forest    : jaccard_flagged = 0.806 (nivel moderada, 5 repeticiones)
+2026-11-23 16:12:46 | INFO     | Estabilidad local_outlier_factor: determinista (sin semilla); no se repite.
+2026-11-23 16:12:46 | INFO     | Estabilidad one_class_svm       : determinista (sin semilla); no se repite.
+2026-11-23 16:12:51 | INFO     | Estabilidad elliptic_envelope   : jaccard_flagged = 0.987 (nivel alta, 5 repeticiones)
+2026-11-23 16:13:03 | INFO     | Barrido kmeans            : n_clusters de 2 a 8 (7 ajustados)
+2026-11-23 16:13:03 | WARNING  | Barrido kprototypes: omitido (el ajuste tardó 121 s > 30 s).
+2026-11-23 16:13:22 | INFO     | Barrido pca               : n_components de 1 a 4 (4 ajustados)
+2026-11-23 16:13:41 | INFO     | Barrido nmf               : n_components de 1 a 4 (4 ajustados)
+2026-11-23 16:15:42 | INFO     | Barrido truncated_svd     : n_components de 1 a 10 (10 ajustados)
+2026-11-23 16:15:45 | INFO     | Dataset enriquecido: 5032 filas, 45 columnas, unido por identificadores: id_boleta; 11 resultado(s) unido(s), 0 sin unir.
+2026-11-23 16:15:45 | INFO     | Comparacion general: 11 algoritmo(s) en el panorama, 10 aviso(s) de comparabilidad.
+2026-11-23 16:15:54 | INFO     | Exportacion: export/dataset_enriquecido.csv=escrito; export/column_dictionary.csv=escrito; export/dataset_enriquecido.parquet=escrito; export/dataset_enriquecido.xlsx=escrito; export/resumen_resultados.xlsx=escrito (11 hojas)
+2026-11-23 16:15:54 | INFO     | Validacion: 0 error(es), 5 advertencia(s), 0 informacion(es).
+2026-11-23 16:15:54 | WARNING  | ONEHOT_MAY_DOMINATE_DISTANCES [kmeans] Hay 10 columna(s) categórica(s)/ordinal(es) frente a 4 numérica(s): One-Hot puede generar muchas dimensiones y distorsionar las distancias de K-means.
+2026-11-23 16:15:54 | WARNING  | CATEGORICAL_NOT_NATIVE [pca] PCA está pensado para variables numéricas; hay 10 columna(s) categórica(s)/ordinal(es). Su perfil de preparación las EXCLUYE por defecto; puedes incluirlas en preparation.algorithms, pero los resultados deben interpretarse con cautela.
+2026-11-23 16:15:54 | WARNING  | CATEGORICAL_NOT_NATIVE [tsne] t-SNE está pensado para variables numéricas; hay 10 columna(s) categórica(s)/ordinal(es). Su perfil de preparación las EXCLUYE por defecto; puedes incluirlas en preparation.algorithms, pero los resultados deben interpretarse con cautela.
+2026-11-23 16:15:54 | WARNING  | CATEGORICAL_NOT_NATIVE [nmf] NMF está pensado para variables numéricas; hay 10 columna(s) categórica(s)/ordinal(es). Su perfil de preparación las EXCLUYE por defecto; puedes incluirlas en preparation.algorithms, pero los resultados deben interpretarse con cautela.
+2026-11-23 16:15:54 | WARNING  | CATEGORICAL_NOT_NATIVE [elliptic_envelope] Elliptic Envelope está pensado para variables numéricas; hay 10 columna(s) categórica(s)/ordinal(es). Su perfil de preparación las EXCLUYE por defecto; puedes incluirlas en preparation.algorithms, pero los resultados deben interpretarse con cautela.
+2026-11-23 16:15:54 | INFO     | Algoritmo kmeans                 -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo kprototypes            -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo dbscan                 -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo pca                    -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo tsne                   -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo nmf                    -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo truncated_svd          -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo isolation_forest       -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo local_outlier_factor   -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo one_class_svm          -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Algoritmo elliptic_envelope      -> compatible (Los datos cumplen los requisitos mínimos.)
+2026-11-23 16:15:54 | INFO     | Reportes en: C:\Users\HP-Core i7\Documents\metodología_CRISP-DM\portafolio_ciencia_datos\proyectos\05_no_supervizado_uso_internet\reports\ejecucion_20261123_160551
+2026-11-23 16:15:54 | INFO     | Resumen: 11 algoritmo(s) ajustado(s); 0 no se ejecutaron.
+2026-11-23 16:15:54 | INFO     | Fase 6 completada. Empieza por ejecucion_20261123_160551/comparison/informe_comparacion_general.md y ejecucion_20261123_160551/run_manifest.json.

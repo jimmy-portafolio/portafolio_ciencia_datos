@@ -1,0 +1,223 @@
+# =============================================================================
+#  CONFIGURACIÓN: encuesta_TIC_corta.csv  ->  SOLO 14 VARIABLES (4 numéricas + 10 categóricas)
+#  Para la plantilla de preprocesamiento v2.0.0 (SOLO LIMPIA)
+# =============================================================================
+#  Qué hace este archivo: LIMPIA el dataset y entrega UN dataset limpio (dataset_limpio.csv) con tus
+#  14 variables + id_boleta, con los valores y etiquetas ORIGINALES (sin one-hot ni escalado).
+#  Esa codificación y escalado los hará después tu plantilla de modelos no supervisados.
+#
+#  CÓMO USARLO (Windows, PowerShell, desde la carpeta preproc_template):
+#    1) Copia encuesta_TIC_corta.csv a  datos\entrada\
+#    2) Copia este archivo a            configs\encuesta_TIC_14_variables.yaml
+#    3) Activa el entorno:              .\.venv\Scripts\Activate.ps1      (debes ver (.venv))
+#    4) Valida (no procesa datos):      python -m preproc --config configs\encuesta_TIC_14_variables.yaml --check-config
+#    5) Ejecuta:                        python -m preproc --config configs\encuesta_TIC_14_variables.yaml
+#    6) Resultado en  salidas\ejecucion_AAAAMMDD_HHMMSS\datos\ :
+#         dataset_limpio.csv       <- ESTE es el que llevas a tu modelo (15 columnas: id_boleta + 14 variables)
+#         marcas_de_limpieza.csv   <- marcas 0/1 (es_duplicado, ..__era_nulo); NO se lleva al modelo
+#
+#  CÓMO LEER ESTE ARCHIVO: encima de cada línea importante hay
+#       QUÉ ES:    para qué sirve la línea.
+#       OPCIONES:  qué valores puedes escribir ( | significa "o" ).
+#
+#  DECISIONES QUE TOMÉ POR TI (cámbialas si no te sirven):
+#   (C) id_boleta repetido: el id 15352 aparece en 2 filas (difieren solo en q054). Se ELIMINA una (la primera se conserva).
+#       Para solo marcarla: accion: "marcar" y autorizar_eliminacion: false.
+#   (A) Las 503 personas "NO INTER" (no usan internet) no respondieron NINGUNA de estas preguntas
+#       (están vacías por salto de pregunta). Se ELIMINAN esas filas: no se pueden modelar.
+#       Para conservarlas: pon  autorizar_eliminacion: false  y  estrategia: "conservar"  (quedarán vacías).
+#   (B) Los vacíos numéricos que quedan se rellenan así:
+#         - q102 (días que usa redes): 0. Los 287 vacíos son personas que NO usan redes sociales (q099 = No):
+#           no es un dato perdido sino un salto de pregunta, y 0 días es lo correcto.
+#         - q038 y q039 (360 filas, las mismas): MEDIANA. Ojo: puede ser también un salto de pregunta que no se
+#           puede confirmar. Esas filas quedan marcadas en marcas_de_limpieza.csv (q038_..__era_nulo = 1).
+#       Para no rellenar: pon  activar: false  en limpieza.nulos_numericos.
+#   (D) "NS/NR" (q050 y q054) se trata en DOS pasos: 1) se convierte en valor nulo al leer (dataset.valores_nulos)
+#       y 2) se imputa con la MODA ("No"). Las celdas imputadas quedan marcadas en marcas_de_limpieza.csv.
+#       OJO: imputar con "No" a quien dijo "no sé / no responde" mete una respuesta que esa persona no dio.
+#       Para volver a conservar NS/NR como tercera categoría: quita "NS/NR" de dataset.valores_nulos y
+#       pon estrategia "conservar" en q050 y q054.
+#
+#  REGLAS YAML: usa 2 espacios (nunca tabuladores); textos entre comillas; true/false en minúsculas.
+# =============================================================================
+
+proyecto:
+  # QUÉ ES: nombre del trabajo (aparece en los reportes).
+  nombre: "Encuesta_TIC_14_variables"
+  # QUÉ ES: una descripción libre.
+  descripcion: "Encuesta TIC: 14 variables de uso de internet (4 numéricas y 10 categóricas)."
+
+dataset:
+  # QUÉ ES: el archivo a leer. Un nombre suelto se busca en datos\entrada\.
+  # OPCIONES: "archivo.csv" | una ruta como "datos/entrada/archivo.csv"
+  ruta: "encuesta_TIC_corta.csv"
+  # OPCIONES: "csv" | "excel" | "parquet"
+  formato: "csv"
+  csv:
+    # QUÉ ES: el carácter que separa las columnas del CSV.
+    # OPCIONES: "," | ";" | "\t" (tabulador) | "|"
+    separador: ","
+    # QUÉ ES: cómo se guardaron las tildes. Este archivo trae una marca al inicio (BOM): por eso utf-8-sig.
+    # OPCIONES: "utf-8-sig" | "utf-8" | "cp1252" | "latin-1"
+    codificacion: "utf-8-sig"
+    # QUÉ ES: el símbolo decimal de los números del archivo.
+    # OPCIONES: "." | ","
+    decimal: "."
+  # PASO 1 (NS/NR -> nulo): al LEER el archivo, estos textos pasan a ser "vacío". Agregué "NS/NR".
+  # QUÉ ES: textos que se consideran "valor ausente" (nulo) al leer el archivo.
+  # OPCIONES: una lista de textos entre comillas. Quita "NS/NR" de la lista para conservarlo como categoría.
+  valores_nulos: ["", "NA", "N/A", "NULL", "null", "NaN", "nan", "NS/NR"]
+  # QUÉ ES: columnas que solo identifican a la persona (no se limpian como datos; sirven para cruzar resultados).
+  identificadores: ["id_boleta"]
+  # QUÉ ES: SOLO estas columnas entran al procesamiento (el CSV original no se toca).
+  # OPCIONES: una lista de nombres de columna | omitir la línea para usar todas.
+  columnas_conservar:
+    - "id_boleta"
+    - "q038_paga_mes_promedio_servicio_internet"
+    - "q039_megas_consume_promedio_cantidad"
+    - "q102_promedio_dias_semana_utiliza_redes"
+    - "q043_promedio_dias_semana_utiliza_internet"
+    - "q050_recabar_informacion_requisitos_formularios_tramites"
+    - "q054_realizar_tramites_completamente_traves_internet"
+    - "q069_realizado_curso_diplomado_maestria_internet"
+    - "q077_realizado_compra_traves_internet"
+    - "q086_vez_vendido_algo_ofertandolo_internet"
+    - "q095_consulta_movimientos_saldos_cuenta_banco"
+    - "q096_transferencia_cuentas_bancarias"
+    - "q097_pagos_servicios_productos_traves_cuenta"
+    - "q099_utiliza_redes_sociales_internet"
+    - "q125_utiliza_correo_electronico"
+
+variables:
+  # QUÉ ES: qué tipo es cada columna. Lo que escribes aquí manda sobre la detección automática.
+  numericas:
+    - "q038_paga_mes_promedio_servicio_internet"      # monto en Bs. que se paga al mes
+    - "q039_megas_consume_promedio_cantidad"          # megas que se consumen
+    - "q102_promedio_dias_semana_utiliza_redes"       # días por semana (1 a 7)
+    - "q043_promedio_dias_semana_utiliza_internet"    # días por semana (1 a 7)
+  categoricas:
+    - "q050_recabar_informacion_requisitos_formularios_tramites"   # Si / No / NS/NR
+    - "q054_realizar_tramites_completamente_traves_internet"       # Si / No / NS/NR
+    - "q069_realizado_curso_diplomado_maestria_internet"           # Si / No
+    - "q077_realizado_compra_traves_internet"                      # Si / No
+    - "q086_vez_vendido_algo_ofertandolo_internet"                 # Si / No
+    - "q095_consulta_movimientos_saldos_cuenta_banco"              # Si / No
+    - "q096_transferencia_cuentas_bancarias"                       # Si / No
+    - "q097_pagos_servicios_productos_traves_cuenta"               # Si / No
+    - "q099_utiliza_redes_sociales_internet"                       # Si / No
+    - "q125_utiliza_correo_electronico"                            # Si / No
+  temporales: []                       # esta encuesta no tiene fechas
+  identificadoras: ["id_boleta"]
+  revision_manual: []
+
+deteccion:
+  # QUÉ ES: clasificar cada columna automáticamente (solo lectura; no cambia datos).
+  # OPCIONES: true | false
+  activar: true
+
+limpieza:
+  # QUÉ ES: interruptor general de la limpieza. Si es false, no se limpia nada y no se genera dataset_limpio.
+  # OPCIONES: true | false
+  activar: true
+
+  duplicados:
+    # OPCIONES: true | false
+    activar: true
+    # QUÉ ES: columnas que, si coinciden, hacen que dos filas sean "la misma".
+    # OJO: id_boleta se repite entre INTER y NO INTER; aquí es válido porque la decisión (A) quita a los NO INTER.
+    subset: ["id_boleta"]
+    # QUÉ ES: cuál de las repetidas se considera la original.
+    # OPCIONES: "first" (la primera) | "last" (la última)
+    conservar: "first"
+    # QUÉ ES: qué hacer con las repetidas.
+    # AQUÍ: "eliminar" -> se borra UNA de las dos filas con id_boleta 15352 (queda la primera). El resto del archivo no cambia.
+    # OPCIONES: "marcar" (solo crea es_duplicado en marcas_de_limpieza.csv; NO borra) | "eliminar" (borra; exige el permiso de abajo)
+    accion: "eliminar"
+    # QUÉ ES: permiso explícito para BORRAR filas duplicadas.
+    # OPCIONES: false | true
+    autorizar_eliminacion: true
+
+  nulos_numericos:                     # Decisión (B)
+    # OPCIONES: true | false
+    activar: true
+    # QUÉ ES: crear la marca <columna>__era_nulo (0/1) para saber qué celdas se rellenaron (va a marcas_de_limpieza.csv).
+    # OPCIONES: true | false
+    agregar_indicador: true
+    # QUÉ ES: la estrategia de cada columna numérica con vacíos.
+    # OPCIONES de estrategia: "media" | "mediana" | "moda" | "constante" (con valor: un número) | "por_grupo" | "knn"
+    por_columna:
+      q038_paga_mes_promedio_servicio_internet: { estrategia: "mediana" }
+      q039_megas_consume_promedio_cantidad: { estrategia: "mediana" }
+      q102_promedio_dias_semana_utiliza_redes: { estrategia: "constante", valor: 0 }   # vacío = NO usa redes sociales (q099 = No) -> 0 días
+      q043_promedio_dias_semana_utiliza_internet: { estrategia: "mediana" }
+
+  categorias:
+    # OPCIONES: true | false
+    activar: true
+    # QUÉ ES: quitar espacios sobrantes al inicio, al final y repetidos en medio.
+    # OPCIONES: true | false
+    espacios: true
+    # QUÉ ES: unificar mayúsculas/minúsculas. null deja "Si", "No", "NS/NR" tal como vienen.
+    # OPCIONES: null | "titulo" | "mayusculas" | "minusculas"
+    mayusculas: null
+    nulos:                             # Decisiones (A) y (D)
+      # OPCIONES: true | false
+      activar: true
+      # QUÉ ES: crear la marca <columna>__era_nulo (0/1) en marcas_de_limpieza.csv, para saber QUÉ respuestas
+      #         eran NS/NR y se imputaron (q050 y q054).
+      # OPCIONES: true | false
+      agregar_indicador: true
+      # QUÉ ES: permiso explícito para BORRAR filas con vacíos (necesario para "eliminar_controlado").
+      # OPCIONES: false | true
+      autorizar_eliminacion: true
+      # QUÉ ES: la estrategia de cada columna categórica con vacíos.
+      # OPCIONES de estrategia: "conservar" (no hace nada) | "constante" (con valor: "texto") | "moda" | "eliminar_controlado"
+      por_columna:
+        # PASO 2 (imputar los NS/NR, ya convertidos en nulos): con la MODA (la respuesta más frecuente: "No").
+        q050_recabar_informacion_requisitos_formularios_tramites: { estrategia: "moda" }
+        q054_realizar_tramites_completamente_traves_internet: { estrategia: "moda" }
+        # Decisión (A): las 503 personas "NO INTER" están vacías en TODAS las preguntas. Estas 8 columnas NO tienen
+        # NS/NR, así que su vacío solo puede ser un salto de pregunta -> se quita la fila.
+        q069_realizado_curso_diplomado_maestria_internet: { estrategia: "eliminar_controlado" }
+        q077_realizado_compra_traves_internet: { estrategia: "eliminar_controlado" }
+        q086_vez_vendido_algo_ofertandolo_internet: { estrategia: "eliminar_controlado" }
+        q095_consulta_movimientos_saldos_cuenta_banco: { estrategia: "eliminar_controlado" }
+        q096_transferencia_cuentas_bancarias: { estrategia: "eliminar_controlado" }
+        q097_pagos_servicios_productos_traves_cuenta: { estrategia: "eliminar_controlado" }
+        q099_utiliza_redes_sociales_internet: { estrategia: "eliminar_controlado" }
+        q125_utiliza_correo_electronico: { estrategia: "eliminar_controlado" }
+
+validacion:
+  # QUÉ ES: reglas de calidad (ERROR / WARNING / REVIEW). Apagado aquí porque no se definieron reglas.
+  # OPCIONES: false | true
+  activar: false
+
+reportes:
+  # OPCIONES (las tres líneas siguientes): true | false
+  diagnostico_inicial: true
+  diagnostico_final: true
+  html:
+    # QUÉ ES: además del reporte normal, un solo archivo HTML que se abre con doble clic.
+    # OPCIONES: false | true
+    activar: false
+  graficos:
+    # OPCIONES: true | false
+    activar: true
+
+exportacion:
+  # OPCIONES: una lista con "csv" | "excel" | "parquet"
+  formatos: ["csv"]
+  # QUÉ ES: dónde se guardan las marcas 0/1 de la limpieza (es_duplicado, __era_nulo).
+  # OPCIONES: "archivo_aparte" (dataset_limpio SOLO con tus columnas; marcas en marcas_de_limpieza.csv)
+  #           | "dentro_del_dataset" (como columnas nuevas dentro de dataset_limpio) | "no_guardar"
+  marcas_de_limpieza: "archivo_aparte"
+  generar:
+    # QUÉ ES: copia exacta del original. Apagado porque el CSV de origen ya lo tienes.
+    # OPCIONES: true | false
+    dataset_sin_cambios: false
+    # QUÉ ES: EL RESULTADO que llevas a tu modelo no supervisado.
+    # OPCIONES: true | false
+    dataset_limpio: true
+    # QUÉ ES: reporte antes/después con tablas y gráficos.
+    # OPCIONES: true | false
+    reporte_final: true

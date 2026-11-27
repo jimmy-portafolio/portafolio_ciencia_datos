@@ -1,0 +1,301 @@
+cliente_id,edad,ingreso_mensual,antiguedad_meses,visitas_mes,satisfaccion,departamento,tipo_plan,nivel_educativo,fecha_alta,pais,es_duplicado,__atipico
+C0001,51,9835.51,45,6,5,La Paz,Premium,Tecnico,2021-03-03,Bolivia,False,0
+C0002,38,5215.0,20,8,4,La Paz,Estandar,Tecnico,2022-08-25,Bolivia,False,0
+C0003,51,7758.12,55,8,4,La Paz,Premium,Universitario,2023-09-22,Bolivia,False,0
+C0004,39,4356.89,27,11,4,La Paz,Estandar,Tecnico,2022-05-05,Bolivia,False,0
+C0005,30,2291.75,6,13,3,Cochabamba,Estandar,Secundaria,2023-12-05,Bolivia,False,0
+C0006,42,7146.24,60,6,3,Santa Cruz,Premium,Tecnico,2023-04-09,Bolivia,False,0
+C0007,51,7674.48,58,9,4,Santa Cruz,Premium,Universitario,2024-12-09,Bolivia,False,0
+C0008,53,8896.36,66,9,3,La Paz,Premium,Universitario,2021-11-23,Bolivia,False,0
+C0009,25,1659.44,4,11,3,Cochabamba,Basico,Secundaria,2021-04-13,Bolivia,False,0
+C0010,37,4711.94,25,6,3,La Paz,Estandar,Secundaria,2023-08-12,Bolivia,False,0
+C0011,18,1865.25,11,18,4,Oruro,Estandar,Secundaria,2022-04-08,Bolivia,False,0
+C0012,53,6970.68,51,1,3,La Paz,Estandar,Tecnico,2024-06-26,Bolivia,False,0
+C0013,45,4524.71,32,5,3,Santa Cruz,Premium,Tecnico,2021-06-17,Bolivia,False,0
+C0014,46,8677.01,61,3,4,La Paz,Estandar,Secundaria,2023-11-02,Bolivia,False,0
+C0015,41,5002.9,29,9,5,Santa Cruz,Premium,Tecnico,2025-11-17,Bolivia,False,0
+C0016,23,1630.55,18,14,3,Cochabamba,Estandar,Secundaria,2021-06-17,Bolivia,False,0
+C0017,38,3798.93,26,6,4,Santa Cruz,Basico,Tecnico,2022-06-28,Bolivia,False,0
+C0018,20,1946.11,20,12,4,La Paz,Basico,Secundaria,2025-02-28,Bolivia,False,0
+C0019,51,10587.17,59,2,3,Oruro,Basico,Universitario,2023-08-19,Bolivia,False,0
+C0020,43,4482.3,22,6,4,Cochabamba,Estandar,Tecnico,2021-11-11,Bolivia,False,0
+C0021,54,7098.02,60,10,5,Santa Cruz,Premium,Universitario,2022-01-19,Bolivia,False,0
+C0022,31,1945.27,2,15,3,Santa Cruz,Basico,Secundaria,2024-10-08,Bolivia,False,0
+C0023,57,8026.11,55,6,4,Potosí,Premium,Universitario,2025-03-30,Bolivia,False,0
+C0024,54,9835.27,62,3,5,La Paz,Estandar,Universitario,2022-10-12,Bolivia,False,0
+C0025,59,7471.18,63,4,5,La Paz,Estandar,Secundaria,2023-05-03,Bolivia,False,0
+C0026,26,1920.51,4,12,2,La Paz,Basico,Secundaria,2024-11-09,Bolivia,False,0
+C0027,41,3691.84,36,1,2,La Paz,Basico,Tecnico,2021-11-15,Bolivia,False,0
+C0028,23,1453.69,15,11,3,Cochabamba,Basico,Tecnico,2022-01-07,Bolivia,False,0
+C0029,24,1992.73,17,9,3,Potosí,Basico,Secundaria,2024-10-25,Bolivia,False,0
+C0030,35,4352.24,33,2,5,Potosí,Estandar,Secundaria,2021-12-02,Bolivia,False,0
+C0031,42,3813.19,38,5,4,Cochabamba,Estandar,Tecnico,2024-10-19,Bolivia,False,0
+C0032,47,11567.93,49,7,3,Santa Cruz,Premium,Tecnico,2023-06-14,Bolivia,False,0
+C0033,27,1681.02,6,14,2,Oruro,Basico,Tecnico,2025-11-18,Bolivia,False,0
+C0034,23,1808.67,3,17,1,Oruro,Estandar,Tecnico,2021-03-01,Bolivia,False,0
+C0035,43,4369.42,31,9,4,La Paz,Estandar,Tecnico,2025-08-30,Bolivia,False,0
+C0036,27,1632.69,5,16,3,Cochabamba,Basico,Secundaria,2022-02-10,Bolivia,False,0
+C0037,31,1927.21,7,12,3,Santa Cruz,Basico,Secundaria,2021-03-05,Bolivia,False,0
+C0038,41,3863.93,41,9,5,La Paz,Estandar,Tecnico,2024-07-27,Bolivia,False,0
+C0039,18,1688.86,7,16,4,Cochabamba,Basico,Tecnico,2023-08-17,Bolivia,False,0
+C0040,38,5058.46,32,7,4,Potosí,Estandar,Universitario,2025-02-16,Bolivia,False,0
+C0041,33,3544.43,29,9,2,Potosí,Basico,Tecnico,2021-07-15,Bolivia,False,0
+C0042,50,6061.79,60,5,5,Oruro,Premium,Tecnico,2021-05-26,Bolivia,False,0
+C0043,44,5214.89,30,7,4,Santa Cruz,Estandar,Secundaria,2023-10-19,Bolivia,False,0
+C0044,27,2488.32,11,11,3,La Paz,Basico,Primaria,2025-05-07,Bolivia,False,0
+C0045,49,8922.49,67,1,5,La Paz,Premium,Secundaria,2023-01-01,Bolivia,False,0
+C0046,48,6740.01,70,4,3,Cochabamba,Estandar,Tecnico,2024-12-06,Bolivia,False,0
+C0047,24,1716.17,10,15,5,Cochabamba,Premium,Universitario,2025-06-20,Bolivia,False,0
+C0048,19,1722.72,12,12,2,Cochabamba,Estandar,Secundaria,2025-04-15,Bolivia,False,0
+C0049,35,4080.35,23,8,4,Santa Cruz,Premium,Secundaria,2023-07-05,Bolivia,False,0
+C0050,25,1499.39,7,15,2,Cochabamba,Estandar,Primaria,2024-06-11,Bolivia,False,0
+C0051,29,1956.48,14,16,2,Santa Cruz,Basico,Secundaria,2023-08-05,Bolivia,False,0
+C0052,26,1941.62,13,18,4,La Paz,Basico,Tecnico,2024-04-28,Bolivia,False,0
+C0053,43,7370.47,61,7,4,La Paz,Estandar,Tecnico,2023-10-18,Bolivia,False,0
+C0054,39,4640.49,35,5,4,La Paz,Premium,Universitario,2023-08-04,Bolivia,False,0
+C0055,38,5493.19,33,12,4,La Paz,Estandar,Universitario,2023-02-26,Bolivia,False,0
+C0056,54,9745.04,67,3,4,Oruro,Estandar,Secundaria,2024-03-21,Bolivia,False,0
+C0057,44,3987.49,32,11,5,Cochabamba,Premium,Tecnico,2024-09-13,Bolivia,False,0
+C0058,30,4110.54,28,8,4,La Paz,Basico,Universitario,2025-07-13,Bolivia,False,0
+C0059,22,1966.12,10,13,2,Santa Cruz,Basico,Secundaria,2024-01-09,Bolivia,False,0
+C0060,26,1332.72,1,9,3,Cochabamba,Estandar,Primaria,2021-06-30,Bolivia,False,0
+C0061,32,4303.57,32,8,4,La Paz,Basico,Universitario,2023-11-24,Bolivia,False,0
+C0062,44,3954.01,8,4,4,La Paz,Estandar,Universitario,2022-07-23,Bolivia,False,0
+C0063,39,5364.13,20,10,3,La Paz,Premium,Tecnico,2021-02-18,Bolivia,False,0
+C0064,55,9251.8,63,8,4,Santa Cruz,Estandar,Universitario,2021-05-11,Bolivia,False,0
+C0065,36,5250.77,33,6,3,La Paz,Estandar,Secundaria,2023-12-01,Bolivia,False,0
+C0066,41,3504.64,23,9,4,La Paz,Estandar,Universitario,2025-08-28,Bolivia,False,0
+C0067,42,4569.97,26,6,3,La Paz,Estandar,Tecnico,2023-06-30,Bolivia,False,0
+C0068,25,1886.24,16,12,3,Cochabamba,Basico,Primaria,2023-03-13,Bolivia,False,0
+C0069,25,1565.36,5,16,3,La Paz,Estandar,Secundaria,2021-06-09,Bolivia,False,0
+C0070,39,4311.76,43,8,4,Santa Cruz,Premium,Universitario,2024-04-30,Bolivia,False,0
+C0071,21,2127.38,8,18,4,La Paz,Basico,Tecnico,2021-04-10,Bolivia,False,0
+C0072,37,3996.01,32,7,4,Santa Cruz,Estandar,Secundaria,2025-02-23,Bolivia,False,0
+C0073,51,7088.95,70,6,4,Cochabamba,Premium,Secundaria,2025-01-09,Bolivia,False,0
+C0074,26,1795.26,9,14,3,Cochabamba,Estandar,Universitario,2025-11-19,Bolivia,False,0
+C0075,28,1556.35,2,16,3,La Paz,Basico,Universitario,2022-05-27,Bolivia,False,0
+C0076,20,1707.57,7,13,2,Santa Cruz,Basico,Secundaria,2021-10-19,Bolivia,False,0
+C0077,23,1777.97,8,14,2,Oruro,Basico,Secundaria,2022-06-24,Bolivia,False,0
+C0078,44,3125.44,22,8,3,La Paz,Premium,Tecnico,2024-12-10,Bolivia,False,0
+C0079,35,3182.14,28,6,3,La Paz,Estandar,Tecnico,2022-01-29,Bolivia,False,0
+C0080,49,10186.95,56,6,4,Oruro,Premium,Secundaria,2025-05-17,Bolivia,False,0
+C0081,39,3870.69,36,10,4,Cochabamba,Estandar,Secundaria,2021-10-05,Bolivia,False,0
+C0082,41,2584.21,30,9,3,La Paz,Premium,Secundaria,2021-03-29,Bolivia,False,0
+C0083,52,10618.4,58,8,4,La Paz,Estandar,Universitario,2022-01-30,Bolivia,False,0
+C0084,29,1873.54,7,18,3,Santa Cruz,Basico,Primaria,2024-09-19,Bolivia,False,0
+C0085,27,1607.25,9,13,3,Santa Cruz,Estandar,Secundaria,2023-12-21,Bolivia,False,0
+C0086,27,1444.46,12,15,3,Cochabamba,Estandar,Secundaria,2022-10-01,Bolivia,False,0
+C0087,40,4726.56,24,6,3,Potosí,Estandar,Secundaria,2024-03-26,Bolivia,False,0
+C0088,47,4420.09,24,8,3,Cochabamba,Estandar,Secundaria,2024-03-13,Bolivia,False,0
+C0089,23,2443.3,15,13,3,La Paz,Basico,Secundaria,2023-09-26,Bolivia,False,0
+C0090,30,4464.72,28,12,5,Cochabamba,Estandar,Tecnico,2023-07-15,Bolivia,False,0
+C0091,30,1904.68,1,15,1,Cochabamba,Basico,Secundaria,2021-07-02,Bolivia,False,0
+C0092,36,24569.04,33,7,4,La Paz,Premium,Universitario,2022-04-13,Bolivia,False,1
+C0093,38,4714.57,33,11,5,La Paz,Estandar,Secundaria,2023-08-08,Bolivia,False,0
+C0094,29,1968.77,1,9,3,Cochabamba,Estandar,Universitario,2021-09-01,Bolivia,False,0
+C0095,18,2137.97,9,9,4,Santa Cruz,Basico,Universitario,2023-05-07,Bolivia,False,0
+C0096,33,3871.57,34,10,3,La Paz,Basico,Universitario,2021-07-30,Bolivia,False,0
+C0097,18,1682.44,10,14,3,Cochabamba,Basico,Secundaria,2024-11-18,Bolivia,False,0
+C0098,21,1670.64,12,15,2,Santa Cruz,Basico,Secundaria,2021-07-05,Bolivia,False,0
+C0099,26,12081.119999999999,1,11,1,Santa Cruz,Basico,Secundaria,2021-06-16,Bolivia,False,1
+C0100,54,11635.18,62,4,5,Santa Cruz,Estandar,Universitario,2024-02-23,Bolivia,False,0
+C0101,53,8846.15,58,9,4,Santa Cruz,Premium,Primaria,2022-02-01,Bolivia,False,0
+C0102,32,3932.39,27,10,3,Santa Cruz,Estandar,Universitario,2022-09-25,Bolivia,False,0
+C0103,18,1884.8,13,14,2,La Paz,Estandar,Secundaria,2022-07-20,Bolivia,False,0
+C0104,52,9149.79,69,3,3,Cochabamba,Estandar,Universitario,2022-01-25,Bolivia,False,0
+C0105,50,10856.68,71,3,4,Santa Cruz,Estandar,Tecnico,2024-10-03,Bolivia,False,0
+C0106,40,2781.38,38,3,3,La Paz,Estandar,Primaria,2024-05-30,Bolivia,False,0
+C0107,41,3679.18,29,9,4,La Paz,Estandar,Tecnico,2022-03-06,Bolivia,False,0
+C0108,25,1588.75,10,16,4,La Paz,Basico,Secundaria,2024-05-21,Bolivia,False,0
+C0109,27,1173.5,13,10,3,Cochabamba,Basico,Secundaria,2024-07-08,Bolivia,False,0
+C0110,53,8126.82,61,2,4,Cochabamba,Premium,Tecnico,2023-08-29,Bolivia,False,0
+C0111,40,3623.45,31,5,5,La Paz,Estandar,Secundaria,2023-11-08,Bolivia,False,0
+C0112,21,1745.7,13,12,2,Santa Cruz,Basico,Secundaria,2025-08-10,Bolivia,False,0
+C0113,23,2100.5,8,14,3,Oruro,Basico,Secundaria,2023-03-28,Bolivia,False,0
+C0114,39,4045.61,26,3,5,La Paz,Estandar,Universitario,2022-11-25,Bolivia,False,0
+C0115,27,1521.68,6,16,4,Oruro,Basico,Secundaria,2023-08-29,Bolivia,False,0
+C0116,50,9418.84,64,6,3,La Paz,Premium,Tecnico,2025-02-13,Bolivia,False,0
+C0117,54,10995.07,60,3,4,Oruro,Estandar,Tecnico,2024-07-01,Bolivia,False,0
+C0118,37,3585.15,32,2,5,Potosí,Estandar,Tecnico,2021-05-16,Bolivia,False,0
+C0119,38,3626.34,34,6,4,La Paz,Estandar,Tecnico,2023-04-07,Bolivia,False,0
+C0120,41,4551.89,28,11,4,Santa Cruz,Estandar,Tecnico,2024-08-24,Bolivia,False,0
+C0121,30,4060.43,35,1,4,Potosí,Estandar,Universitario,2022-02-08,Bolivia,False,0
+C0122,33,4607.92,32,7,3,Oruro,Premium,Secundaria,2025-11-15,Bolivia,False,0
+C0123,18,1796.32,1,11,3,Potosí,Basico,Secundaria,2024-12-25,Bolivia,False,0
+C0124,29,4642.05,39,10,4,Cochabamba,Premium,Primaria,2025-03-04,Bolivia,False,0
+C0125,21,1520.53,5,12,3,La Paz,Estandar,Secundaria,2021-05-28,Bolivia,False,0
+C0126,41,4192.39,20,9,4,Santa Cruz,Basico,Tecnico,2023-11-10,Bolivia,False,0
+C0127,23,1743.11,2,15,3,Santa Cruz,Basico,Primaria,2023-08-09,Bolivia,False,0
+C0128,25,1471.71,2,19,4,Santa Cruz,Basico,Secundaria,2024-02-03,Bolivia,False,0
+C0129,28,1377.86,8,13,5,Cochabamba,Premium,Secundaria,2025-03-11,Bolivia,False,0
+C0130,43,4632.02,28,9,2,Cochabamba,Estandar,Universitario,2022-09-28,Bolivia,False,0
+C0131,24,1705.24,6,10,3,La Paz,Basico,Secundaria,2023-08-20,Bolivia,False,0
+C0132,57,8043.25,64,7,4,Santa Cruz,Premium,Universitario,2024-05-08,Bolivia,False,0
+C0133,38,4139.41,32,6,4,La Paz,Basico,Tecnico,2024-09-17,Bolivia,False,0
+C0134,21,2104.57,10,13,3,Santa Cruz,Estandar,Primaria,2024-10-18,Bolivia,False,0
+C0135,36,2763.14,32,8,4,Santa Cruz,Estandar,Secundaria,2022-08-30,Bolivia,False,0
+C0136,18,1395.91,12,10,4,Cochabamba,Estandar,Secundaria,2025-12-02,Bolivia,False,0
+C0137,48,8184.89,47,5,4,Cochabamba,Premium,Universitario,2021-01-18,Bolivia,False,0
+C0138,37,5120.54,28,10,5,La Paz,Estandar,Primaria,2023-06-06,Bolivia,False,0
+C0139,55,9902.69,47,5,2,Potosí,Premium,Universitario,2024-01-01,Bolivia,False,0
+C0140,31,2007.18,8,10,4,Santa Cruz,Estandar,Tecnico,2021-04-21,Bolivia,False,0
+C0141,32,20890.199999999997,30,8,4,Cochabamba,Premium,Universitario,2023-03-24,Bolivia,False,1
+C0142,40,3494.69,36,10,5,La Paz,Premium,Tecnico,2023-12-09,Bolivia,False,0
+C0143,48,10138.13,67,0,3,La Paz,Basico,Universitario,2023-12-30,Bolivia,False,0
+C0144,40,4236.71,31,5,3,Cochabamba,Estandar,Tecnico,2021-08-03,Bolivia,False,0
+C0145,37,4545.71,27,10,4,Oruro,Basico,Universitario,2022-05-15,Bolivia,False,0
+C0146,18,1749.33,11,15,3,Santa Cruz,Estandar,Primaria,2022-03-17,Bolivia,False,0
+C0147,28,1875.1,5,15,3,La Paz,Basico,Universitario,2024-02-26,Bolivia,False,0
+C0148,36,4299.62,30,13,5,Oruro,Estandar,Primaria,2022-08-15,Bolivia,False,0
+C0149,36,4689.99,36,9,2,Cochabamba,Basico,Universitario,2023-10-26,Bolivia,False,0
+C0150,20,2017.89,5,16,4,Oruro,Basico,Primaria,2024-08-08,Bolivia,False,0
+C0151,49,7191.68,65,11,4,La Paz,Premium,Secundaria,2024-12-06,Bolivia,False,0
+C0152,54,6297.64,64,3,4,Santa Cruz,Estandar,Primaria,2021-11-27,Bolivia,False,0
+C0153,23,2070.47,2,12,2,Oruro,Basico,Secundaria,2025-06-15,Bolivia,False,0
+C0154,39,4948.27,36,9,4,La Paz,Premium,Secundaria,2021-10-26,Bolivia,False,0
+C0155,25,1524.43,12,15,1,Santa Cruz,Estandar,Secundaria,2021-02-09,Bolivia,False,0
+C0156,43,3028.3,31,7,4,Potosí,Basico,Tecnico,2021-03-22,Bolivia,False,0
+C0157,23,1826.74,3,11,2,La Paz,Basico,Secundaria,2021-12-28,Bolivia,False,0
+C0158,32,4786.43,25,14,4,La Paz,Premium,Universitario,2025-04-21,Bolivia,False,0
+C0159,42,5332.48,27,9,4,Santa Cruz,Estandar,Universitario,2022-01-10,Bolivia,False,0
+C0160,51,10235.72,63,2,5,La Paz,Premium,Universitario,2024-06-02,Bolivia,False,0
+C0161,28,1699.64,2,16,3,La Paz,Basico,Primaria,2023-01-24,Bolivia,False,0
+C0162,54,8227.29,63,4,4,Cochabamba,Estandar,Tecnico,2021-03-13,Bolivia,False,0
+C0163,23,1803.09,1,13,3,Santa Cruz,Basico,Universitario,2023-03-11,Bolivia,False,0
+C0164,25,1719.2,7,15,4,La Paz,Estandar,Primaria,2021-02-20,Bolivia,False,0
+C0165,46,21363.06,31,5,4,La Paz,Basico,Tecnico,2023-05-08,Bolivia,False,1
+C0166,32,2353.16,23,15,3,Santa Cruz,Basico,Universitario,2023-10-03,Bolivia,False,0
+C0167,52,12043.86,52,9,4,Cochabamba,Premium,Universitario,2023-07-28,Bolivia,False,0
+C0168,53,11118.87,69,5,3,Santa Cruz,Premium,Tecnico,2022-05-24,Bolivia,False,0
+C0169,28,1551.37,9,13,4,Cochabamba,Estandar,Secundaria,2024-10-11,Bolivia,False,0
+C0170,49,10718.4,62,3,3,Potosí,Premium,Tecnico,2023-12-11,Bolivia,False,0
+C0171,25,1972.7,9,13,4,Santa Cruz,Basico,Tecnico,2022-04-04,Bolivia,False,0
+C0172,38,4478.8,33,7,4,La Paz,Estandar,Primaria,2023-02-22,Bolivia,False,0
+C0173,25,2137.41,7,13,5,Oruro,Basico,Primaria,2021-07-15,Bolivia,False,0
+C0174,49,10405.4,69,6,3,Cochabamba,Premium,Universitario,2025-07-20,Bolivia,False,0
+C0175,18,1999.8,5,10,3,La Paz,Basico,Secundaria,2024-09-17,Bolivia,False,0
+C0176,18,1971.96,15,16,5,La Paz,Basico,Secundaria,2022-06-03,Bolivia,False,0
+C0177,34,4414.7,26,7,5,Santa Cruz,Premium,Tecnico,2024-04-29,Bolivia,False,0
+C0178,50,6958.35,60,5,4,La Paz,Premium,Universitario,2024-05-07,Bolivia,False,0
+C0179,51,9619.16,54,1,4,La Paz,Estandar,Universitario,2024-01-03,Bolivia,False,0
+C0180,46,3849.6,33,11,4,La Paz,Estandar,Tecnico,2021-04-08,Bolivia,False,0
+C0181,56,7676.23,69,7,5,Cochabamba,Estandar,Universitario,2025-05-01,Bolivia,False,0
+C0182,48,11896.59,60,6,4,Cochabamba,Premium,Tecnico,2025-09-17,Bolivia,False,0
+C0183,39,5289.27,29,4,4,Cochabamba,Estandar,Tecnico,2025-10-20,Bolivia,False,0
+C0184,22,2166.99,1,16,2,La Paz,Basico,Secundaria,2025-11-01,Bolivia,False,0
+C0185,51,9863.68,59,5,4,La Paz,Premium,Universitario,2025-07-30,Bolivia,False,0
+C0186,39,5050.89,20,4,4,Santa Cruz,Estandar,Universitario,2024-08-23,Bolivia,False,0
+C0187,26,1803.25,3,14,3,Cochabamba,Estandar,Universitario,2021-04-13,Bolivia,False,0
+C0188,23,1854.76,9,15,2,Santa Cruz,Basico,Tecnico,2023-04-18,Bolivia,False,0
+C0189,42,3511.11,38,9,5,La Paz,Basico,Universitario,2022-03-18,Bolivia,False,0
+C0190,19,1907.19,25,14,3,La Paz,Basico,Secundaria,2022-01-31,Bolivia,False,0
+C0191,52,9586.05,56,5,4,La Paz,Estandar,Universitario,2025-02-04,Bolivia,False,0
+C0192,34,1448.28,17,18,3,Cochabamba,Basico,Secundaria,2025-01-02,Bolivia,False,0
+C0193,25,1786.18,9,17,2,Cochabamba,Premium,Secundaria,2023-07-29,Bolivia,False,0
+C0194,58,9386.39,59,0,3,Santa Cruz,Estandar,Universitario,2024-08-18,Bolivia,False,0
+C0195,24,2285.34,11,13,3,Cochabamba,Basico,Secundaria,2021-08-21,Bolivia,False,0
+C0196,26,2041.44,8,14,4,Cochabamba,Basico,Secundaria,2022-02-04,Bolivia,False,0
+C0197,38,4207.21,31,4,3,Cochabamba,Estandar,Secundaria,2025-03-29,Bolivia,False,0
+C0198,51,9854.52,58,4,5,La Paz,Premium,Secundaria,2023-03-24,Bolivia,False,0
+C0199,21,1811.94,1,17,3,Cochabamba,Basico,Secundaria,2023-09-11,Bolivia,False,0
+C0200,26,1745.21,1,11,3,La Paz,Estandar,Tecnico,2023-04-14,Bolivia,False,0
+C0201,49,7957.54,64,5,4,Cochabamba,Estandar,Universitario,2021-12-30,Bolivia,False,0
+C0202,55,9284.75,58,2,5,La Paz,Premium,Universitario,2025-01-27,Bolivia,False,0
+C0203,42,3729.96,26,6,3,Santa Cruz,Estandar,Tecnico,2024-09-26,Bolivia,False,0
+C0204,25,1462.41,8,18,2,Oruro,Estandar,Secundaria,2024-05-15,Bolivia,False,0
+C0205,23,1938.03,13,13,2,La Paz,Basico,Secundaria,2022-09-28,Bolivia,False,0
+C0206,26,1905.64,9,15,3,Santa Cruz,Basico,Tecnico,2024-03-03,Bolivia,False,0
+C0207,23,1317.59,4,9,2,Santa Cruz,Basico,Secundaria,2025-09-12,Bolivia,False,0
+C0208,42,4122.71,37,13,4,La Paz,Basico,Universitario,2024-03-15,Bolivia,False,0
+C0209,18,2068.84,17,16,3,Santa Cruz,Basico,Tecnico,2023-06-09,Bolivia,False,0
+C0210,37,4867.31,33,8,5,Santa Cruz,Estandar,Tecnico,2022-05-02,Bolivia,False,0
+C0211,30,4846.28,36,9,2,Oruro,Estandar,Universitario,2023-07-31,Bolivia,False,0
+C0212,32,4224.52,37,4,4,Potosí,Estandar,Secundaria,2022-11-01,Bolivia,False,0
+C0213,29,1571.84,15,17,2,La Paz,Basico,Tecnico,2024-01-06,Bolivia,False,0
+C0214,56,7955.73,64,3,4,Cochabamba,Premium,Universitario,2021-03-24,Bolivia,False,0
+C0215,35,4417.1,34,7,4,Cochabamba,Premium,Universitario,2021-12-09,Bolivia,False,0
+C0216,32,4438.95,33,7,2,La Paz,Basico,Tecnico,2024-11-17,Bolivia,False,0
+C0217,18,2147.58,1,13,3,La Paz,Basico,Tecnico,2022-11-17,Bolivia,False,0
+C0218,22,2096.99,12,16,5,Potosí,Basico,Universitario,2023-02-19,Bolivia,False,0
+C0219,62,9311.57,52,5,4,La Paz,Premium,Tecnico,2023-09-07,Bolivia,False,0
+C0220,26,1464.06,3,16,3,Cochabamba,Basico,Tecnico,2023-02-28,Bolivia,False,0
+C0221,22,1713.84,16,14,4,Santa Cruz,Basico,Tecnico,2024-09-27,Bolivia,False,0
+C0222,40,4336.86,35,9,4,La Paz,Estandar,Tecnico,2022-03-18,Bolivia,False,0
+C0223,32,4072.69,39,7,3,Cochabamba,Estandar,Universitario,2024-09-27,Bolivia,False,0
+C0224,51,8676.5,58,10,2,Potosí,Premium,Tecnico,2022-01-12,Bolivia,False,0
+C0225,24,1868.28,1,10,4,Cochabamba,Basico,Secundaria,2022-10-30,Bolivia,False,0
+C0226,52,8781.86,59,7,4,La Paz,Premium,Secundaria,2023-11-25,Bolivia,False,0
+C0227,27,1630.42,9,17,2,La Paz,Basico,Secundaria,2025-05-14,Bolivia,False,0
+C0228,39,4396.22,30,6,4,Oruro,Premium,Universitario,2022-02-23,Bolivia,False,0
+C0229,41,3946.74,37,14,3,La Paz,Basico,Tecnico,2023-11-24,Bolivia,False,0
+C0230,21,1865.91,6,16,3,Cochabamba,Basico,Secundaria,2021-04-26,Bolivia,False,0
+C0231,28,1873.77,10,16,4,La Paz,Estandar,Secundaria,2021-05-16,Bolivia,False,0
+C0232,45,3482.16,24,8,3,Cochabamba,Estandar,Tecnico,2024-10-13,Bolivia,False,0
+C0233,48,8814.23,63,3,5,Oruro,Premium,Universitario,2024-07-18,Bolivia,False,0
+C0234,34,5105.8,30,7,3,Cochabamba,Estandar,Universitario,2022-11-09,Bolivia,False,0
+C0235,57,7844.04,56,5,4,Potosí,Premium,Secundaria,2024-01-27,Bolivia,False,0
+C0236,51,6483.77,59,8,5,La Paz,Premium,Universitario,2022-11-16,Bolivia,False,0
+C0237,44,3027.04,29,8,5,Cochabamba,Estandar,Tecnico,2022-05-15,Bolivia,False,0
+C0238,50,9541.48,58,2,4,Oruro,Premium,Universitario,2023-02-16,Bolivia,False,0
+C0239,30,1808.35,19,16,2,Cochabamba,Basico,Secundaria,2022-07-16,Bolivia,False,0
+C0240,25,1768.25,7,16,3,La Paz,Basico,Secundaria,2025-01-07,Bolivia,False,0
+C0241,53,11230.22,59,6,4,Oruro,Estandar,Tecnico,2023-01-12,Bolivia,False,0
+C0242,58,5691.21,47,6,4,Cochabamba,Premium,Universitario,2022-08-01,Bolivia,False,0
+C0243,23,1906.9,3,13,3,Cochabamba,Basico,Secundaria,2023-08-24,Bolivia,False,0
+C0244,34,5183.71,28,6,4,Potosí,Premium,Tecnico,2024-09-26,Bolivia,False,0
+C0245,36,3489.5,26,6,4,La Paz,Estandar,Universitario,2022-05-08,Bolivia,False,0
+C0246,54,8958.78,68,0,3,La Paz,Estandar,Universitario,2025-08-19,Bolivia,False,0
+C0247,32,3725.68,29,9,3,La Paz,Estandar,Secundaria,2023-04-15,Bolivia,False,0
+C0248,41,3636.56,38,8,5,Cochabamba,Premium,Universitario,2024-04-04,Bolivia,False,0
+C0249,22,1711.91,8,13,2,La Paz,Basico,Tecnico,2025-09-20,Bolivia,False,0
+C0250,43,5099.32,30,1,4,Santa Cruz,Basico,Secundaria,2023-02-17,Bolivia,False,0
+C0251,28,5357.55,29,5,3,La Paz,Basico,Tecnico,2021-12-26,Bolivia,False,0
+C0252,49,9021.29,60,7,4,Santa Cruz,Basico,Tecnico,2024-09-08,Bolivia,False,0
+C0253,31,5400.19,40,6,3,La Paz,Estandar,Universitario,2021-01-12,Bolivia,False,0
+C0254,21,1809.61,1,15,4,Cochabamba,Premium,Secundaria,2023-04-05,Bolivia,False,0
+C0255,25,2273.5,1,11,4,La Paz,Basico,Secundaria,2025-10-30,Bolivia,False,0
+C0256,37,4141.22,27,12,3,Santa Cruz,Estandar,Secundaria,2023-01-16,Bolivia,False,0
+C0257,51,9686.76,60,4,5,Cochabamba,Estandar,Universitario,2024-05-16,Bolivia,False,0
+C0258,23,1898.68,12,15,3,Cochabamba,Basico,Universitario,2023-08-04,Bolivia,False,0
+C0259,25,2658.29,11,20,3,Oruro,Estandar,Secundaria,2022-01-22,Bolivia,False,0
+C0260,34,4736.31,28,12,4,Cochabamba,Estandar,Universitario,2022-07-26,Bolivia,False,0
+C0261,27,1609.04,14,13,3,La Paz,Basico,Universitario,2023-08-01,Bolivia,False,0
+C0262,55,10880.82,66,3,5,Oruro,Premium,Universitario,2021-07-07,Bolivia,False,0
+C0263,26,1702.31,9,13,3,La Paz,Premium,Secundaria,2023-01-17,Bolivia,False,0
+C0264,26,1667.77,14,15,3,La Paz,Basico,Tecnico,2023-01-17,Bolivia,False,0
+C0265,53,10794.76,62,4,4,Cochabamba,Estandar,Secundaria,2025-02-11,Bolivia,False,0
+C0266,32,1808.39,5,13,3,La Paz,Basico,Secundaria,2021-08-11,Bolivia,False,0
+C0267,24,1875.22,12,18,4,La Paz,Basico,Tecnico,2025-02-25,Bolivia,False,0
+C0268,23,1803.78,9,14,4,Santa Cruz,Basico,Secundaria,2023-01-09,Bolivia,False,0
+C0269,21,1890.88,8,20,5,La Paz,Estandar,Secundaria,2024-03-18,Bolivia,False,0
+C0270,20,1914.74,17,14,5,Santa Cruz,Estandar,Secundaria,2023-09-30,Bolivia,False,0
+C0271,19,1277.02,1,18,2,Oruro,Estandar,Tecnico,2022-06-24,Bolivia,False,0
+C0272,20,1979.97,1,15,3,Santa Cruz,Estandar,Tecnico,2025-08-03,Bolivia,False,0
+C0273,24,1534.85,1,16,2,Santa Cruz,Basico,Secundaria,2022-02-09,Bolivia,False,0
+C0274,39,3291.35,28,6,3,Santa Cruz,Estandar,Universitario,2021-03-07,Bolivia,False,0
+C0275,38,4163.2,28,6,3,Potosí,Estandar,Secundaria,2024-09-12,Bolivia,False,0
+C0276,21,1822.67,1,15,2,La Paz,Basico,Secundaria,2024-01-24,Bolivia,False,0
+C0277,28,1612.75,2,16,2,La Paz,Estandar,Secundaria,2025-05-22,Bolivia,False,0
+C0278,41,4723.55,25,8,4,Cochabamba,Estandar,Universitario,2023-04-04,Bolivia,False,0
+C0279,51,7587.4,75,1,3,Cochabamba,Premium,Tecnico,2021-01-31,Bolivia,False,0
+C0280,49,8920.11,71,1,5,La Paz,Premium,Tecnico,2021-02-06,Bolivia,False,0
+C0281,26,1642.08,6,10,2,Santa Cruz,Basico,Primaria,2023-02-19,Bolivia,False,0
+C0282,25,1787.42,6,10,5,La Paz,Basico,Tecnico,2022-03-26,Bolivia,False,0
+C0283,18,1875.29,1,14,3,Oruro,Basico,Secundaria,2025-07-18,Bolivia,False,0
+C0284,24,1527.87,1,17,3,La Paz,Basico,Secundaria,2021-08-02,Bolivia,False,0
+C0285,39,4656.3,29,8,3,La Paz,Estandar,Universitario,2025-05-05,Bolivia,False,0
+C0286,34,4239.69,24,2,5,La Paz,Basico,Primaria,2022-01-26,Bolivia,False,0
+C0287,25,1289.17,7,14,4,La Paz,Estandar,Secundaria,2021-08-03,Bolivia,False,0
+C0288,18,1271.18,1,14,3,La Paz,Basico,Secundaria,2022-05-10,Bolivia,False,0
+C0289,43,4192.24,25,13,3,La Paz,Basico,Universitario,2021-09-17,Bolivia,False,0
+C0290,29,1740.34,9,10,3,La Paz,Estandar,Secundaria,2022-12-24,Bolivia,False,0
+C0291,51,9352.63,62,3,3,La Paz,Estandar,Tecnico,2022-08-18,Bolivia,False,0
+C0292,25,1792.44,11,18,4,Cochabamba,Estandar,Secundaria,2023-08-11,Bolivia,False,0
+C0293,42,9821.42,52,5,5,Cochabamba,Premium,Universitario,2023-08-25,Bolivia,False,0
+C0294,19,2055.87,13,15,3,La Paz,Basico,Tecnico,2021-01-02,Bolivia,False,0
+C0295,51,7916.68,55,4,2,La Paz,Premium,Secundaria,2021-08-13,Bolivia,False,0
+C0296,48,7829.94,64,5,4,La Paz,Premium,Tecnico,2021-10-19,Bolivia,False,0
+C0297,55,7942.01,60,6,5,La Paz,Premium,Universitario,2021-12-17,Bolivia,False,0
+C0298,60,9911.71,52,2,5,La Paz,Premium,Primaria,2021-06-18,Bolivia,False,0
+C0299,47,11274.05,58,6,5,Santa Cruz,Premium,Tecnico,2022-07-21,Bolivia,False,0
+C0300,35,3928.26,32,5,3,Potosí,Estandar,Tecnico,2023-09-17,Bolivia,False,0

@@ -1,0 +1,6 @@
+﻿family,algorithm,parameter,status,values_tried,values_fitted,min_value,max_value,reason
+clustering,kmeans,n_clusters,barrido,7,7,2.0,8.0,
+clustering,kprototypes,n_clusters,omitido,0,0,,,"el ajuste principal tardó 121 s (límite: 30 s, sweeps.max_fit_seconds) y el barrido lo ajustaría muchas veces."
+dimensionality_reduction,pca,n_components,barrido,4,4,1.0,4.0,
+dimensionality_reduction,nmf,n_components,barrido,4,4,1.0,4.0,
+dimensionality_reduction,truncated_svd,n_components,barrido,10,10,1.0,10.0,

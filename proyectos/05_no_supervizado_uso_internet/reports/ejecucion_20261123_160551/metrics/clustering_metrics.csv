@@ -1,0 +1,12 @@
+﻿algorithm,key,metric,value,status,reason,direction,evaluation_space,noise_policy,n_evaluated,note
+kmeans,silhouette,Silhouette,0.2655237729629873,calculada,,mayor es mejor,matriz_preparada_euclidean,no_aplica,5032,
+kmeans,davies_bouldin,Davies-Bouldin,1.3876292017710574,calculada,,menor es mejor,matriz_preparada_euclidean,no_aplica,5032,
+kmeans,calinski_harabasz,Calinski-Harabasz,1486.0561398303246,calculada,,mayor es mejor,matriz_preparada_euclidean,no_aplica,5032,
+kmeans,cost,inercia,19327.506565848977,calculada,,menor es mejor,matriz_preparada_euclidean,no_aplica,5032,no comparable entre algoritmos ni entre distintos k
+kprototypes,silhouette,Silhouette,0.5305478817474253,calculada,,mayor es mejor,disimilitud_kprototypes,no_aplica,5032,disimilitud con diferencias al cuadrado (no es una métrica)
+kprototypes,davies_bouldin,Davies-Bouldin,,no_aplica,exige un espacio euclídeo; este algoritmo se evalúa en 'disimilitud_kprototypes',menor es mejor,disimilitud_kprototypes,no_aplica,5032,
+kprototypes,calinski_harabasz,Calinski-Harabasz,,no_aplica,exige un espacio euclídeo; este algoritmo se evalúa en 'disimilitud_kprototypes',mayor es mejor,disimilitud_kprototypes,no_aplica,5032,
+kprototypes,cost,coste de K-Prototypes,12334.140244761893,calculada,,menor es mejor,disimilitud_kprototypes,no_aplica,5032,no comparable entre algoritmos ni entre distintos k
+dbscan,silhouette,Silhouette,0.0254661846662898,calculada,,mayor es mejor,matriz_preparada_euclidean,excluido,4655,
+dbscan,davies_bouldin,Davies-Bouldin,0.9488390411824655,calculada,,menor es mejor,matriz_preparada_euclidean,excluido,4655,supone grupos convexos: poco fiable con agrupamientos por densidad
+dbscan,calinski_harabasz,Calinski-Harabasz,29.589340659782945,calculada,,mayor es mejor,matriz_preparada_euclidean,excluido,4655,supone grupos convexos: poco fiable con agrupamientos por densidad

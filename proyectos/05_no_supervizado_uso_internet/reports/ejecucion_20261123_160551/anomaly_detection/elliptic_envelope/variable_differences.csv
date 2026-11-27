@@ -1,0 +1,5 @@
+﻿variable,tipo,medida,valor,efecto,media_normales,media_marcadas,mediana_normales,mediana_marcadas,categoria_mas_sobrerrepresentada,proporcion_marcadas,proporcion_normales,cociente,orden_en_su_tipo
+q039_megas_consume_promedio_cantidad,numérica,diferencia estandarizada (d),8.721292729127779,8.721292729127779,121.83284518828452,1917.861111111111,55.0,2000.0,,,,,1.0
+q038_paga_mes_promedio_servicio_internet,numérica,diferencia estandarizada (d),1.5547341508701855,1.5547341508701855,69.63765690376569,133.1031746031746,60.0,130.0,,,,,2.0
+q043_promedio_dias_semana_utiliza_internet,numérica,diferencia estandarizada (d),0.15430283784821563,0.15430283784821563,5.100627615062762,5.420634920634921,6.0,7.0,,,,,3.0
+q102_promedio_dias_semana_utiliza_redes,numérica,diferencia estandarizada (d),0.018370314991814157,0.018370314991814157,4.855020920502092,4.896825396825397,5.0,6.0,,,,,4.0

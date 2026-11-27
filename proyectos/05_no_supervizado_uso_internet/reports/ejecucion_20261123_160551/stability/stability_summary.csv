@@ -1,0 +1,12 @@
+﻿family,algorithm,status,n_runs,primary_measure,primary_mean,primary_min,level,identical_runs,reason
+clustering,kmeans,evaluada,5,ari,1.0,1.0,alta,True,
+clustering,kprototypes,no_ejecutada,0,ari,,,no calculable,False,"El ajuste principal tardó 121 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+clustering,dbscan,determinista,0,ari,,,determinista,False,"No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+dimensionality_reduction,pca,evaluada,5,neighbor_overlap,1.0,1.0,alta,True,
+dimensionality_reduction,tsne,no_ejecutada,0,neighbor_overlap,,,no calculable,False,"El ajuste principal tardó 79 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+dimensionality_reduction,nmf,evaluada,5,neighbor_overlap,0.9936299999999999,0.9923333333333333,alta,False,
+dimensionality_reduction,truncated_svd,evaluada,5,neighbor_overlap,0.9979133333333333,0.9965666666666666,alta,False,
+anomaly_detection,isolation_forest,evaluada,5,jaccard_flagged,0.806476144043297,0.7622377622377622,moderada,False,
+anomaly_detection,local_outlier_factor,determinista,0,jaccard_flagged,,,determinista,False,"No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+anomaly_detection,one_class_svm,determinista,0,jaccard_flagged,,,determinista,False,"No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+anomaly_detection,elliptic_envelope,evaluada,5,jaccard_flagged,0.9874446349686121,0.96875,alta,False,

@@ -1,0 +1,33 @@
+{
+  "algorithm": "dbscan",
+  "params_used": {
+    "eps": 1.5,
+    "min_samples": 5,
+    "metric": "euclidean"
+  },
+  "params_library_defaults_not_set": {
+    "metric_params": null,
+    "algorithm": "auto",
+    "leaf_size": 30,
+    "p": null,
+    "n_jobs": null
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": false,
+    "only_fit_predict": true,
+    "needs_refit": true,
+    "reusable": false,
+    "limitations": "Solo ofrece fit_predict: no asigna observaciones nuevas. Con datos nuevos hay que volver a ejecutarlo y los grupos (y el ruido) pueden cambiar.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "n_core_samples": 4468,
+    "noise_pct": 7.492050874403816
+  },
+  "warnings": []
+}

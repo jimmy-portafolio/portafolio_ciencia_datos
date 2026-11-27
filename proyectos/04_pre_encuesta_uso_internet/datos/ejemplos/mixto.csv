@@ -1,0 +1,609 @@
+id_venta,fecha_venta,sucursal,departamento,codigo_departamento,producto,categoria_producto,cantidad,precio_unitario,descuento_pct,monto_total,edad_cliente,genero,estado_transaccion
+500388,2025-10-03,Sucursal Sur,La Paz,2,Aceite,Alimentos,3,42.81,5.0,122.01,40.0,Masculino,Completada
+500469,2025-01-15,Sucursal Centro,Santa Cruz,7,Agua,Bebidas,3,15.77,0.0,47.31,37.0,Femenino,Pendiente
+500584,2025-10-10,Sucursal Norte,Potosí ,5,Aceite,Alimentos,6,27.71,5.0,157.95,31.0,Femenino,Cancelada
+500067,2025-09-15,Sucursal Norte,Potosí ,5,Shampoo,Higiene,10,16.64,10.0,149.76,33.0,Otro,Completada
+500563,2025-07-31,Sucursal Norte,La Paz,2,Arroz,Alimentos,6,10.68,0.0,64.08,55.0,Masculino,Devuelta
+500065,2025-07-18,Sucursal Norte,Oruro,4,Harina,Alimentos,8,5.99,15.0,40.73,35.0,Femenino,Completada
+500051,2025-09-14,Sucursal Sur,Oruro,4,Lejía,Limpieza,7,34.14,0.0,238.98,34.0,Masculino,Devuelta
+500026,2025-08-20,Sucursal Centro,La Paz,2,Aceite,Alimentos,6,60.67,5.0,345.82,30.0,Masculino,Pendiente
+500390,2025-09-02,Sucursal Norte,,2,Gaseosa,Bebidas,7,26.87,0.0,,32.0,Masculino,Cancelada
+500576,2025-02-08,Sucursal Norte,Santa Cruz,7,Balde,Hogar,6,13.55,0.0,81.3,,Masculino,Completada
+500163,2025-09-17,Sucursal Norte,Santa Cruz,7,Arroz,Alimentos,6,9.3,150.0,53.01,43.0,Masculino,Completada
+500520,2025-01-11,Sucursal Centro,Santa Cruz,7,Jabón,Limpieza,4,25.64,5.0,97.43,56.0,,Completada
+500450,2025-03-23,Sucursal Norte,Cochabamba,3,Escoba,Hogar,4,15.25,10.0,54.9,48.0,Masculino,Cancelada
+500541,2025-11-09,Sucursal Norte,La Paz,2,Agua,Bebidas,5,16.33,0.0,81.65,55.0,Femenino,Completada
+500489,2025-10-20,Sucursal Norte,La Paz,2,Arroz,Alimentos,5,11.41,0.0,57.05,,Femenino,Completada
+500524,2025-05-26,Sucursal Norte,Potosí,5,Lejía,Limpieza,9,13.82,0.0,124.38,36.0,Masculino,Cancelada
+500367,2025-01-19,Sucursal Sur,La Paz,2,Shampoo,Higiene,6,31.47,0.0,188.82,,Masculino,Completada
+500265,2026-02-21,Sucursal Norte,La Paz ,2,Jugo,Bebidas,7,10.46,0.0,73.22,18.0,Masculino,Completada
+500081,2025-03-09,Sucursal Sur,Oruro,4,Aceite,Alimentos,6,,0.0,18000.0,63.0,Masculino,Completada
+500523,2025-03-11,Sucursal Norte,SANTA CRUZ,7,Pasta dental,Higiene,6,6.69,0.0,40.14,35.0,Femenino,Completada
+500287,2026-03-19,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,4,22.67,0.0,90.68,23.0,Masculino,Completada
+500434,2025-08-02,Sucursal Centro,santa cruz,7,Harina,Alimentos,6,10.96,10.0,59.18,30.0,Masculino,Completada
+500334,2025-12-28,Sucursal Norte,Potosí,5,Aceite,Alimentos,5,17.77,20.0,71.08,48.0,Femenino,Completada
+500075,2025-12-18,Sucursal Norte,La Paz,2,Aceite,Alimentos,5,15.7,0.0,78.5,54.0,Femenino,Completada
+500182,2025-05-29,Sucursal Centro,La Paz,2,Lejía,Limpieza,5,7.37,15.0,31.32,,Masculino,Completada
+500191,2025-12-21,Sucursal Sur,La Paz,2,Jabón,Limpieza,11,13.03,0.0,143.33,31.0,Femenino,Devuelta
+500359,2026-04-27,Sucursal Norte,Santa Cruz,7,Aceite,Alimentos,10,29.0,0.0,290.0,40.0,Femenino,Completada
+500164,2026-03-21,Sucursal Centro,Santa Cruz,7,Jabón,Limpieza,7,10.83,0.0,75.81,47.0,Masculino,Completada
+500544,2026-01-25,Sucursal Sur,Santa Cruz,7,Lejía,Limpieza,6,27.23,0.0,163.38,59.0,Masculino,Completada
+500285,2026-01-27,Sucursal Sur,Tarija,6,Harina,Alimentos,4,27.91,0.0,111.64,39.0,Femenino,Completada
+500472,2025-03-29,Sucursal Norte,Tarija,6,Jabón,Limpieza,4,8.13,5.0,30.89,33.0,Otro,Completada
+500357,2025-11-23,Sucursal Centro,Chuquisaca,1,Aceite,Alimentos,7,26.06,0.0,182.42,34.0,Masculino,Completada
+500577,2026-04-21,Sucursal Sur,Cochabamba,3,Arroz,Alimentos,10,8.88,0.0,88.8,36.0,Femenino,Completada
+500110,2025-10-13,Sucursal Centro,Oruro,4,Jugo,Bebidas,6,18.21,0.0,109.26,38.0,Masculino,Completada
+500093,2025-03-29,Sucursal Norte,Potosí,5,Jugo,Bebidas,4,20.06,15.0,68.2,38.0,Masculino,Pendiente
+500317,2025-06-30,Sucursal Centro,Santa Cruz,7,Jabón,Limpieza,5,36.09,20.0,144.36,48.0,Femenino,Completada
+500473,2025-08-17,Sucursal Sur,Santa Cruz ,7,Escoba,Hogar,3,21.25,0.0,63.75,,Masculino,Cancelada
+500398,2026-03-12,Sucursal Norte,Tarija,6,Gaseosa,Bebidas,3,45.19,5.0,128.79,25.0,Masculino,Completada
+500267,2025-06-08,Sucursal Centro,La Paz,2,Jugo,Bebidas,6,17.93,5.0,102.2,26.0,Otro,Completada
+500372,2026-02-03,Sucursal Centro,La Paz,2,Agua,Bebidas,9,,10.0,102.79,42.0,Masculino,Completada
+500234,2025-04-21,Sucursal Sur,Oruro,4,Gaseosa,Bebidas,6,33.66,5.0,191.86,52.0,,Completada
+500375,2025-12-31,Sucursal Sur,Potosí,5,Gaseosa,Bebidas,7,15.03,5.0,99.95,33.0,Masculino,Cancelada
+500320,2025-02-14,Sucursal Sur,Cochabamba,3,Shampoo,Higiene,6,21.11,0.0,126.66,41.0,Masculino,Devuelta
+500112,2026-01-10,Sucursal Sur,cochabamba,3,Pasta dental,Higiene,5,26.14,0.0,130.7,45.0,Femenino,Completada
+500159,2026-01-28,Sucursal Norte,Tarija,6,Arroz,Alimentos,2,23.68,0.0,47.36,44.0,Otro,Cancelada
+500251,2026-01-09,Sucursal Centro,cochabamba,3,Jabón,Limpieza,9,21.26,5.0,181.77,43.0,Masculino,Completada
+500315,2025-10-09,Sucursal Centro,Santa Cruz,7,Agua,Bebidas,11,26.35,0.0,289.85,33.0,Femenino,Completada
+500132,2025-05-15,Sucursal Centro,Cochabamba,3,Lejía,Limpieza,4,16.27,10.0,58.57,39.0,Femenino,Pendiente
+500224,2026-04-28,Sucursal Centro,COCHABAMBA,3,Detergente,Limpieza,7,26.58,15.0,158.15,32.0,,Completada
+500548,2026-05-12,Sucursal Sur,Oruro,4,Pasta dental,Higiene,3,12.45,10.0,33.61,48.0,Masculino,Completada
+500319,2025-07-25,Sucursal Sur,La Paz,2,Agua,Bebidas,3,13.13,5.0,37.42,19.0,Masculino,Pendiente
+500273,2025-07-20,Sucursal Norte,COCHABAMBA,3,Balde,Hogar,8,,20.0,103.81,18.0,Masculino,Completada
+500228,2025-08-09,Sucursal Sur,Santa Cruz,7,Aceite,Alimentos,7,17.43,0.0,122.01,43.0,Femenino,Completada
+500174,2026-01-26,Sucursal Sur,Cochabamba,3,Detergente,Limpieza,4,18.81,10.0,67.72,42.0,Masculino,Completada
+500408,2026-04-22,Sucursal Sur,Beni,8,Arroz,Alimentos,7,33.67,-10.0,200.34,23.0,Femenino,Completada
+500059,2026-01-19,Sucursal Norte,santa cruz,7,Agua,Bebidas,3,10.32,10.0,27.86,,Femenino,Completada
+500401,2026-04-05,Sucursal Norte,Cochabamba,3,Jugo,Bebidas,4,28.9,0.0,115.6,,Femenino,Completada
+500562,2025-07-02,Sucursal Norte,Santa Cruz,7,Gaseosa,Bebidas,7,70.91,5.0,471.55,41.0,Masculino,Completada
+500471,2026-01-12,Sucursal Norte,COCHABAMBA,3,Gaseosa,Bebidas,8,,5.0,153.52,49.0,Femenino,Pendiente
+500158,2026-01-16,Sucursal Centro,Cochabamba ,3,Azúcar,Alimentos,4,26.87,0.0,107.48,37.0,Masculino,Completada
+500466,2025-10-17,Sucursal Centro,la paz,2,Azúcar,Alimentos,3,26.39,0.0,79.17,19.0,Femenino,Completada
+500109,2025-04-18,Sucursal Norte,Potosí,5,Azúcar,Alimentos,5,24.76,5.0,117.61,24.0,Masculino,Completada
+500321,2025-07-02,Sucursal Sur,Potosí,5,Azúcar,Alimentos,7,46.47,15.0,276.5,35.0,Otro,Completada
+500279,2026-04-19,Sucursal Centro,COCHABAMBA,3,Jugo,Bebidas,13,22.85,0.0,297.05,30.0,,Completada
+500177,2025-12-05,Sucursal Centro,Cochabamba,3,Balde,Hogar,6,21.74,0.0,130.44,34.0,Masculino,Pendiente
+500079,2026-01-27,Sucursal Norte,La Paz,2,Arroz,Alimentos,4,21.09,15.0,71.71,45.0,Masculino,Cancelada
+500160,2025-02-07,Sucursal Centro,la paz,2,Shampoo,Higiene,5,13.23,10.0,59.54,34.0,Femenino,Pendiente
+500580,2025-01-22,Sucursal Sur,La Paz,2,Harina,Alimentos,5,38.9,5.0,184.77,21.0,Femenino,Cancelada
+500152,2026-02-14,Sucursal Norte,Santa Cruz ,7,Balde,Hogar,5,29.75,5.0,141.31,43.0,Femenino,Completada
+500585,2025-01-26,Sucursal Norte,Oruro ,4,Gaseosa,Bebidas,4,11.38,15.0,38.69,38.0,,Completada
+500127,2025-12-25,Sucursal Centro,Cochabamba,3,Escoba,Hogar,5,80.89,0.0,404.45,37.0,Femenino,Completada
+500166,2026-02-11,Sucursal Norte,La Paz,2,Aceite,Alimentos,2,32.58,0.0,65.16,20.0,Masculino,Completada
+500295,2025-05-02,Sucursal Centro,Potosí,5,Aceite,Alimentos,5,24.41,5.0,115.95,50.0,Femenino,Completada
+500587,2025-03-06,Sucursal Norte,Santa Cruz,7,Gaseosa,Bebidas,5,72.37,0.0,361.85,44.0,Masculino,Completada
+500599,2026-01-14,Sucursal Sur,La Paz,2,Pasta dental,Higiene,4,17.23,5.0,65.47,48.0,Masculino,Completada
+500597,2026-04-08,Sucursal Norte,Beni,8,Gaseosa,Bebidas,11,21.75,0.0,239.25,37.0,Masculino,Completada
+500057,2026-02-07,Sucursal Sur,Santa Cruz,7,Pasta dental,Higiene,3,22.63,5.0,64.5,30.0,Otro,Completada
+500033,,Sucursal Centro,La Paz,2,Balde,Hogar,7,13.93,0.0,97.51,58.0,Masculino,Completada
+500527,2025-08-22,Sucursal Centro,Oruro,4,Lejía,Limpieza,6,25.4,0.0,152.4,33.0,Masculino,Completada
+500440,2025-01-30,Sucursal Centro,Beni,8,Harina,Alimentos,5,28.52,10.0,128.34,36.0,Masculino,Pendiente
+500168,2025-08-08,Sucursal Centro,La Paz,2,Pasta dental,Higiene,3,14.58,10.0,39.37,36.0,Femenino,Completada
+500017,2026-05-08,Sucursal Centro,La Paz,2,Azúcar,Alimentos,6,14.73,5.0,83.96,,Femenino,Completada
+500277,2026-02-23,Sucursal Sur,Cochabamba,3,Shampoo,Higiene,8,26.58,0.0,212.64,,Masculino,Pendiente
+500006,2025-02-05,Sucursal Centro,La Paz,2,Azúcar,Alimentos,7,30.09,0.0,210.63,22.0,Masculino,Devuelta
+500211,2025-08-15,Sucursal Centro,TARIJA,6,Gaseosa,Bebidas,5,17.02,120.0,68.08,36.0,Femenino,Completada
+500197,2025-10-11,Sucursal Sur,La Paz,2,Pasta dental,Higiene,6,20.64,5.0,117.65,29.0,Femenino,Cancelada
+500150,2025-03-18,Sucursal Norte,Oruro,4,Azúcar,Alimentos,5,34.43,15.0,146.33,39.0,Femenino,Completada
+500583,2026-02-02,Sucursal Centro,Tarija,6,Gaseosa,Bebidas,8,54.58,0.0,436.64,43.0,Otro,Completada
+500454,2025-01-15,Sucursal Norte,La Paz,2,Jabón,Limpieza,4,30.52,10.0,109.87,22.0,Masculino,Completada
+500389,2026-04-05,Sucursal Sur,La Paz ,2,Agua,Bebidas,4,18.47,0.0,31000.0,36.0,Femenino,Completada
+500028,2025-10-17,Sucursal Centro,tarija,6,Arroz,Alimentos,9,23.07,0.0,207.63,27.0,Masculino,Completada
+500201,2025-01-29,Sucursal Norte,Santa Cruz,7,Gaseosa,Bebidas,6,37.57,5.0,214.15,31.0,Femenino,Completada
+500550,2025-05-19,Sucursal Norte,la paz,2,Jugo,Bebidas,2,14.62,0.0,29.24,37.0,Masculino,Completada
+500013,2025-05-07,Sucursal Sur,Santa Cruz,7,Arroz,Alimentos,2,19.62,0.0,39.24,57.0,Femenino,Completada
+500108,2025-06-27,Sucursal Centro,Cochabamba,3,Aceite,Alimentos,8,10.99,0.0,87.92,30.0,Masculino,Cancelada
+500214,2025-08-14,Sucursal Sur,Chuquisaca,1,Azúcar,Alimentos,4,29.63,0.0,118.52,27.0,Masculino,Pendiente
+500042,2026-02-20,Sucursal Sur,la paz,2,Escoba,Hogar,8,21.38,0.0,171.04,38.0,Femenino,Completada
+500510,2025-01-23,Sucursal Centro,La Paz,2,Jabón,Limpieza,5,15.9,0.0,79.5,26.0,Masculino,Cancelada
+500009,2025-03-05,Sucursal Norte,Cochabamba,3,Lámpara,Hogar,3,14.87,5.0,42.38,,Masculino,Completada
+500255,2025-10-31,Sucursal Sur,Santa Cruz,7,Jabón,Limpieza,7,42.97,0.0,300.79,39.0,Masculino,Completada
+500387,2025-11-01,Sucursal Centro,Santa Cruz,7,Azúcar,Alimentos,3,25.52,5.0,72.73,51.0,Femenino,Completada
+500421,2025-03-04,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,9,15.3,10.0,123.93,54.0,Masculino,Completada
+500085,2026-02-18,Sucursal Sur,Santa Cruz,7,Harina,Alimentos,4,58.5,0.0,234.0,28.0,Femenino,Completada
+500528,2025-07-18,Sucursal Norte,Cochabamba,3,Shampoo,Higiene,5,43.4,20.0,173.6,54.0,Masculino,Pendiente
+500496,2025-12-30,Sucursal Sur,La Paz,2,Arroz,Alimentos,8,4.37,0.0,34.96,39.0,Masculino,Completada
+500031,2025-03-13,Sucursal Centro,LA PAZ,2,Agua,Bebidas,5,31.26,0.0,156.3,45.0,Masculino,Completada
+500508,2025-05-29,Sucursal Centro,Oruro,4,Jugo,Bebidas,12,14.32,15.0,146.06,18.0,Masculino,Completada
+500503,2025-08-26,Sucursal Sur,Cochabamba,3,Balde,Hogar,7,16.82,5.0,111.85,35.0,Masculino,Completada
+500280,2025-10-14,Sucursal Sur,Santa Cruz ,7,Arroz,Alimentos,6,8.38,5.0,47.77,35.0,Masculino,Completada
+500546,2026-03-01,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,10,39.54,0.0,395.4,47.0,Masculino,Cancelada
+500568,2025-06-05,Sucursal Centro,Beni,8,Arroz,Alimentos,7,9.01,0.0,63.07,39.0,Femenino,Completada
+500001,2025-11-23,Sucursal Norte,SANTA CRUZ,7,Harina,Alimentos,4,10.96,0.0,43.84,40.0,Masculino,Completada
+500205,,Sucursal Centro,La Paz,2,Escoba,Hogar,8,9.02,5.0,68.55,39.0,Femenino,Pendiente
+500208,2026-04-19,Sucursal Centro,ORURO,4,Lejía,Limpieza,5,14.73,20.0,58.92,37.0,Masculino,Completada
+500365,2025-06-06,Sucursal Norte,LA PAZ,2,Aceite,Alimentos,7,26.07,15.0,155.12,51.0,Femenino,Completada
+500396,2025-06-02,Sucursal Centro,Santa Cruz,7,Jabón,Limpieza,9,19.39,0.0,174.51,43.0,Femenino,Completada
+500252,2025-12-23,Sucursal Sur,TARIJA,6,Shampoo,Higiene,6,19.54,0.0,117.24,46.0,Femenino,Completada
+500257,2025-03-15,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,5,43.37,0.0,216.85,18.0,Femenino,Completada
+500559,2025-07-01,Sucursal Sur,Cochabamba,3,Arroz,Alimentos,7,24.58,5.0,163.46,54.0,Femenino,Completada
+500370,2026-05-02,Sucursal Norte,La Paz,2,Harina,Alimentos,7,22.64,0.0,158.48,42.0,Femenino,Pendiente
+500019,2025-08-12,Sucursal Sur,Tarija,6,Lámpara,Hogar,4,25.22,0.0,100.88,39.0,Femenino,Cancelada
+500176,2025-12-19,Sucursal Centro,SANTA CRUZ,7,Pasta dental,Higiene,7,22.0,0.0,154.0,30.0,Masculino,Completada
+500261,2025-06-25,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,4,43.31,0.0,173.24,18.0,Femenino,Completada
+500589,2025-05-11,Sucursal Norte,La Paz,2,Arroz,Alimentos,6,,5.0,83.39,36.0,Masculino,Completada
+500514,2025-03-17,Sucursal Centro,LA PAZ,2,Arroz,Alimentos,8,12.36,0.0,98.88,37.0,Masculino,Completada
+500123,2026-03-13,Sucursal Sur,Cochabamba,3,Jabón,Limpieza,5,34.8,0.0,174.0,39.0,Femenino,Completada
+500064,2026-02-25,Sucursal Sur,Pando,9,Agua,Bebidas,5,21.89,0.0,109.45,31.0,,Completada
+500090,2025-06-01,Sucursal Centro,Santa Cruz,7,Detergente,Limpieza,8,9.22,5.0,70.07,62.0,Otro,Completada
+500518,2025-07-20,Sucursal Sur,Beni,8,Lejía,Limpieza,3,9.24,5.0,26.33,41.0,Masculino,Pendiente
+500301,2025-08-16,Sucursal Norte,COCHABAMBA,3,Gaseosa,Bebidas,6,24.89,0.0,,28.0,Femenino,Completada
+500571,2025-02-10,Sucursal Centro,Santa Cruz,7,Harina,Alimentos,9,35.04,0.0,315.36,21.0,Femenino,Completada
+500084,2025-12-10,Sucursal Centro,La Paz,2,Jabón,Limpieza,10,61.66,0.0,616.6,22.0,Femenino,Completada
+500092,2025-08-02,Sucursal Centro,Cochabamba,3,Jugo,Bebidas,9,12.25,10.0,99.22,32.0,Masculino,Pendiente
+500246,2025-08-30,Sucursal Sur,Tarija,6,Shampoo,Higiene,6,26.06,10.0,140.72,38.0,Femenino,Completada
+500345,2025-10-08,Sucursal Norte,Santa Cruz,7,Shampoo,Higiene,6,13.22,5.0,75.35,37.0,Femenino,Pendiente
+500195,2026-02-24,Sucursal Norte,,7,Agua,Bebidas,4,33.88,0.0,135.52,58.0,Femenino,Completada
+500220,2025-05-24,Sucursal Norte,,2,Azúcar,Alimentos,4,70.44,0.0,281.76,34.0,Femenino,Pendiente
+500183,2025-06-18,Sucursal Centro,Beni,8,Jugo,Bebidas,6,24.58,0.0,147.48,52.0,Masculino,Completada
+500239,2026-03-03,Sucursal Centro,Santa Cruz,7,Arroz,Alimentos,4,19.24,5.0,73.11,34.0,Masculino,Completada
+500187,2025-07-11,Sucursal Norte,Chuquisaca,1,Harina,Alimentos,11,13.11,15.0,122.58,33.0,Femenino,Cancelada
+500504,2026-04-17,Sucursal Norte,COCHABAMBA,3,Arroz,Alimentos,10,10.25,10.0,92.25,41.0,Masculino,Cancelada
+500475,2025-07-26,Sucursal Centro,Santa Cruz,7,Aceite,Alimentos,4,8.66,20.0,27.71,37.0,Masculino,Completada
+500309,2025-03-07,Sucursal Norte,Potosí,5,Shampoo,Higiene,6,21.21,20.0,101.81,35.0,Otro,Completada
+500307,2025-02-13,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,8,51.94,10.0,373.97,50.0,Femenino,Completada
+500462,2026-02-24,Sucursal Norte,santa cruz,7,Shampoo,Higiene,5,19.4,0.0,97.0,26.0,Masculino,Completada
+500407,2025-12-12,Sucursal Norte,La Paz,2,Arroz,Alimentos,8,54.43,0.0,435.44,41.0,Femenino,Completada
+500497,2026-05-04,Sucursal Sur,SANTA CRUZ,7,Aceite,Alimentos,4,25.7,10.0,92.52,37.0,Femenino,Completada
+500231,2025-02-08,Sucursal Norte,la paz,2,Aceite,Alimentos,4,24.47,10.0,88.09,23.0,Femenino,Pendiente
+500558,2025-02-21,Sucursal Norte,La Paz,2,Shampoo,Higiene,5,37.46,10.0,168.57,34.0,Femenino,Completada
+500229,2026-02-23,Sucursal Centro,La Paz,2,Arroz,Alimentos,6,13.39,0.0,80.34,22.0,Femenino,Completada
+500511,2025-07-13,Sucursal Centro,La Paz,2,Azúcar,Alimentos,6,34.25,10.0,184.95,28.0,Femenino,Completada
+500266,2025-09-26,Sucursal Centro,Santa Cruz,7,Jugo,Bebidas,5,12.69,15.0,53.93,33.0,Femenino,Completada
+500104,2025-01-27,Sucursal Norte,CHUQUISACA,1,Detergente,Limpieza,12,13.55,0.0,162.6,36.0,Femenino,Completada
+500225,,Sucursal Centro,la paz,2,Azúcar,Alimentos,8,27.89,5.0,211.96,38.0,Femenino,Completada
+500299,2025-04-19,Sucursal Sur,Pando,9,Arroz,Alimentos,6,19.7,0.0,,36.0,Femenino,Completada
+500291,2025-03-18,Sucursal Sur,CHUQUISACA,1,Jugo,Bebidas,5,18.16,10.0,81.72,28.0,Femenino,Completada
+500147,2026-02-20,Sucursal Centro,Santa Cruz,7,Shampoo,Higiene,8,45.51,0.0,,,Femenino,Completada
+500120,2026-01-25,Sucursal Norte,,6,Lámpara,Hogar,8,16.98,0.0,135.84,25.0,Masculino,Completada
+500312,2025-10-16,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,5,17.85,0.0,89.25,43.0,Masculino,Cancelada
+500036,2026-02-12,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,11,21.78,0.0,239.58,33.0,Femenino,Completada
+500428,2025-11-25,Sucursal Norte,Santa Cruz,7,Detergente,Limpieza,7,14.62,0.0,102.34,21.0,Masculino,Completada
+500425,2025-02-03,Sucursal Centro,La Paz,2,Shampoo,Higiene,7,31.97,5.0,212.6,47.0,Femenino,Completada
+500296,2025-03-19,Sucursal Norte,Cochabamba,3,Gaseosa,Bebidas,6,15.01,5.0,85.56,33.0,Femenino,Completada
+500313,2025-12-03,Sucursal Centro,Oruro,4,Jabón,Limpieza,7,17.15,0.0,120.05,50.0,Femenino,Pendiente
+500186,2025-03-30,Sucursal Norte,PANDO,9,Gaseosa,Bebidas,9,40.37,0.0,363.33,24.0,Masculino,Completada
+500406,2025-06-03,Sucursal Sur,Oruro,4,Jugo,Bebidas,7,22.48,15.0,133.76,29.0,Femenino,Completada
+500513,2025-04-17,Sucursal Centro,Cochabamba ,3,Shampoo,Higiene,10,18.36,0.0,183.6,,Femenino,Completada
+500072,2025-12-31,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,6,7.7,0.0,46.2,32.0,Femenino,Completada
+500097,2026-03-29,Sucursal Sur,Santa Cruz,7,Aceite,Alimentos,4,21.68,0.0,,31.0,Femenino,Completada
+500314,2026-01-14,Sucursal Norte,Potosí,5,Pasta dental,Higiene,8,13.88,0.0,111.04,36.0,Femenino,Completada
+500332,2025-08-01,Sucursal Norte,SANTA CRUZ,7,Gaseosa,Bebidas,3,19.5,0.0,58.5,19.0,Femenino,Completada
+500264,2025-04-16,Sucursal Centro,Oruro,4,Arroz,Alimentos,7,27.29,5.0,,24.0,Otro,Completada
+500588,2025-09-16,Sucursal Centro,La Paz,2,Balde,Hogar,8,8.07,0.0,64.56,31.0,Masculino,Completada
+500235,2026-01-14,Sucursal Centro,Tarija,6,Jabón,Limpieza,5,10.43,20.0,,5.0,Masculino,Cancelada
+500412,2025-01-31,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,5,24.86,0.0,124.3,24.0,,Completada
+500274,,Sucursal Sur,Cochabamba,3,Shampoo,Higiene,4,31.96,0.0,127.84,29.0,Masculino,Cancelada
+500578,2025-08-31,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,2,21.11,5.0,40.11,41.0,Femenino,Completada
+500373,2025-05-24,Sucursal Sur,La Paz,2,Jugo,Bebidas,9,51.69,5.0,441.95,30.0,Femenino,Completada
+500444,2025-11-30,Sucursal Sur,Santa Cruz,7,Escoba,Hogar,10,16.94,10.0,152.46,21.0,Masculino,Completada
+500499,2025-11-23,Sucursal Centro,Santa Cruz,7,Gaseosa,Bebidas,5,22.26,20.0,89.04,45.0,Femenino,Completada
+500245,2025-11-27,Sucursal Sur,Pando,9,Lejía,Limpieza,4,8.3,0.0,33.2,43.0,Masculino,Completada
+500416,2026-01-02,Sucursal Sur,Cochabamba,3,Arroz,Alimentos,10,18.02,0.0,180.2,32.0,Masculino,Completada
+500004,2025-07-21,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,5,16.09,0.0,80.45,43.0,Masculino,Cancelada
+500410,2026-03-15,Sucursal Norte,La Paz,2,Detergente,Limpieza,6,7.86,0.0,47.16,22.0,Masculino,Completada
+500385,2026-02-27,Sucursal Sur,Potosí,5,Jugo,Bebidas,6,19.57,0.0,117.42,53.0,Masculino,Completada
+500304,2025-08-27,Sucursal Norte,Tarija,6,Azúcar,Alimentos,8,30.27,15.0,205.84,21.0,Masculino,Completada
+500135,2025-03-31,Sucursal Sur,Oruro,4,Pasta dental,Higiene,8,36.09,5.0,274.28,18.0,Masculino,Devuelta
+500016,2026-04-09,Sucursal Sur,Santa Cruz,7,Balde,Hogar,5,42.58,5.0,,52.0,Otro,Pendiente
+500069,2026-03-03,Sucursal Norte,Santa Cruz,7,Pasta dental,Higiene,5,20.48,20.0,81.92,42.0,Masculino,Completada
+500074,2025-08-06,Sucursal Norte,La Paz,2,Aceite,Alimentos,6,12.55,0.0,75.3,47.0,Masculino,Completada
+500045,2026-02-14,Sucursal Sur,Santa Cruz,7,Harina,Alimentos,7,12.27,0.0,85.89,40.0,Femenino,Completada
+500034,2025-01-18,Sucursal Sur,La Paz,2,Aceite,Alimentos,7,28.6,10.0,180.18,,Femenino,Completada
+500329,2026-03-20,Sucursal Norte,Santa Cruz,7,Jugo,Bebidas,9,31.16,20.0,224.35,27.0,Masculino,Completada
+500181,2026-05-06,Sucursal Norte,COCHABAMBA,3,Balde,Hogar,7,17.94,0.0,125.58,40.0,Femenino,Completada
+500236,2026-02-10,Sucursal Centro,Santa Cruz,7,Aceite,Alimentos,2,13.42,5.0,25.5,41.0,Masculino,Pendiente
+500098,2026-03-13,Sucursal Norte,Beni,8,Escoba,Hogar,5,12.39,10.0,55.76,35.0,Femenino,Completada
+500575,2025-12-16,Sucursal Sur,COCHABAMBA,3,Shampoo,Higiene,7,13.4,20.0,75.04,38.0,Femenino,Pendiente
+500439,2026-04-29,Sucursal Sur,Chuquisaca,1,Detergente,Limpieza,7,11.16,0.0,78.12,47.0,Femenino,Completada
+500056,2026-01-13,Sucursal Norte,La Paz,2,Detergente,Limpieza,6,21.49,10.0,116.05,42.0,Masculino,Completada
+500596,2025-10-08,Sucursal Centro,Cochabamba,3,Detergente,Limpieza,3,20.67,10.0,55.81,44.0,Femenino,Completada
+500449,2025-01-25,Sucursal Norte,La Paz,2,Arroz,Alimentos,5,14.65,5.0,69.59,40.0,Masculino,Completada
+500293,2025-05-09,Sucursal Sur,La Paz,2,Gaseosa,Bebidas,8,18.41,15.0,125.19,46.0,Masculino,Completada
+500128,2025-09-17,Sucursal Sur,PANDO,9,Aceite,Alimentos,6,18.03,10.0,97.36,42.0,Masculino,Cancelada
+500184,2025-05-23,Sucursal Norte,La Paz,2,Harina,Alimentos,5,44.34,5.0,210.62,27.0,Femenino,Cancelada
+500060,2025-02-11,Sucursal Sur,Santa Cruz ,7,Lámpara,Hogar,4,10.73,15.0,36.48,35.0,Masculino,Completada
+500303,2025-11-18,Sucursal Norte,La Paz,2,Shampoo,Higiene,8,19.96,0.0,159.68,39.0,Femenino,Completada
+500254,2025-05-13,Sucursal Norte,La Paz,2,Escoba,Hogar,9,24.13,0.0,217.17,51.0,Femenino,Completada
+500241,2026-04-08,Sucursal Sur,Potosí,5,Arroz,Alimentos,2,18.02,0.0,36.04,42.0,Femenino,Completada
+500121,2025-07-10,Sucursal Sur,La Paz,2,Lámpara,Hogar,6,21.57,0.0,129.42,50.0,Masculino,Completada
+500353,2026-01-20,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,7,27.42,0.0,191.94,47.0,Masculino,Completada
+500561,2026-01-09,Sucursal Centro,La Paz,2,Aceite,Alimentos,2,24.29,0.0,48.58,53.0,Masculino,Completada
+500005,2025-10-12,Sucursal Norte,Potosí,5,Jugo,Bebidas,6,13.19,15.0,67.27,42.0,Femenino,Completada
+500290,2026-05-03,Sucursal Centro,beni,8,Balde,Hogar,5,,0.0,78.7,36.0,Masculino,Completada
+500101,2026-04-19,Sucursal Sur,Chuquisaca,1,Gaseosa,Bebidas,4,16.71,0.0,66.84,36.0,Masculino,Completada
+500038,2025-10-26,Sucursal Norte,Tarija,6,Shampoo,Higiene,7,20.68,20.0,115.81,48.0,Masculino,Devuelta
+500073,2025-04-25,Sucursal Norte,Potosí,5,Arroz,Alimentos,9,15.76,15.0,120.56,44.0,Masculino,Completada
+500491,2025-06-17,Sucursal Norte,Potosí,5,Jugo,Bebidas,5,39.21,15.0,166.64,40.0,,Completada
+500349,,Sucursal Norte,Santa Cruz,7,Detergente,Limpieza,6,29.56,10.0,159.62,35.0,Femenino,Completada
+500044,2025-11-23,Sucursal Centro,Cochabamba,3,Jugo,Bebidas,4,17.58,5.0,66.8,44.0,Femenino,Devuelta
+500369,2025-03-10,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,12,11.43,0.0,137.16,39.0,Masculino,Cancelada
+500130,2026-03-02,Sucursal Sur,Tarija,6,Gaseosa,Bebidas,4,21.12,20.0,67.58,38.0,Masculino,Cancelada
+500522,2026-04-03,Sucursal Sur,La Paz,2,Lejía,Limpieza,5,58.58,5.0,278.25,48.0,Masculino,Completada
+500155,2025-09-05,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,7,20.97,15.0,124.77,42.0,Masculino,Completada
+500346,2025-08-20,Sucursal Sur,Santa Cruz,7,Shampoo,Higiene,7,24.63,5.0,163.79,29.0,Femenino,Completada
+500275,2025-11-26,Sucursal Sur,La Paz,2,Aceite,Alimentos,5,8.34,10.0,37.53,28.0,Femenino,Pendiente
+500533,2025-07-19,Sucursal Sur,Santa Cruz,7,Lámpara,Hogar,5,14.95,15.0,,30.0,Femenino,Devuelta
+500480,2025-10-15,Sucursal Sur,Chuquisaca,1,Jabón,Limpieza,7,18.52,0.0,129.64,52.0,Femenino,Completada
+500338,2025-12-22,Sucursal Sur,Santa Cruz,7,Lejía,Limpieza,7,11.35,0.0,79.45,22.0,Femenino,Completada
+500378,2026-03-24,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,5,7.1,15.0,30.18,54.0,,Completada
+500403,2025-06-30,Sucursal Sur,Cochabamba,3,Lejía,Limpieza,6,39.44,0.0,236.64,39.0,Femenino,Cancelada
+500310,2025-06-06,Sucursal Centro,ORURO,4,Arroz,Alimentos,6,15.68,5.0,89.38,50.0,Masculino,Cancelada
+500436,2025-03-10,Sucursal Centro,Oruro,4,Detergente,Limpieza,7,25.22,0.0,176.54,37.0,Masculino,Completada
+500586,2025-01-23,Sucursal Sur,Cochabamba,3,Harina,Alimentos,7,27.7,0.0,193.9,33.0,Femenino,Completada
+500380,2025-06-25,Sucursal Sur,Chuquisaca,1,Harina,Alimentos,8,,0.0,159.04,41.0,Femenino,Pendiente
+500535,2025-04-09,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,9,31.26,10.0,253.21,62.0,Masculino,Pendiente
+500196,2025-10-12,Sucursal Centro,Chuquisaca,1,Shampoo,Higiene,6,17.29,15.0,88.18,21.0,Femenino,Completada
+500487,2026-02-15,Sucursal Norte,Tarija,6,Balde,Hogar,4,43.48,0.0,173.92,24.0,Femenino,Devuelta
+500209,2025-03-13,Sucursal Norte,Cochabamba,3,Pasta dental,Higiene,3,38.51,0.0,115.53,30.0,Femenino,Pendiente
+500096,2025-10-28,Sucursal Norte,Potosí,5,Harina,Alimentos,3,,0.0,50.37,30.0,Femenino,Completada
+500126,2025-03-12,Sucursal Norte,La Paz,2,Azúcar,Alimentos,5,16.01,5.0,76.05,30.0,Femenino,Completada
+500335,2025-07-16,Sucursal Norte,La Paz,2,Jugo,Bebidas,3,50.04,15.0,127.6,39.0,Masculino,Completada
+500402,2025-01-21,Sucursal Norte,La Paz,2,Lejía,Limpieza,5,30.13,0.0,,33.0,Masculino,Pendiente
+500068,2026-04-04,Sucursal Centro,La Paz,2,Arroz,Alimentos,8,18.78,0.0,150.24,48.0,Masculino,Completada
+500023,2025-03-26,Sucursal Centro,La Paz,2,Jugo,Bebidas,4,13.26,0.0,53.04,50.0,Femenino,Completada
+500054,2025-12-31,Sucursal Sur,Santa Cruz,7,Harina,Alimentos,9,31.24,0.0,281.16,48.0,Femenino,Completada
+500530,2025-06-01,Sucursal Sur,LA PAZ,2,Agua,Bebidas,3,15.29,5.0,43.58,38.0,Masculino,Cancelada
+500347,2025-02-24,Sucursal Centro,LA PAZ,2,Azúcar,Alimentos,5,18.32,5.0,87.02,48.0,Femenino,Pendiente
+500509,2025-10-02,Sucursal Centro,La Paz,2,Escoba,Hogar,4,12.76,0.0,51.04,53.0,Masculino,Completada
+500154,2026-01-31,Sucursal Centro,Oruro,4,Jugo,Bebidas,4,25.9,10.0,93.24,29.0,Masculino,Completada
+500012,2025-07-24,Sucursal Norte,La Paz ,2,Jugo,Bebidas,2,11.34,0.0,22.68,18.0,Masculino,Completada
+500515,2025-10-19,Sucursal Sur,Cochabamba,3,Jugo,Bebidas,5,16.59,0.0,82.95,42.0,Masculino,Completada
+500351,2026-05-14,Sucursal Centro,La Paz,2,Agua,Bebidas,4,5.24,0.0,20.96,18.0,Masculino,Completada
+500240,2025-05-09,Sucursal Centro,La Paz,2,Escoba,Hogar,5,28.83,0.0,144.15,18.0,Femenino,Devuelta
+500506,2026-02-10,Sucursal Norte,COCHABAMBA,3,Shampoo,Higiene,1,31.97,15.0,27.17,50.0,Femenino,Cancelada
+500282,2025-03-14,Sucursal Centro,Santa Cruz,7,Arroz,Alimentos,11,14.32,0.0,157.52,49.0,Masculino,Completada
+500167,2025-05-17,Sucursal Norte,PANDO,9,Shampoo,Higiene,4,15.6,5.0,59.28,38.0,Femenino,Devuelta
+500476,2025-06-29,Sucursal Sur,Santa Cruz,7,Jabón,Limpieza,12,32.89,0.0,394.68,41.0,Femenino,Completada
+500542,2026-05-03,Sucursal Centro,Cochabamba,3,Harina,Alimentos,7,29.5,0.0,206.5,29.0,Masculino,Completada
+500088,2026-04-19,Sucursal Centro,Tarija,6,Jugo,Bebidas,2,15.63,15.0,26.57,51.0,Femenino,Completada
+500050,2025-12-15,Sucursal Sur,Santa Cruz,7,Aceite,Alimentos,8,23.65,20.0,151.36,43.0,Femenino,Completada
+500368,2025-02-16,Sucursal Centro,Santa Cruz,7,Detergente,Limpieza,5,20.07,0.0,100.35,59.0,Masculino,Devuelta
+500431,2025-11-18,Sucursal Centro,cochabamba,3,Pasta dental,Higiene,12,46.18,5.0,526.45,18.0,Femenino,Completada
+500212,2026-01-27,Sucursal Norte,santa cruz,7,Jabón,Limpieza,6,37.83,0.0,226.98,31.0,Masculino,Completada
+500288,2026-03-24,Sucursal Norte,Santa Cruz,7,Agua,Bebidas,5,13.42,0.0,67.1,24.0,Masculino,Pendiente
+500283,2026-04-16,Sucursal Centro,Santa Cruz,7,Lejía,Limpieza,5,34.05,10.0,153.22,71.0,Femenino,Completada
+500501,2025-01-20,Sucursal Centro,SANTA CRUZ,7,Arroz,Alimentos,4,,5.0,161.96,40.0,Femenino,Completada
+500438,2025-09-25,Sucursal Norte,La Paz,2,Pasta dental,Higiene,4,36.56,10.0,131.62,27.0,Femenino,Completada
+500574,2025-02-10,Sucursal Norte,la paz,2,Shampoo,Higiene,4,37.01,5.0,140.64,,Femenino,Completada
+500517,2025-03-22,Sucursal Norte,la paz,2,Detergente,Limpieza,4,32.44,0.0,129.76,44.0,Femenino,Completada
+500014,2026-05-06,Sucursal Centro,Potosí,5,Aceite,Alimentos,10,34.41,5.0,326.89,54.0,Femenino,Completada
+500593,31/12/2025,Sucursal Centro,LA PAZ,2,Gaseosa,Bebidas,6,14.63,10.0,79.0,25.0,Masculino,Completada
+500198,,Sucursal Sur,SANTA CRUZ,7,Harina,Alimentos,3,24.6,10.0,66.42,20.0,Femenino,Pendiente
+500018,2025-12-16,Sucursal Centro,La Paz,2,Lámpara,Hogar,4,23.38,5.0,88.84,32.0,Femenino,Completada
+500422,2026-02-24,Sucursal Centro,SANTA CRUZ,7,Balde,Hogar,8,9.13,0.0,73.04,44.0,Masculino,Completada
+500557,2025-09-14,Sucursal Sur,santa cruz,7,Arroz,Alimentos,7,22.76,15.0,135.42,20.0,Femenino,Completada
+500371,2025-06-15,Sucursal Norte,PANDO,9,Gaseosa,Bebidas,5,13.66,5.0,64.88,26.0,Masculino,Completada
+500429,2025-10-03,Sucursal Norte,La Paz,2,Azúcar,Alimentos,6,21.15,0.0,126.9,27.0,Masculino,Completada
+500142,2026-01-23,Sucursal Norte,Santa Cruz,7,Pasta dental,Higiene,3,7.63,10.0,20.6,56.0,Masculino,Completada
+500366,2026-01-31,Sucursal Centro,Santa Cruz,7,Detergente,Limpieza,4,22.4,20.0,71.68,32.0,Femenino,Completada
+500244,2026-01-07,Sucursal Centro,Santa Cruz ,7,Lámpara,Hogar,6,,15.0,115.51,50.0,Masculino,Completada
+500226,2026-03-25,Sucursal Norte,Tarija,6,Jugo,Bebidas,6,27.2,10.0,146.88,33.0,Femenino,Cancelada
+500458,2025-01-27,Sucursal Centro,La Paz,2,Lejía,Limpieza,4,8.59,0.0,34.36,28.0,Masculino,Completada
+500555,2025-05-31,Sucursal Sur,La Paz,2,Detergente,Limpieza,7,29.35,5.0,195.18,,Masculino,Completada
+500502,2025-08-03,Sucursal Centro,Santa Cruz,7,Pasta dental,Higiene,6,29.36,15.0,149.74,25.0,Femenino,Cancelada
+500539,2025-06-28,Sucursal Norte,Chuquisaca,1,Arroz,Alimentos,7,21.12,20.0,118.27,22.0,Masculino,Completada
+500037,2025-05-02,Sucursal Sur,Tarija,6,Lámpara,Hogar,4,13.75,10.0,49.5,21.0,Masculino,Pendiente
+500080,2026-04-12,Sucursal Centro,Santa Cruz ,7,Aceite,Alimentos,6,17.47,15.0,89.1,42.0,Femenino,Completada
+500025,2025-09-15,Sucursal Norte,Chuquisaca ,1,Jugo,Bebidas,7,29.37,15.0,174.75,54.0,Femenino,Cancelada
+500066,2025-03-09,Sucursal Centro,,3,Shampoo,Higiene,7,16.24,0.0,113.68,18.0,Otro,Cancelada
+500115,2026-01-20,Sucursal Norte,Santa Cruz,7,Jabón,Limpieza,5,21.93,0.0,,56.0,,Completada
+500430,2025-04-08,Sucursal Centro,Potosí,5,Jugo,Bebidas,4,24.61,0.0,98.44,42.0,Femenino,Completada
+500223,2025-05-14,Sucursal Norte,Cochabamba,3,Aceite,Alimentos,3,9.51,0.0,28.53,28.0,Masculino,Completada
+500386,2025-03-23,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,2,49.14,0.0,98.28,50.0,Masculino,Completada
+500259,2026-02-12,Sucursal Norte,Santa Cruz,7,Arroz,Alimentos,11,12.46,0.0,137.06,49.0,Femenino,Completada
+500178,2026-03-06,Sucursal Norte,Cochabamba,3,Detergente,Limpieza,5,23.9,0.0,119.5,44.0,Masculino,Completada
+500415,2026-05-14,Sucursal Centro,Pando,9,Agua,Bebidas,6,37.97,5.0,216.43,34.0,Masculino,Completada
+500465,2026-03-11,Sucursal Norte,Cochabamba,3,Aceite,Alimentos,4,44.63,10.0,25000.0,42.0,Masculino,Pendiente
+500232,2025-10-23,Sucursal Sur,La Paz,2,Shampoo,Higiene,5,30.22,10.0,135.99,43.0,,Pendiente
+500486,2026-04-07,Sucursal Norte,Santa Cruz,7,Escoba,Hogar,4,92.73,0.0,370.92,30.0,Masculino,Completada
+500343,2025-03-06,Sucursal Centro,Cochabamba,3,Aceite,Alimentos,10,16.93,15.0,143.9,53.0,Femenino,Completada
+500336,2025-01-22,Sucursal Sur,,7,Shampoo,Higiene,5,16.23,0.0,81.15,61.0,Femenino,Completada
+500468,2025-09-03,Sucursal Sur,,1,Detergente,Limpieza,7,30.07,10.0,189.44,23.0,Masculino,Completada
+500333,2025-08-26,Sucursal Centro,Tarija,6,Arroz,Alimentos,6,25.24,0.0,151.44,43.0,Femenino,Completada
+500105,2025-01-10,Sucursal Centro,Santa Cruz,7,Gaseosa,Bebidas,8,41.97,5.0,,31.0,Femenino,Completada
+500405,2026-03-09,Sucursal Sur,La Paz,2,Pasta dental,Higiene,5,8.22,20.0,32.88,,Masculino,Completada
+500180,2026-03-02,Sucursal Sur,Santa Cruz,7,Harina,Alimentos,6,18.24,5.0,103.97,22.0,Femenino,Completada
+500046,2025-10-18,Sucursal Centro,Cochabamba,3,Pasta dental,Higiene,2,16.31,0.0,32.62,31.0,Masculino,Pendiente
+500192,,Sucursal Sur,La Paz,2,Harina,Alimentos,6,9.15,5.0,52.16,54.0,Femenino,Completada
+500136,2025-05-14,Sucursal Sur,SANTA CRUZ,7,Agua,Bebidas,6,18.44,15.0,94.04,27.0,Masculino,Completada
+500203,2025-09-26,Sucursal Centro,Potosí,5,Agua,Bebidas,4,23.82,0.0,95.28,27.0,Femenino,Completada
+500440,2025-01-30,Sucursal Centro,Beni,8,Harina,Alimentos,5,28.52,10.0,128.34,36.0,Masculino,Pendiente
+500330,2026-01-14,Sucursal Norte,La Paz,2,Lejía,Limpieza,8,6.53,0.0,52.24,45.0,Femenino,Completada
+500157,2025-03-12,Sucursal Norte,Santa Cruz,7,Jabón,Limpieza,8,10.71,0.0,85.68,18.0,Femenino,Pendiente
+500414,2025-08-12,Sucursal Sur,La Paz,2,Escoba,Hogar,4,31.95,15.0,,,Masculino,Completada
+500488,2025-12-18,Sucursal Sur,Cochabamba,3,Lejía,Limpieza,10,33.44,0.0,334.4,19.0,Masculino,Completada
+500256,2025-10-29,Sucursal Norte,Cochabamba ,3,Pasta dental,Higiene,4,18.79,0.0,75.16,43.0,Masculino,Completada
+500041,2025-05-17,Sucursal Norte,Oruro,4,Gaseosa,Bebidas,5,27.17,0.0,135.85,18.0,,Cancelada
+500326,2025-07-04,Sucursal Norte,Santa Cruz,7,Jugo,Bebidas,7,21.93,5.0,,32.0,Femenino,Completada
+500156,2025-01-07,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,5,17.82,0.0,89.1,34.0,Femenino,Completada
+500432,2025-08-18,Sucursal Centro,Santa Cruz,7,Aceite,Alimentos,4,31.78,0.0,127.12,29.0,Femenino,Completada
+500485,2025-11-21,Sucursal Centro,Beni,8,Harina,Alimentos,8,21.64,10.0,155.81,34.0,Femenino,Completada
+500339,2025-04-07,Sucursal Sur,Cochabamba ,3,Arroz,Alimentos,6,10.81,15.0,55.13,18.0,Masculino,Completada
+500100,2026-04-06,Sucursal Sur,chuquisaca,1,Pasta dental,Higiene,4,11.52,5.0,43.78,42.0,Femenino,Devuelta
+500070,2025-11-09,Sucursal Norte,La Paz,2,Lejía,Limpieza,4,14.64,0.0,58.56,43.0,Femenino,Completada
+500505,2025-11-29,Sucursal Sur,Potosí,5,Jugo,Bebidas,4,18.36,0.0,73.44,25.0,Masculino,Completada
+500260,2025-10-14,Sucursal Sur,La Paz,2,Jugo,Bebidas,6,71.77,0.0,430.62,30.0,Masculino,Completada
+500169,2025-08-21,Sucursal Norte,SANTA CRUZ,7,Shampoo,Higiene,3,13.32,15.0,33.97,21.0,Masculino,Devuelta
+500248,2025-03-25,Sucursal Sur,Tarija,6,Agua,Bebidas,9,28.15,0.0,253.35,38.0,Masculino,Completada
+500598,2025-08-04,Sucursal Norte,LA PAZ,2,Aceite,Alimentos,8,10.52,15.0,71.54,25.0,Otro,Completada
+500250,2025-07-03,Sucursal Centro,Cochabamba,3,Azúcar,Alimentos,5,15.46,5.0,73.44,21.0,Femenino,Completada
+500071,2025-02-28,Sucursal Norte,Cochabamba,3,Lámpara,Hogar,11,24.28,0.0,267.08,27.0,Masculino,Completada
+500409,2026-01-12,Sucursal Norte,Oruro,4,Arroz,Alimentos,8,5.87,5.0,44.61,37.0,Masculino,Completada
+500600,2025-11-04,Sucursal Centro,La Paz,2,Harina,Alimentos,3,14.34,5.0,40.87,30.0,Femenino,Pendiente
+500317,2025-06-30,Sucursal Centro,Santa Cruz,7,Jabón,Limpieza,5,36.09,20.0,144.36,48.0,Femenino,Completada
+500540,2025-04-01,Sucursal Sur,La Paz ,2,Azúcar,Alimentos,8,26.48,0.0,211.84,42.0,Femenino,Completada
+500590,2025-06-22,Sucursal Sur,Santa Cruz,7,Azúcar,Alimentos,8,12.14,0.0,97.12,22.0,Femenino,Completada
+500482,2025-03-12,Sucursal Centro,Chuquisaca,1,Lejía,Limpieza,6,20.43,5.0,116.45,33.0,Femenino,Completada
+500091,2025-01-18,Sucursal Norte,la paz,2,Gaseosa,Bebidas,8,24.97,0.0,199.76,22.0,Femenino,Cancelada
+500493,2026-04-10,Sucursal Centro,Oruro,4,Lámpara,Hogar,9,33.48,0.0,301.32,28.0,Femenino,Completada
+500111,2025-11-09,Sucursal Norte,La Paz ,2,Detergente,Limpieza,9,19.44,10.0,157.46,,Femenino,Completada
+500392,2025-02-17,Sucursal Centro,Santa Cruz,7,Detergente,Limpieza,4,14.68,0.0,58.72,46.0,Femenino,Completada
+500573,2025-07-26,Sucursal Sur,Chuquisaca ,1,Harina,Alimentos,9,,0.0,146.25,27.0,Femenino,Completada
+500139,2025-06-11,Sucursal Centro,la paz,2,Arroz,Alimentos,4,6.93,0.0,27.72,45.0,Masculino,Cancelada
+500393,2025-12-29,Sucursal Sur,Beni,8,Pasta dental,Higiene,7,29.55,0.0,206.85,44.0,,Completada
+500566,2025-08-21,Sucursal Centro,Santa Cruz,7,Lejía,Limpieza,7,15.57,10.0,98.09,20.0,Femenino,Completada
+500194,2026-03-04,Sucursal Norte,Santa Cruz,7,Arroz,Alimentos,6,24.01,0.0,144.06,49.0,Femenino,Completada
+500554,2025-12-31,Sucursal Norte,La Paz,2,Agua,Bebidas,3,26.85,5.0,76.52,44.0,Femenino,Completada
+500138,2025-12-19,Sucursal Norte,La Paz ,2,Lejía,Limpieza,6,19.83,0.0,118.98,32.0,Masculino,Completada
+500447,2025-05-11,Sucursal Norte,Tarija,6,Lámpara,Hogar,8,34.22,10.0,246.38,,Femenino,Cancelada
+500581,2025-08-07,Sucursal Centro,La Paz,2,Balde,Hogar,7,12.5,20.0,70.0,24.0,Femenino,Completada
+500053,2025-07-30,Sucursal Norte,LA PAZ,2,Jugo,Bebidas,5,10.87,0.0,54.35,34.0,,Completada
+500089,2026-04-12,Sucursal Norte,Tarija,6,Escoba,Hogar,8,18.71,0.0,149.68,38.0,Femenino,Cancelada
+500553,2025-11-01,Sucursal Centro,La Paz,2,Shampoo,Higiene,6,26.59,0.0,159.54,18.0,,Devuelta
+500190,2025-11-05,Sucursal Sur,Oruro ,4,Lámpara,Hogar,4,23.82,15.0,80.99,42.0,Masculino,Completada
+500035,2025-03-21,Sucursal Sur,La Paz ,2,Detergente,Limpieza,6,,15.0,55.69,55.0,Masculino,Completada
+500498,2025-04-01,Sucursal Norte,La Paz,2,Pasta dental,Higiene,9,5.96,5.0,50.96,35.0,Masculino,Completada
+500302,2025-10-06,Sucursal Sur,Chuquisaca,1,Pasta dental,Higiene,5,12.4,5.0,58.9,47.0,Masculino,Completada
+500481,2026-01-26,Sucursal Centro,La Paz,2,Jabón,Limpieza,2,23.39,15.0,39.76,46.0,Femenino,Pendiente
+500222,2025-07-21,Sucursal Norte,tarija,6,Harina,Alimentos,3,19.14,0.0,57.42,199.0,Masculino,Completada
+500202,2025-04-14,Sucursal Centro,Santa Cruz,7,Harina,Alimentos,8,26.45,0.0,211.6,,Femenino,Devuelta
+500095,2026-04-11,Sucursal Sur,Potosí,5,Gaseosa,Bebidas,5,24.43,5.0,116.04,25.0,Femenino,Completada
+500188,2025-05-21,Sucursal Sur,La Paz,2,Agua,Bebidas,10,15.58,0.0,155.8,41.0,Femenino,Devuelta
+500581,2025-08-07,Sucursal Centro,La Paz,2,Balde,Hogar,7,12.5,20.0,70.0,24.0,Femenino,Completada
+500133,2025-02-10,Sucursal Centro,Cochabamba,3,Arroz,Alimentos,8,44.45,5.0,337.82,33.0,Femenino,Completada
+500002,2026-05-10,Sucursal Sur,Potosí,5,Shampoo,Higiene,7,17.68,0.0,123.76,25.0,Masculino,Completada
+500094,2026-04-14,Sucursal Norte,ORURO,4,Pasta dental,Higiene,6,6.04,5.0,34.43,28.0,Femenino,Completada
+500547,2025-10-18,Sucursal Norte,Santa Cruz,7,Shampoo,Higiene,7,29.97,15.0,178.32,38.0,Masculino,Pendiente
+500446,2025-10-02,Sucursal Centro,Santa Cruz,7,Harina,Alimentos,4,24.58,5.0,93.4,31.0,,Completada
+500114,2026-01-29,Sucursal Norte,Cochabamba ,3,Gaseosa,Bebidas,6,29.76,0.0,178.56,52.0,Masculino,Completada
+500243,2025-02-09,Sucursal Norte,Beni,8,Lámpara,Hogar,11,13.11,0.0,144.21,34.0,Masculino,Completada
+500328,2026-02-23,Sucursal Norte,Santa Cruz,7,Detergente,Limpieza,9,9.82,0.0,88.38,52.0,Masculino,Devuelta
+500399,2025-07-19,Sucursal Sur,Santa Cruz,7,Escoba,Hogar,8,22.54,10.0,162.29,27.0,Masculino,Completada
+500242,2025-07-03,Sucursal Centro,Santa Cruz,7,Balde,Hogar,5,20.04,0.0,100.2,18.0,Otro,Completada
+500204,2026-05-08,Sucursal Centro,La Paz,2,Shampoo,Higiene,5,29.17,0.0,145.85,57.0,Femenino,Cancelada
+500219,2025-03-15,Sucursal Centro,Beni,8,Arroz,Alimentos,3,28.29,0.0,84.87,27.0,Femenino,Completada
+500269,2025-04-18,Sucursal Sur,POTOSÍ,5,Agua,Bebidas,6,,0.0,39.9,43.0,Masculino,Completada
+500445,2026-02-21,Sucursal Centro,Santa Cruz,7,Gaseosa,Bebidas,6,69.61,15.0,355.01,48.0,Masculino,Pendiente
+500022,2025-12-06,Sucursal Sur,ORURO,4,Arroz,Alimentos,7,15.35,15.0,91.33,39.0,Femenino,Cancelada
+500238,2026-04-21,Sucursal Centro,Cochabamba,3,Aceite,Alimentos,11,7.95,0.0,87.45,35.0,Femenino,Pendiente
+500063,2025-01-13,Sucursal Norte,Cochabamba,3,Lámpara,Hogar,3,26.82,0.0,80.46,43.0,Femenino,Completada
+500027,2025-02-14,Sucursal Centro,COCHABAMBA,3,Harina,Alimentos,8,50.96,10.0,366.91,26.0,Femenino,Completada
+500078,,Sucursal Sur,La Paz,2,Gaseosa,Bebidas,9,16.21,0.0,145.89,55.0,Masculino,Completada
+500140,2026-05-09,Sucursal Centro,La Paz,2,Lámpara,Hogar,6,20.76,5.0,118.33,47.0,Femenino,Cancelada
+500230,2025-05-20,Sucursal Norte,,9,Aceite,Alimentos,3,26.74,5.0,76.21,27.0,Femenino,Devuelta
+500500,2026-03-20,Sucursal Sur,Tarija,6,Lejía,Limpieza,5,22.62,0.0,113.1,21.0,Masculino,Completada
+500525,2025-10-06,Sucursal Norte,LA PAZ,2,Aceite,Alimentos,7,19.06,0.0,133.42,46.0,,Completada
+500543,2025-02-25,Sucursal Sur,Beni,8,Jabón,Limpieza,6,30.7,0.0,184.2,46.0,Femenino,Completada
+500426,2026-05-08,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,6,14.99,0.0,89.94,39.0,Femenino,Completada
+500306,2025-07-15,Sucursal Norte,Cochabamba,3,Agua,Bebidas,6,10.37,0.0,62.22,35.0,Masculino,Pendiente
+500455,2025-02-04,Sucursal Centro,Santa Cruz ,7,Jugo,Bebidas,4,12.1,10.0,43.56,47.0,Masculino,Cancelada
+500024,2026-02-23,Sucursal Sur,Santa Cruz,7,Gaseosa,Bebidas,12,40.42,0.0,485.04,30.0,Masculino,Completada
+500172,2025-04-17,Sucursal Centro,Oruro,4,Pasta dental,Higiene,4,17.67,0.0,70.68,35.0,Femenino,Completada
+500263,2025-02-28,Sucursal Sur,Beni,8,Lámpara,Hogar,5,19.91,0.0,99.55,38.0,Femenino,Completada
+500483,2025-08-17,Sucursal Centro,Cochabamba,3,Azúcar,Alimentos,5,10.37,0.0,51.85,34.0,Femenino,Completada
+500344,2025-11-20,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,5,23.7,0.0,118.5,31.0,Masculino,Completada
+500337,2025-01-04,Sucursal Sur,TARIJA,6,Azúcar,Alimentos,8,,5.0,,42.0,Femenino,Completada
+500043,2025-10-19,Sucursal Sur,Oruro,4,Detergente,Limpieza,9,18.06,5.0,154.41,60.0,Otro,Completada
+500107,2026-04-25,Sucursal Norte,Santa Cruz,7,Harina,Alimentos,5,11.89,15.0,50.53,28.0,Masculino,Completada
+500213,2025-05-15,Sucursal Norte,Potosí,5,Azúcar,Alimentos,6,11.15,5.0,63.56,32.0,Femenino,Completada
+500526,2025-08-01,Sucursal Centro,Santa Cruz,7,Agua,Bebidas,6,14.08,0.0,84.48,47.0,Femenino,Completada
+500052,2025-07-07,Sucursal Centro,Cochabamba,3,Azúcar,Alimentos,7,20.27,0.0,141.89,39.0,Masculino,Completada
+500461,2025-09-24,Sucursal Centro,Santa Cruz ,7,Lámpara,Hogar,6,16.85,5.0,96.04,35.0,Masculino,Devuelta
+500300,2025-11-15,Sucursal Centro,Cochabamba,3,Arroz,Alimentos,5,14.3,0.0,71.5,42.0,Femenino,Completada
+500143,2025-10-02,Sucursal Sur,Oruro,4,Gaseosa,Bebidas,6,6.33,15.0,32.28,34.0,Masculino,Completada
+500442,2025-04-22,Sucursal Norte,LA PAZ,2,Arroz,Alimentos,8,38.49,0.0,307.92,59.0,Femenino,Cancelada
+500400,2025-04-14,Sucursal Sur,Santa Cruz,7,Pasta dental,Higiene,8,44.48,5.0,338.05,25.0,Masculino,Completada
+500039,2026-03-08,Sucursal Norte,La Paz,2,Jugo,Bebidas,8,38.66,15.0,262.89,23.0,Masculino,Devuelta
+500340,2026-05-11,Sucursal Centro,Tarija,6,Azúcar,Alimentos,6,21.07,0.0,126.42,36.0,Femenino,Completada
+500083,2025-09-27,Sucursal Norte,,7,Arroz,Alimentos,8,32.11,10.0,231.19,29.0,Masculino,Completada
+500521,2025-09-01,Sucursal Sur,Pando,9,Lejía,Limpieza,4,15.71,0.0,62.84,36.0,Femenino,Completada
+500117,2025-04-16,Sucursal Sur,Santa Cruz,7,Aceite,Alimentos,6,15.71,5.0,89.55,30.0,Otro,Completada
+500591,2025-05-14,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,1,25.55,5.0,24.27,25.0,Femenino,Devuelta
+500478,2025-12-30,Sucursal Sur,Santa Cruz,7,Detergente,Limpieza,5,57.88,0.0,289.4,46.0,Femenino,Cancelada
+500258,2025-11-15,Sucursal Centro,,2,Shampoo,Higiene,4,,0.0,43.4,35.0,Masculino,Completada
+500360,2026-03-20,Sucursal Norte,Potosí,5,Aceite,Alimentos,6,28.14,5.0,160.4,46.0,Femenino,Completada
+500262,2025-10-22,Sucursal Centro,Santa Cruz,7,Azúcar,Alimentos,2,16.15,0.0,32.3,26.0,Masculino,Completada
+500149,2026-01-06,Sucursal Sur,,1,Balde,Hogar,5,25.77,0.0,128.85,41.0,,Completada
+500391,2025-10-18,Sucursal Sur,la paz,2,Agua,Bebidas,3,17.21,15.0,,62.0,Femenino,Completada
+500129,2025-06-08,Sucursal Norte,Santa Cruz,7,Arroz,Alimentos,3,14.2,10.0,38.34,18.0,Masculino,Pendiente
+500087,2026-04-27,Sucursal Sur,La Paz,2,Jugo,Bebidas,3,13.8,0.0,41.4,58.0,Masculino,Pendiente
+500146,2025-06-07,Sucursal Norte,Tarija,6,Shampoo,Higiene,3,46.21,10.0,124.77,42.0,Masculino,Completada
+500165,2025-10-17,Sucursal Sur,La Paz ,2,Harina,Alimentos,10,36.13,5.0,343.24,44.0,Masculino,Completada
+500278,2025-01-29,Sucursal Sur,Cochabamba,3,Aceite,Alimentos,3,26.08,20.0,62.59,,Masculino,Completada
+500417,2026-02-17,Sucursal Centro,la paz,2,Balde,Hogar,8,4.79,0.0,38.32,33.0,Femenino,Pendiente
+500217,2025-04-11,Sucursal Norte,La Paz,2,Agua,Bebidas,5,19.33,15.0,82.15,23.0,Masculino,Pendiente
+500237,2025-07-09,Sucursal Sur,ORURO,4,Gaseosa,Bebidas,8,17.05,0.0,136.4,40.0,Masculino,Pendiente
+500058,2026-04-16,Sucursal Centro,Chuquisaca,1,Shampoo,Higiene,4,27.5,10.0,99.0,49.0,Masculino,Pendiente
+500463,2025-08-12,Sucursal Sur,la paz,2,Lejía,Limpieza,5,43.24,10.0,,45.0,Femenino,Cancelada
+500199,2026-01-09,Sucursal Norte,La Paz,2,Harina,Alimentos,7,19.5,0.0,136.5,19.0,Masculino,Completada
+500322,2025-02-30,Sucursal Sur,La Paz,2,Aceite,Alimentos,2,53.62,0.0,107.24,43.0,Femenino,Cancelada
+500418,2025-02-12,Sucursal Centro,Santa Cruz,7,Arroz,Alimentos,11,31.48,0.0,346.28,38.0,,Completada
+500262,2025-10-22,Sucursal Centro,Santa Cruz,7,Azúcar,Alimentos,2,16.15,0.0,32.3,26.0,Masculino,Completada
+500077,2025-07-15,Sucursal Sur,La Paz,2,Aceite,Alimentos,3,38.5,5.0,109.72,45.0,Masculino,Completada
+500040,2025-08-24,Sucursal Sur,La Paz,2,Harina,Alimentos,6,36.48,20.0,175.1,33.0,,Completada
+500460,2025-11-05,Sucursal Centro,ORURO,4,Aceite,Alimentos,2,10.74,5.0,20.41,37.0,Otro,Cancelada
+500374,2025-04-08,Sucursal Sur,Oruro,4,Lámpara,Hogar,8,6.95,0.0,55.6,48.0,Femenino,Completada
+500210,2025-11-20,Sucursal Sur,Tarija,6,Escoba,Hogar,7,22.72,15.0,135.18,43.0,Femenino,Completada
+500507,2026-01-18,Sucursal Centro,,7,Harina,Alimentos,8,11.82,0.0,94.56,42.0,Masculino,Completada
+500538,2025-02-21,Sucursal Sur,La Paz,2,Azúcar,Alimentos,2,36.39,10.0,65.5,41.0,Masculino,Pendiente
+500592,2025-03-19,Sucursal Centro,Santa Cruz,7,Harina,Alimentos,7,15.6,5.0,103.74,46.0,Masculino,Completada
+500048,2025-09-28,Sucursal Centro,Santa Cruz,7,Jugo,Bebidas,11,20.28,0.0,223.08,18.0,Femenino,Devuelta
+500276,2026-01-11,Sucursal Sur,Potosí,5,Azúcar,Alimentos,11,9.73,0.0,107.03,26.0,Masculino,Completada
+500516,2025-10-09,Sucursal Norte,LA PAZ,2,Jabón,Limpieza,5,14.6,5.0,69.35,53.0,Masculino,Pendiente
+500284,2025-09-06,Sucursal Norte,La Paz,2,Pasta dental,Higiene,5,17.89,0.0,89.45,,,Completada
+500397,2026-05-14,Sucursal Sur,Cochabamba,3,Azúcar,Alimentos,5,,0.0,128.2,30.0,Masculino,Completada
+500179,2026-05-11,Sucursal Sur,COCHABAMBA,3,Escoba,Hogar,5,25.68,10.0,115.56,43.0,Femenino,Completada
+500536,2025-09-19,Sucursal Sur,Cochabamba,3,Harina,Alimentos,7,32.35,15.0,192.48,29.0,Masculino,Pendiente
+500443,2026-03-18,Sucursal Norte,Santa Cruz,7,Escoba,Hogar,4,41.89,0.0,167.56,37.0,Otro,Completada
+500331,2025-04-09,Sucursal Norte,Tarija,6,Balde,Hogar,8,11.78,10.0,84.82,28.0,Femenino,Completada
+500537,2025-08-22,Sucursal Norte,Chuquisaca,1,Lámpara,Hogar,6,42.59,10.0,229.99,18.0,Masculino,Devuelta
+500532,2025-05-19,Sucursal Sur,Cochabamba,3,Arroz,Alimentos,5,22.42,0.0,112.1,38.0,Masculino,Pendiente
+500356,2025-07-19,Sucursal Sur,Santa Cruz,7,Lejía,Limpieza,6,16.37,10.0,88.4,39.0,Femenino,Completada
+500286,2025-02-19,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,7,37.12,15.0,220.86,18.0,Femenino,Completada
+500379,2026-01-23,Sucursal Norte,Santa Cruz,7,Gaseosa,Bebidas,5,30.56,5.0,145.16,35.0,Masculino,Completada
+500102,2025-11-09,Sucursal Norte,Cochabamba,3,Agua,Bebidas,6,28.07,10.0,151.58,48.0,Femenino,Pendiente
+500363,2025-07-04,Sucursal Centro,La Paz,2,Harina,Alimentos,3,26.23,0.0,78.69,20.0,Masculino,Completada
+500324,2026-04-22,Sucursal Centro,LA PAZ,2,Detergente,Limpieza,3,19.69,10.0,53.16,30.0,Femenino,Pendiente
+500490,2025-07-31,Sucursal Sur,Chuquisaca,1,Azúcar,Alimentos,4,13.42,0.0,53.68,,Masculino,Completada
+500512,2025-06-22,Sucursal Norte,La Paz,2,Balde,Hogar,6,19.57,0.0,117.42,31.0,Femenino,Devuelta
+500173,2025-08-25,Sucursal Sur,La Paz,2,Balde,Hogar,2,21.97,10.0,39.55,43.0,Femenino,Completada
+500565,2026-03-27,Sucursal Centro,Cochabamba,3,Detergente,Limpieza,6,18.56,5.0,105.79,48.0,Masculino,Completada
+500118,2025-09-21,Sucursal Sur,Cochabamba,3,Jugo,Bebidas,8,23.73,10.0,170.86,31.0,Masculino,Completada
+500233,2025-01-08,Sucursal Norte,Santa Cruz,7,Agua,Bebidas,5,38.51,5.0,182.92,22.0,Femenino,Pendiente
+500122,2025-03-03,Sucursal Sur,COCHABAMBA,3,Harina,Alimentos,5,10.84,0.0,54.2,50.0,Femenino,Completada
+500215,2025-08-15,Sucursal Norte,La Paz,2,Lejía,Limpieza,7,19.89,15.0,118.35,58.0,Femenino,Pendiente
+500453,2025-03-31,Sucursal Centro,La Paz,2,Arroz,Alimentos,5,17.85,20.0,71.4,30.0,Femenino,Completada
+500448,2026-02-16,Sucursal Centro,Potosí,5,Pasta dental,Higiene,7,15.66,10.0,98.66,31.0,Masculino,Completada
+500297,2025-01-20,Sucursal Sur,Santa Cruz,7,Gaseosa,Bebidas,3,12.24,0.0,36.72,37.0,Masculino,Completada
+500247,2025-02-21,Sucursal Centro,Santa Cruz,7,Agua,Bebidas,8,18.25,0.0,146.0,34.0,Masculino,Completada
+500325,no registrada,Sucursal Norte,Chuquisaca,1,Shampoo,Higiene,6,26.37,0.0,158.22,37.0,Femenino,Completada
+500253,2025-10-16,Sucursal Norte,Potosí ,5,Lejía,Limpieza,6,9.43,0.0,56.58,33.0,Masculino,Completada
+500433,2025-10-11,Sucursal Centro,Cochabamba,3,Jugo,Bebidas,5,14.32,10.0,64.44,39.0,Masculino,Completada
+500404,2025-12-08,Sucursal Norte,Chuquisaca,1,Arroz,Alimentos,5,13.72,10.0,61.74,41.0,Masculino,Completada
+500308,2025-01-22,Sucursal Sur,Pando,9,Arroz,Alimentos,3,29.84,10.0,80.57,50.0,Otro,Pendiente
+500327,2025-08-23,Sucursal Sur,Tarija,6,Detergente,Limpieza,6,15.6,10.0,84.24,44.0,Masculino,Completada
+500358,2026-02-23,Sucursal Sur,ORURO,4,Gaseosa,Bebidas,6,14.91,0.0,89.46,53.0,Masculino,Devuelta
+500338,2025-12-22,Sucursal Sur,Santa Cruz,7,Lejía,Limpieza,7,11.35,0.0,79.45,22.0,Femenino,Completada
+500437,2025-11-20,Sucursal Norte,Beni,8,Agua,Bebidas,4,16.59,0.0,66.36,43.0,Masculino,Completada
+500272,2026-04-20,Sucursal Centro,Cochabamba,3,Azúcar,Alimentos,5,28.19,0.0,140.95,46.0,Masculino,Completada
+500435,2025-11-30,Sucursal Norte,La Paz ,2,Harina,Alimentos,6,15.43,5.0,87.95,48.0,Masculino,Completada
+500292,2025-11-29,Sucursal Centro,Oruro,4,Jugo,Bebidas,5,17.63,15.0,74.93,29.0,Masculino,Completada
+500125,2025-12-02,Sucursal Norte,La Paz,2,Harina,Alimentos,4,22.27,5.0,84.63,,Masculino,Devuelta
+500545,2025-10-29,Sucursal Norte,Oruro,4,Harina,Alimentos,7,18.1,5.0,120.36,22.0,Femenino,Completada
+500011,2025-04-05,Sucursal Centro,Cochabamba,3,Pasta dental,Higiene,7,24.36,5.0,161.99,41.0,Masculino,Cancelada
+500318,2025-12-30,Sucursal Sur,oruro,4,Gaseosa,Bebidas,3,7.73,15.0,19.71,28.0,Masculino,Completada
+500055,2025-11-29,Sucursal Sur,Santa Cruz,7,Shampoo,Higiene,6,13.41,5.0,76.44,56.0,Femenino,Cancelada
+500567,,Sucursal Sur,Santa Cruz,7,Arroz,Alimentos,5,11.9,0.0,59.5,28.0,Femenino,Pendiente
+500552,2025-03-16,Sucursal Norte,La Paz ,2,Gaseosa,Bebidas,5,52.88,0.0,264.4,28.0,Masculino,Completada
+500456,2025-07-24,Sucursal Norte,Santa Cruz,7,Arroz,Alimentos,7,65.74,10.0,414.16,18.0,Masculino,Cancelada
+500594,2025-04-29,Sucursal Norte,La Paz,2,Balde,Hogar,8,38.6,10.0,277.92,32.0,Masculino,Completada
+500384,2025-04-28,Sucursal Centro,La Paz,2,Agua,Bebidas,8,12.46,15.0,84.73,32.0,Femenino,Completada
+500141,2025-08-14,Sucursal Sur,LA PAZ,2,Jugo,Bebidas,12,19.56,0.0,234.72,38.0,Masculino,Completada
+500569,2025-10-02,Sucursal Sur,Santa Cruz,7,Agua,Bebidas,3,13.62,10.0,36.77,49.0,Femenino,Completada
+500479,2025-05-22,Sucursal Centro,TARIJA,6,Arroz,Alimentos,5,16.01,0.0,80.05,34.0,Masculino,Completada
+500030,2026-04-13,Sucursal Sur,Chuquisaca,1,Gaseosa,Bebidas,4,8.7,5.0,33.06,36.0,Femenino,Cancelada
+500131,2025-09-10,Sucursal Sur,Tarija,6,Jugo,Bebidas,11,12.13,5.0,126.76,51.0,Masculino,Completada
+500570,,Sucursal Centro,Chuquisaca,1,Lámpara,Hogar,9,24.4,0.0,219.6,21.0,Masculino,Completada
+500061,2026-04-05,Sucursal Centro,La Paz,2,Gaseosa,Bebidas,3,19.9,10.0,53.73,59.0,Femenino,Pendiente
+500470,2025-06-28,Sucursal Sur,La Paz,2,Escoba,Hogar,8,31.17,0.0,249.36,19.0,Femenino,Completada
+500206,2025-07-26,Sucursal Centro,La Paz,2,Agua,Bebidas,8,47.16,15.0,320.69,39.0,Femenino,Cancelada
+500015,2025-11-30,Sucursal Norte,Santa Cruz,7,Lejía,Limpieza,5,38.25,15.0,162.56,38.0,Masculino,Completada
+500298,2025-02-08,Sucursal Centro,Beni,8,Aceite,Alimentos,9,17.77,20.0,127.94,31.0,Femenino,Completada
+500464,2025-07-26,Sucursal Sur,LA PAZ,2,Harina,Alimentos,2,11.82,15.0,20.09,27.0,Femenino,Completada
+500153,2025-01-29,Sucursal Norte,La Paz,2,Aceite,Alimentos,3,61.12,0.0,,25.0,Femenino,Completada
+500289,2025-01-25,Sucursal Sur,La Paz,2,Aceite,Alimentos,8,23.2,10.0,167.04,38.0,Masculino,Completada
+500354,2026-04-04,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,5,12.31,5.0,58.47,23.0,Otro,Completada
+500281,2026-02-18,Sucursal Sur,La Paz,2,Balde,Hogar,8,35.03,0.0,280.24,23.0,Femenino,Completada
+500556,2025-09-25,Sucursal Sur,santa cruz,7,Aceite,Alimentos,8,19.05,0.0,152.4,36.0,Masculino,Completada
+500519,2025-10-13,Sucursal Norte,SANTA CRUZ,7,Arroz,Alimentos,7,29.37,0.0,205.59,37.0,Femenino,Completada
+500185,2025-10-19,Sucursal Norte,La Paz,2,Gaseosa,Bebidas,2,48.29,0.0,96.58,,Masculino,Completada
+500189,2025-02-23,Sucursal Norte,Cochabamba,3,Jabón,Limpieza,3,12.5,0.0,37.5,38.0,Masculino,Completada
+500133,2025-02-10,Sucursal Centro,Cochabamba,3,Arroz,Alimentos,8,44.45,5.0,337.82,33.0,Femenino,Completada
+500193,2025-09-22,Sucursal Sur,La Paz ,2,Gaseosa,Bebidas,8,45.82,0.0,366.56,47.0,Femenino,Completada
+500420,2025-09-03,Sucursal Norte,La Paz,2,Agua,Bebidas,5,18.39,0.0,91.95,41.0,Masculino,Completada
+500342,2025-11-22,Sucursal Norte,SANTA CRUZ,7,Agua,Bebidas,7,10.82,10.0,68.17,18.0,Femenino,Completada
+500579,2025-07-10,Sucursal Centro,Potosí,5,Agua,Bebidas,4,13.82,0.0,55.28,39.0,Femenino,Completada
+500151,2026-01-18,Sucursal Centro,Oruro,4,Aceite,Alimentos,8,18.09,10.0,130.25,52.0,Masculino,Pendiente
+500419,2025-08-07,Sucursal Norte,Oruro,4,Harina,Alimentos,11,37.68,15.0,352.31,18.0,Femenino,Completada
+500455,2025-02-04,Sucursal Centro,Santa Cruz ,7,Jugo,Bebidas,4,12.1,10.0,43.56,47.0,Masculino,Cancelada
+500494,2025-09-25,Sucursal Sur,Cochabamba,3,Aceite,Alimentos,5,28.35,15.0,120.49,44.0,Masculino,Completada
+500162,2025-01-24,Sucursal Norte,Pando,9,Azúcar,Alimentos,9,20.79,0.0,187.11,31.0,Masculino,Devuelta
+500145,2025-12-20,Sucursal Centro,Santa Cruz,7,Pasta dental,Higiene,7,20.05,0.0,140.35,34.0,Femenino,Completada
+500170,2025-01-10,Sucursal Centro,Potosí,5,Escoba,Hogar,6,14.51,10.0,78.35,29.0,Femenino,Cancelada
+500572,2025-08-18,Sucursal Sur,La Paz ,2,Gaseosa,Bebidas,6,7.32,0.0,,38.0,Masculino,Completada
+500381,2025-02-22,Sucursal Sur,Santa Cruz,7,Lámpara,Hogar,8,10.93,0.0,87.44,42.0,Otro,Pendiente
+500376,2025-07-07,Sucursal Centro,Santa Cruz,7,Detergente,Limpieza,4,30.13,0.0,120.52,,Femenino,Completada
+500582,2025-06-30,Sucursal Centro,Santa Cruz,7,Azúcar,Alimentos,7,62.65,0.0,438.55,41.0,Femenino,Completada
+500148,2025-04-21,Sucursal Sur,LA PAZ,2,Harina,Alimentos,5,9.92,0.0,49.6,39.0,Femenino,Completada
+500474,2025-12-16,Sucursal Sur,la paz,2,Jabón,Limpieza,5,16.78,0.0,83.9,25.0,Femenino,Completada
+500457,2026-02-10,Sucursal Centro,SANTA CRUZ,7,Pasta dental,Higiene,4,18.36,20.0,58.75,54.0,Femenino,Completada
+500221,2025-02-23,Sucursal Norte,Chuquisaca,1,Lejía,Limpieza,6,16.05,10.0,86.67,27.0,Masculino,Pendiente
+500175,2025-03-11,Sucursal Centro,Santa Cruz ,7,Arroz,Alimentos,6,36.79,5.0,209.7,37.0,Femenino,Cancelada
+500268,2025-06-17,Sucursal Centro,Santa Cruz,7,Lejía,Limpieza,7,11.66,0.0,81.62,35.0,Masculino,Completada
+500076,2026-01-31,Sucursal Norte,La Paz,2,Aceite,Alimentos,3,56.25,0.0,168.75,40.0,Femenino,Completada
+500484,2025-10-18,Sucursal Centro,Cochabamba,3,Arroz,Alimentos,5,11.01,5.0,52.3,29.0,Femenino,Completada
+500413,2025-01-02,Sucursal Norte,Tarija,6,Gaseosa,Bebidas,6,40.32,0.0,241.92,26.0,Masculino,Completada
+500007,2025-07-10,Sucursal Centro,LA PAZ,2,Azúcar,Alimentos,9,16.1,5.0,137.66,37.0,Femenino,Completada
+500227,2025-09-14,Sucursal Norte,Santa Cruz,7,Pasta dental,Higiene,2,29.27,15.0,49.76,54.0,Femenino,Completada
+500216,2026-02-18,Sucursal Centro,LA PAZ,2,Jugo,Bebidas,3,15.17,5.0,43.23,31.0,Masculino,Completada
+500099,2025-08-17,Sucursal Sur,Santa Cruz,7,Gaseosa,Bebidas,3,60.47,0.0,181.41,30.0,Masculino,Devuelta
+500249,2026-04-19,Sucursal Norte,POTOSÍ,5,Arroz,Alimentos,5,30.04,0.0,,42.0,Femenino,Cancelada
+500106,2026-03-09,Sucursal Centro,Tarija,6,Jugo,Bebidas,6,28.68,0.0,172.08,30.0,Femenino,Completada
+500119,2025-05-17,Sucursal Sur,Oruro,4,Azúcar,Alimentos,5,18.29,10.0,82.3,45.0,Masculino,Completada
+500207,2025-07-07,Sucursal Sur,Santa Cruz,7,Azúcar,Alimentos,8,11.08,10.0,79.78,31.0,Femenino,Completada
+500113,2026-01-10,Sucursal Sur,Oruro,4,Escoba,Hogar,8,10.89,0.0,87.12,43.0,Masculino,Completada
+500529,2025-08-14,Sucursal Sur,Santa Cruz,7,Arroz,Alimentos,4,20.41,10.0,73.48,35.0,Femenino,Devuelta
+500305,2026-02-04,Sucursal Sur,La Paz,2,Harina,Alimentos,6,52.49,5.0,299.19,,Masculino,Completada
+500020,2026-02-16,Sucursal Sur,Santa Cruz,7,Balde,Hogar,5,16.12,15.0,68.51,55.0,Masculino,Completada
+500427,2025-01-23,Sucursal Centro,la paz,2,Gaseosa,Bebidas,5,19.32,0.0,,31.0,Masculino,Completada
+500394,2025-02-27,Sucursal Sur,La Paz,2,Jabón,Limpieza,5,79.52,10.0,357.84,34.0,,Completada
+500383,2026-03-01,Sucursal Sur,Oruro,4,Azúcar,Alimentos,7,36.1,10.0,227.43,41.0,Masculino,Completada
+500008,2025-09-11,Sucursal Norte,La Paz,2,Jugo,Bebidas,6,23.48,0.0,140.88,45.0,Femenino,Completada
+500161,2026-03-31,Sucursal Norte,Santa Cruz ,7,Aceite,Alimentos,3,32.72,5.0,93.25,49.0,Femenino,Completada
+500352,2025-10-09,Sucursal Centro,,5,Agua,Bebidas,5,28.17,15.0,119.72,,Masculino,Completada
+500047,2025-04-08,Sucursal Sur,La Paz ,2,Shampoo,Higiene,6,25.5,0.0,153.0,47.0,Femenino,Completada
+500424,2025-02-01,Sucursal Centro,Santa Cruz,7,Aceite,Alimentos,8,26.45,0.0,211.6,22.0,Femenino,Cancelada
+500311,2026-01-22,Sucursal Centro,Santa Cruz,7,Harina,Alimentos,5,17.37,0.0,86.85,56.0,Masculino,Completada
+500551,2025-06-06,Sucursal Norte,Tarija ,6,Gaseosa,Bebidas,6,19.63,0.0,117.78,43.0,Femenino,Cancelada
+500467,2025-04-26,Sucursal Centro,La Paz,2,Agua,Bebidas,5,17.38,0.0,86.9,37.0,Masculino,Completada
+500451,2026-03-14,Sucursal Centro,Oruro,4,Balde,Hogar,5,12.61,5.0,59.9,54.0,Masculino,Completada
+500364,2025-02-25,Sucursal Norte,La Paz,2,Harina,Alimentos,4,24.23,0.0,96.92,45.0,Masculino,Completada
+500294,2025-11-04,Sucursal Sur,La Paz,2,Aceite,Alimentos,10,20.66,0.0,206.6,39.0,Femenino,Completada
+500218,2026-04-09,Sucursal Centro,La Paz,2,Aceite,Alimentos,5,25.44,0.0,127.2,22.0,,Completada
+500377,2025-08-31,Sucursal Sur,La Paz,2,Aceite,Alimentos,6,30.43,5.0,173.45,21.0,Femenino,Cancelada
+500124,2026-03-05,Sucursal Sur,La Paz,2,Balde,Hogar,8,27.23,0.0,217.84,36.0,Femenino,Completada
+500549,2025-10-11,Sucursal Norte,,3,Arroz,Alimentos,11,72.17,15.0,674.79,52.0,Femenino,Completada
+500200,2025-02-16,Sucursal Sur,La Paz,2,Arroz,Alimentos,8,21.8,0.0,174.4,47.0,Femenino,Devuelta
+500423,2025-10-29,Sucursal Norte,La Paz,2,Azúcar,Alimentos,5,17.09,10.0,76.9,27.0,Femenino,Cancelada
+500003,2025-05-29,Sucursal Norte,La Paz,2,Agua,Bebidas,10,13.12,10.0,118.08,39.0,Femenino,Completada
+500395,2025-02-22,Sucursal Norte,Chuquisaca,1,Azúcar,Alimentos,13,24.27,15.0,268.18,26.0,Femenino,Devuelta
+500560,2025-07-10,Sucursal Sur,SANTA CRUZ,7,Shampoo,Higiene,8,25.05,0.0,200.4,29.0,Masculino,Completada
+500029,2026-04-09,Sucursal Sur,La Paz,2,Agua,Bebidas,10,15.53,0.0,155.3,36.0,Femenino,Completada
+500534,2026-03-07,Sucursal Sur,Tarija ,6,Gaseosa,Bebidas,6,14.02,0.0,84.12,55.0,Femenino,Pendiente
+500021,2026-02-09,Sucursal Sur,Chuquisaca,1,Shampoo,Higiene,10,14.09,10.0,126.81,42.0,Masculino,Cancelada
+500032,2025-02-27,Sucursal Centro,La Paz,2,Balde,Hogar,4,16.52,5.0,62.78,44.0,Masculino,Completada
+500576,2025-02-08,Sucursal Norte,Santa Cruz,7,Balde,Hogar,6,13.55,0.0,81.3,,Masculino,Completada
+500492,2025-06-10,Sucursal Norte,Cochabamba,3,Shampoo,Higiene,8,13.57,10.0,97.7,23.0,,Pendiente
+500348,2025-01-14,Sucursal Norte,,5,Azúcar,Alimentos,9,17.62,5.0,150.65,19.0,Femenino,Completada
+500477,2025-03-26,Sucursal Norte,Beni ,8,Jugo,Bebidas,7,27.44,0.0,192.08,29.0,Femenino,Pendiente
+500082,2025-11-30,Sucursal Centro,Potosí,5,Arroz,Alimentos,3,6.78,5.0,19.32,,Masculino,Completada
+500495,2025-04-26,Sucursal Sur,Santa Cruz,7,Escoba,Hogar,3,19.17,5.0,54.63,240.0,Masculino,Completada
+500382,2025-05-30,Sucursal Norte,Chuquisaca,1,Agua,Bebidas,6,39.45,0.0,236.7,57.0,Masculino,Completada
+500010,2025-10-06,Sucursal Norte,La Paz,2,Lejía,Limpieza,15,26.47,0.0,397.05,22.0,Masculino,Completada
+500323,2025-01-22,Sucursal Centro,La Paz ,2,Lejía,Limpieza,7,19.34,0.0,135.38,26.0,Masculino,Devuelta
+500411,2025-09-18,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,4,,0.0,38.2,57.0,Masculino,Completada
+500171,2025-02-09,Sucursal Centro,La Paz,2,Shampoo,Higiene,8,34.88,5.0,265.09,25.0,Femenino,Completada
+500564,2025-02-20,Sucursal Centro,Santa Cruz,7,Lámpara,Hogar,8,42.0,10.0,302.4,29.0,Femenino,Completada
+500441,2025-11-14,Sucursal Norte,La Paz,2,Lejía,Limpieza,5,12.32,0.0,61.6,46.0,Femenino,Completada
+500595,2025-12-06,Sucursal Centro,La Paz,2,Azúcar,Alimentos,5,31.9,20.0,127.6,31.0,Femenino,Completada
+500103,,Sucursal Norte,Santa Cruz,7,Azúcar,Alimentos,4,30.17,0.0,120.68,31.0,Femenino,Completada
+500271,2025-10-19,Sucursal Sur,tarija,6,Lejía,Limpieza,3,58.87,0.0,176.61,52.0,Masculino,Completada
+500531,2025-02-15,Sucursal Norte,La Paz,2,Shampoo,Higiene,8,17.46,0.0,139.68,35.0,Femenino,Completada
+500316,2025-02-27,Sucursal Sur,La Paz,2,Azúcar,Alimentos,6,50.04,5.0,285.23,,Masculino,Completada
+500355,2025-01-08,Sucursal Centro,Cochabamba,3,Detergente,Limpieza,3,15.5,10.0,41.85,31.0,Femenino,Completada
+500350,2025-03-28,Sucursal Sur,La Paz,2,Aceite,Alimentos,5,10.08,5.0,,23.0,Femenino,Completada
+500144,2025-10-03,Sucursal Sur,Santa Cruz,7,Lejía,Limpieza,9,31.09,10.0,251.83,50.0,Masculino,Completada
+500062,2026-02-12,Sucursal Norte,SANTA CRUZ,7,Azúcar,Alimentos,7,26.35,5.0,175.23,55.0,Femenino,Completada
+500270,2025-12-01,Sucursal Sur,Santa Cruz,7,Gaseosa,Bebidas,3,17.55,5.0,50.02,60.0,Femenino,Cancelada
+500459,2025-10-15,Sucursal Norte,potosí,5,Lejía,Limpieza,7,10.0,0.0,70.0,46.0,Femenino,Cancelada
+500116,2025-03-14,Sucursal Centro,La Paz,2,Azúcar,Alimentos,4,38.63,0.0,40000.0,52.0,Femenino,Pendiente
+500086,2025-06-20,Sucursal Norte,,7,Shampoo,Higiene,11,16.43,0.0,180.73,27.0,Femenino,Devuelta
+500049,2025-10-18,Sucursal Sur,Santa Cruz,7,Jugo,Bebidas,8,26.5,5.0,201.4,42.0,Femenino,Completada
+500361,2025-08-13,Sucursal Norte,SANTA CRUZ,7,Gaseosa,Bebidas,6,14.62,5.0,83.33,59.0,Masculino,Completada
+500137,2026-04-22,Sucursal Centro,Cochabamba,3,Azúcar,Alimentos,6,12.45,0.0,74.7,42.0,Masculino,Completada
+500134,2025-06-20,Sucursal Norte,Santa Cruz,7,Jabón,Limpieza,7,20.23,0.0,141.61,52.0,Femenino,Cancelada
+500362,2025-10-29,Sucursal Sur,Tarija,6,Arroz,Alimentos,4,25.18,0.0,100.72,26.0,Femenino,Completada
+500341,2025-05-28,Sucursal Sur,SANTA CRUZ,7,Azúcar,Alimentos,4,8.38,0.0,33.52,41.0,Masculino,Pendiente
+500452,2025-07-07,Sucursal Centro,Santa Cruz,7,Azúcar,Alimentos,10,37.58,0.0,,28.0,Otro,Completada

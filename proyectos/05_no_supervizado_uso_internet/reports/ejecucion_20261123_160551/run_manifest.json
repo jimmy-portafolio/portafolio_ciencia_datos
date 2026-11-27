@@ -1,0 +1,1770 @@
+{
+  "manifest_version": 1,
+  "run_id": "ejecucion_20261123_160551",
+  "template_version": "0.6.0-fase6",
+  "phase": 6,
+  "created_at": "2026-11-23T16:15:54",
+  "started_at": "2026-11-23T16:05:51",
+  "input": {
+    "file": "C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\portafolio_ciencia_datos\\proyectos\\05_no_supervizado_uso_internet\\data\\clean\\dataset_limpio.csv",
+    "dataset_name": "dataset_limpio",
+    "format": "csv",
+    "sha256": "701a5848541c71855ad00aff767c89f5ca088fc8f79cbe27ceb863bb8751f17c",
+    "n_rows": 5032,
+    "n_columns": 15
+  },
+  "columns": {
+    "used_for_modeling": [
+      "q038_paga_mes_promedio_servicio_internet",
+      "q039_megas_consume_promedio_cantidad",
+      "q043_promedio_dias_semana_utiliza_internet",
+      "q050_recabar_informacion_requisitos_formularios_tramites",
+      "q054_realizar_tramites_completamente_traves_internet",
+      "q069_realizado_curso_diplomado_maestria_internet",
+      "q077_realizado_compra_traves_internet",
+      "q086_vez_vendido_algo_ofertandolo_internet",
+      "q095_consulta_movimientos_saldos_cuenta_banco",
+      "q096_transferencia_cuentas_bancarias",
+      "q097_pagos_servicios_productos_traves_cuenta",
+      "q099_utiliza_redes_sociales_internet",
+      "q102_promedio_dias_semana_utiliza_redes",
+      "q125_utiliza_correo_electronico"
+    ],
+    "id": [
+      "id_boleta"
+    ],
+    "excluded_by_user": [],
+    "auxiliary": [],
+    "date_excluded": [],
+    "unresolved": []
+  },
+  "configuration": {
+    "file": "C:\\Users\\HP-Core i7\\Documents\\metodología_CRISP-DM\\portafolio_ciencia_datos\\proyectos\\05_no_supervizado_uso_internet\\config\\encuesta.yaml",
+    "sha256": "308f295c979b15b7c22c96b66b865e46f6db6cde56a83f075c49cf9128db9857",
+    "random_seed": 42
+  },
+  "environment": {
+    "python": "3.13.17",
+    "platform": "Windows-11-10.0.22000-SP0",
+    "lib.numpy": "2.5.3",
+    "lib.pandas": "3.0.5",
+    "lib.scipy": "1.18.1",
+    "lib.scikit-learn": "1.9.1",
+    "lib.PyYAML": "6.0.3",
+    "lib.joblib": "1.6.0",
+    "lib.pyarrow": "26.0.1",
+    "lib.openpyxl": "3.1.5",
+    "lib.matplotlib": "3.11.2",
+    "lib.seaborn": "no instalada",
+    "lib.plotly": "no instalada",
+    "lib.kmodes": "0.12.2",
+    "lib.umap-learn": "0.6.0",
+    "lib.pytest": "9.1.1"
+  },
+  "algorithms": {
+    "clustering/kmeans": {
+      "family": "clustering",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_clusters": 3,
+        "init": "k-means++",
+        "n_init": 10,
+        "max_iter": 300,
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": "clustering_kmeans.joblib"
+    },
+    "clustering/kprototypes": {
+      "family": "clustering",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_clusters": 3,
+        "init": "Huang",
+        "n_init": 10,
+        "max_iter": 100,
+        "gamma": null,
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "mixed",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "original",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 14
+      },
+      "model_file": "clustering_kprototypes.joblib"
+    },
+    "clustering/dbscan": {
+      "family": "clustering",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "eps": 1.5,
+        "min_samples": 5,
+        "metric": "euclidean"
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": null
+    },
+    "dimensionality_reduction/pca": {
+      "family": "dimensionality_reduction",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_components": 3,
+        "svd_solver": "auto",
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 4
+      },
+      "model_file": "dimensionality_pca.joblib"
+    },
+    "dimensionality_reduction/tsne": {
+      "family": "dimensionality_reduction",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_components": 2,
+        "perplexity": 30.0,
+        "learning_rate": "auto",
+        "max_iter": 1000,
+        "init": "pca",
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 4
+      },
+      "model_file": null
+    },
+    "dimensionality_reduction/nmf": {
+      "family": "dimensionality_reduction",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_components": 3,
+        "init": null,
+        "max_iter": 500,
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "minmax",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 4
+      },
+      "model_file": "dimensionality_nmf.joblib"
+    },
+    "dimensionality_reduction/truncated_svd": {
+      "family": "dimensionality_reduction",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_components": 3,
+        "algorithm": "randomized",
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": "dimensionality_truncated_svd.joblib"
+    },
+    "anomaly_detection/isolation_forest": {
+      "family": "anomaly_detection",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_estimators": 100,
+        "max_samples": "auto",
+        "contamination": 0.05,
+        "max_features": 1.0,
+        "bootstrap": false,
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "none",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": "anomaly_isolation_forest.joblib"
+    },
+    "anomaly_detection/local_outlier_factor": {
+      "family": "anomaly_detection",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "n_neighbors": 20,
+        "algorithm": "auto",
+        "leaf_size": 30,
+        "metric": "minkowski",
+        "p": 2,
+        "contamination": "auto",
+        "novelty": false
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": null
+    },
+    "anomaly_detection/one_class_svm": {
+      "family": "anomaly_detection",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "kernel": "rbf",
+        "degree": 3,
+        "gamma": "scale",
+        "coef0": 0.0,
+        "tol": 0.001,
+        "nu": 0.05,
+        "shrinking": true,
+        "cache_size": 200,
+        "max_iter": -1
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes",
+        "q050_recabar_informacion_requisitos_formularios_tramites",
+        "q054_realizar_tramites_completamente_traves_internet",
+        "q069_realizado_curso_diplomado_maestria_internet",
+        "q077_realizado_compra_traves_internet",
+        "q086_vez_vendido_algo_ofertandolo_internet",
+        "q095_consulta_movimientos_saldos_cuenta_banco",
+        "q096_transferencia_cuentas_bancarias",
+        "q097_pagos_servicios_productos_traves_cuenta",
+        "q099_utiliza_redes_sociales_internet",
+        "q125_utiliza_correo_electronico"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 24
+      },
+      "model_file": "anomaly_one_class_svm.joblib"
+    },
+    "anomaly_detection/elliptic_envelope": {
+      "family": "anomaly_detection",
+      "status": "ajustado",
+      "reason": "",
+      "configured_params": {
+        "contamination": 0.05,
+        "support_fraction": null,
+        "assume_centered": false,
+        "store_precision": true,
+        "random_state": null
+      },
+      "original_variables_used": [
+        "q038_paga_mes_promedio_servicio_internet",
+        "q039_megas_consume_promedio_cantidad",
+        "q043_promedio_dias_semana_utiliza_internet",
+        "q102_promedio_dias_semana_utiliza_redes"
+      ],
+      "preparation": {
+        "representation": "matrix",
+        "numeric_scaling": "standard",
+        "categorical_encoding": "onehot",
+        "ordinal_treatment": "rank",
+        "n_prepared_columns": 4
+      },
+      "model_file": "anomaly_elliptic_envelope.joblib"
+    }
+  },
+  "stability": {
+    "clustering/kmeans": {
+      "family": "clustering",
+      "algorithm": "kmeans",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "ari",
+      "primary_mean": 1.0,
+      "primary_min": 1.0,
+      "level": "alta",
+      "identical_runs": true,
+      "reason": ""
+    },
+    "clustering/kprototypes": {
+      "family": "clustering",
+      "algorithm": "kprototypes",
+      "status": "no_ejecutada",
+      "n_runs": 0,
+      "primary_measure": "ari",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "no calculable",
+      "identical_runs": false,
+      "reason": "El ajuste principal tardó 121 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+    },
+    "clustering/dbscan": {
+      "family": "clustering",
+      "algorithm": "dbscan",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "ari",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "dimensionality_reduction/pca": {
+      "family": "dimensionality_reduction",
+      "algorithm": "pca",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 1.0,
+      "primary_min": 1.0,
+      "level": "alta",
+      "identical_runs": true,
+      "reason": ""
+    },
+    "dimensionality_reduction/tsne": {
+      "family": "dimensionality_reduction",
+      "algorithm": "tsne",
+      "status": "no_ejecutada",
+      "n_runs": 0,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "no calculable",
+      "identical_runs": false,
+      "reason": "El ajuste principal tardó 79 s (límite de repetición: 30 s, stability.max_fit_seconds): no se repite para no multiplicar el tiempo."
+    },
+    "dimensionality_reduction/nmf": {
+      "family": "dimensionality_reduction",
+      "algorithm": "nmf",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 0.9936299999999999,
+      "primary_min": 0.9923333333333333,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "dimensionality_reduction/truncated_svd": {
+      "family": "dimensionality_reduction",
+      "algorithm": "truncated_svd",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "neighbor_overlap",
+      "primary_mean": 0.9979133333333333,
+      "primary_min": 0.9965666666666666,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "anomaly_detection/isolation_forest": {
+      "family": "anomaly_detection",
+      "algorithm": "isolation_forest",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": 0.806476144043297,
+      "primary_min": 0.7622377622377622,
+      "level": "moderada",
+      "identical_runs": false,
+      "reason": ""
+    },
+    "anomaly_detection/local_outlier_factor": {
+      "family": "anomaly_detection",
+      "algorithm": "local_outlier_factor",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "anomaly_detection/one_class_svm": {
+      "family": "anomaly_detection",
+      "algorithm": "one_class_svm",
+      "status": "determinista",
+      "n_runs": 0,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": null,
+      "primary_min": null,
+      "level": "determinista",
+      "identical_runs": false,
+      "reason": "No tiene parámetro de semilla (random_state): con los mismos datos y parámetros da siempre el mismo resultado, así que no se repite."
+    },
+    "anomaly_detection/elliptic_envelope": {
+      "family": "anomaly_detection",
+      "algorithm": "elliptic_envelope",
+      "status": "evaluada",
+      "n_runs": 5,
+      "primary_measure": "jaccard_flagged",
+      "primary_mean": 0.9874446349686121,
+      "primary_min": 0.96875,
+      "level": "alta",
+      "identical_runs": false,
+      "reason": ""
+    }
+  },
+  "stability_seeds": {
+    "clustering/kmeans": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "clustering/kprototypes": [],
+    "clustering/dbscan": [],
+    "dimensionality_reduction/pca": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "dimensionality_reduction/tsne": [],
+    "dimensionality_reduction/nmf": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "dimensionality_reduction/truncated_svd": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "anomaly_detection/isolation_forest": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "anomaly_detection/local_outlier_factor": [],
+    "anomaly_detection/one_class_svm": [],
+    "anomaly_detection/elliptic_envelope": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "sweeps": {
+    "clustering/kmeans": {
+      "family": "clustering",
+      "algorithm": "kmeans",
+      "parameter": "n_clusters",
+      "status": "barrido",
+      "values_tried": 7,
+      "values_fitted": 7,
+      "min_value": 2,
+      "max_value": 8,
+      "reason": ""
+    },
+    "clustering/kprototypes": {
+      "family": "clustering",
+      "algorithm": "kprototypes",
+      "parameter": "n_clusters",
+      "status": "omitido",
+      "values_tried": 0,
+      "values_fitted": 0,
+      "min_value": null,
+      "max_value": null,
+      "reason": "el ajuste principal tardó 121 s (límite: 30 s, sweeps.max_fit_seconds) y el barrido lo ajustaría muchas veces."
+    },
+    "dimensionality_reduction/pca": {
+      "family": "dimensionality_reduction",
+      "algorithm": "pca",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 4,
+      "values_fitted": 4,
+      "min_value": 1,
+      "max_value": 4,
+      "reason": ""
+    },
+    "dimensionality_reduction/nmf": {
+      "family": "dimensionality_reduction",
+      "algorithm": "nmf",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 4,
+      "values_fitted": 4,
+      "min_value": 1,
+      "max_value": 4,
+      "reason": ""
+    },
+    "dimensionality_reduction/truncated_svd": {
+      "family": "dimensionality_reduction",
+      "algorithm": "truncated_svd",
+      "parameter": "n_components",
+      "status": "barrido",
+      "values_tried": 10,
+      "values_fitted": 10,
+      "min_value": 1,
+      "max_value": 10,
+      "reason": ""
+    }
+  },
+  "export": {
+    "export/dataset_enriquecido.csv": "escrito",
+    "export/column_dictionary.csv": "escrito",
+    "export/dataset_enriquecido.parquet": "escrito",
+    "export/dataset_enriquecido.xlsx": "escrito",
+    "export/resumen_resultados.xlsx": "escrito (11 hojas)"
+  },
+  "enriched_dataset": {
+    "join_method": "identificadores: id_boleta",
+    "joined": [
+      "clustering/kmeans",
+      "clustering/kprototypes",
+      "clustering/dbscan",
+      "dimensionality_reduction/pca",
+      "dimensionality_reduction/tsne",
+      "dimensionality_reduction/nmf",
+      "dimensionality_reduction/truncated_svd",
+      "anomaly_detection/isolation_forest",
+      "anomaly_detection/local_outlier_factor",
+      "anomaly_detection/one_class_svm",
+      "anomaly_detection/elliptic_envelope"
+    ],
+    "not_joined": {},
+    "n_rows": 5032,
+    "n_columns": 45
+  },
+  "models": [
+    {
+      "algorithm": "clustering/kmeans",
+      "file": "clustering_kmeans.joblib",
+      "bytes": 34560,
+      "sha256": "1be434662f592086b572313d241f8d7367e213d22b282b61790a6d9335c590d0"
+    },
+    {
+      "algorithm": "clustering/kprototypes",
+      "file": "clustering_kprototypes.joblib",
+      "bytes": 18765,
+      "sha256": "e64ea4f1b0353473c74161e23a7805318a811486af62774de93e2b0b138b74e1"
+    },
+    {
+      "algorithm": "dimensionality_reduction/pca",
+      "file": "dimensionality_pca.joblib",
+      "bytes": 8090,
+      "sha256": "245dce7c6c03f7afc990e66945869777347cdcc1bc0bd46f0f47a7076ef0aa23"
+    },
+    {
+      "algorithm": "dimensionality_reduction/nmf",
+      "file": "dimensionality_nmf.joblib",
+      "bytes": 8107,
+      "sha256": "5d2d5b8775d1aee66f9d29d62a451a4a543e5a1160ad7210c6903ba89ed26da2"
+    },
+    {
+      "algorithm": "dimensionality_reduction/truncated_svd",
+      "file": "dimensionality_truncated_svd.joblib",
+      "bytes": 14484,
+      "sha256": "f703a73109246067a004f5ddd4001bd3fbd1998038e0ab3f4a817570ff37578c"
+    },
+    {
+      "algorithm": "anomaly_detection/isolation_forest",
+      "file": "anomaly_isolation_forest.joblib",
+      "bytes": 1255851,
+      "sha256": "f9fb4376ec4efdd17d17435dce77b77dc9fe96e6dd107bd7234bd870544844e0"
+    },
+    {
+      "algorithm": "anomaly_detection/one_class_svm",
+      "file": "anomaly_one_class_svm.joblib",
+      "bytes": 69056,
+      "sha256": "174d0aea4fe97a7019ff57c57efebba28be2b52dc17b48b79627d0e568694f9c"
+    },
+    {
+      "algorithm": "anomaly_detection/elliptic_envelope",
+      "file": "anomaly_elliptic_envelope.joblib",
+      "bytes": 58857,
+      "sha256": "799e4ca76ee93f9d48d54cc364c0193aeb43539aa36c000220a88678298f2a18"
+    }
+  ],
+  "preproc_template_trace": null,
+  "generated_files": [
+    {
+      "file": "anomaly_detection/anomaly_detection_capabilities.csv",
+      "bytes": 507,
+      "sha256": "31388ae8216ecdbf0ade091a1b739fff884f4e62f2b879949422dabd7ecef2b0"
+    },
+    {
+      "file": "anomaly_detection/anomaly_detection_summary.csv",
+      "bytes": 1132,
+      "sha256": "15371b754258f73e638d8e09014f8ae4b11aac14b2dd495350d4e5abcf9a057f"
+    },
+    {
+      "file": "anomaly_detection/elliptic_envelope/informe.md",
+      "bytes": 5091,
+      "sha256": "8e94d6f016b22e725855610a6e90b552868308d54ced6385c910fe1d6aab2d8d"
+    },
+    {
+      "file": "anomaly_detection/elliptic_envelope/params_used.json",
+      "bytes": 1371,
+      "sha256": "b5fe4b1e4ff68adfceaac35499754365ff7199abdcbf2d052d202ea306e22a6e"
+    },
+    {
+      "file": "anomaly_detection/elliptic_envelope/scores.csv",
+      "bytes": 383317,
+      "sha256": "2b276e2b02b5b80e881e2873306dfb60efad27b640cc4dccea9d3be18ee6a95b"
+    },
+    {
+      "file": "anomaly_detection/elliptic_envelope/top_anomalies.csv",
+      "bytes": 3142,
+      "sha256": "65d2916f4fe959b9476f766bb2dc807bc0247a0b97a63dbf7b64f9c9106a10ba"
+    },
+    {
+      "file": "anomaly_detection/elliptic_envelope/variable_differences.csv",
+      "bytes": 894,
+      "sha256": "cb9ceca37f465c5bfac212314703f84c4ed1933e646595ea025740453540372f"
+    },
+    {
+      "file": "anomaly_detection/isolation_forest/informe.md",
+      "bytes": 6311,
+      "sha256": "3a823c8dbe9c2268fdc1f9356d6ba4e1d1a18eef92d8aa4ef35a0ec60ffe9fc0"
+    },
+    {
+      "file": "anomaly_detection/isolation_forest/params_used.json",
+      "bytes": 1399,
+      "sha256": "daf0b8c3d861d2de2bf1e2a3f2d98ffa9505b374c686c780d08870d20694bf42"
+    },
+    {
+      "file": "anomaly_detection/isolation_forest/scores.csv",
+      "bytes": 392706,
+      "sha256": "043a9f84c5c7a72b2b480817d44adfdb66428e821d0682504a56de712d5673c6"
+    },
+    {
+      "file": "anomaly_detection/isolation_forest/top_anomalies.csv",
+      "bytes": 5504,
+      "sha256": "91ed5d436a54780e73ddeba07f1e5c3e065689737e4d88c5432e278b0d6de5cd"
+    },
+    {
+      "file": "anomaly_detection/isolation_forest/variable_differences.csv",
+      "bytes": 2750,
+      "sha256": "57171bffeace56d38e025a228b461156271d50fb95fc6299cd25bfd55633c055"
+    },
+    {
+      "file": "anomaly_detection/local_outlier_factor/informe.md",
+      "bytes": 6667,
+      "sha256": "166fa4fa6ed2e934500ea5c342e28fc5af071be6f8df56b2e2525f601499e79a"
+    },
+    {
+      "file": "anomaly_detection/local_outlier_factor/params_used.json",
+      "bytes": 1756,
+      "sha256": "397fb2bca1b152ae196e03e3f546324247653a6ceff72db42ac62ddb7dd6fd44"
+    },
+    {
+      "file": "anomaly_detection/local_outlier_factor/scores.csv",
+      "bytes": 296425,
+      "sha256": "07860e5f94c918bc28bc4dad81981e73825283804c57c15014f67240ec7da58f"
+    },
+    {
+      "file": "anomaly_detection/local_outlier_factor/top_anomalies.csv",
+      "bytes": 4743,
+      "sha256": "9ff72fb9b0742efeddd58863b9d621a9d775b7e48985594feb2cdd308c6e922f"
+    },
+    {
+      "file": "anomaly_detection/local_outlier_factor/variable_differences.csv",
+      "bytes": 2754,
+      "sha256": "3d87774e3b2add9154fcaee142e2e6bd82bd2ee1c9bf43745861d61e12d6ef98"
+    },
+    {
+      "file": "anomaly_detection/one_class_svm/informe.md",
+      "bytes": 6560,
+      "sha256": "e141b0f90915d45abd1f3af6df0e22981e42fe12fe2927a0df097135d8143b44"
+    },
+    {
+      "file": "anomaly_detection/one_class_svm/params_used.json",
+      "bytes": 1665,
+      "sha256": "e7a4241d35aa7801a9f06ad7081fa2bf773b38147706e071300ebfc7f9fe90b6"
+    },
+    {
+      "file": "anomaly_detection/one_class_svm/scores.csv",
+      "bytes": 370602,
+      "sha256": "0af377908ca8bd03d8009cc4fdafd0ae2a138d6fc598623f1afa2b0b96a5b63d"
+    },
+    {
+      "file": "anomaly_detection/one_class_svm/top_anomalies.csv",
+      "bytes": 4825,
+      "sha256": "14b847d53b876d5b6bb72bfef6cedf873421aa3ad62045cab4e852d28f75414a"
+    },
+    {
+      "file": "anomaly_detection/one_class_svm/variable_differences.csv",
+      "bytes": 2755,
+      "sha256": "34868f33349955bcda7df1f20fc25ae2d19945e6cf98fda18177684ea10294e2"
+    },
+    {
+      "file": "clustering/clustering_capabilities.csv",
+      "bytes": 262,
+      "sha256": "13aef84a4bd4436ccca0f2df39c79d26c97cc00e723dafb3e4491885e78e9c85"
+    },
+    {
+      "file": "clustering/clustering_summary.csv",
+      "bytes": 712,
+      "sha256": "b5d6a7f6f2d0e0983f8e5070f1bc4d546aac4530c4f1bebe4d9ff97b63cefd49"
+    },
+    {
+      "file": "clustering/dbscan/informe.md",
+      "bytes": 10502,
+      "sha256": "42059fec5f0bde6af9331b03565c1520fc3ba930a46e35ed63132ccea1e2293b"
+    },
+    {
+      "file": "clustering/dbscan/labels.csv",
+      "bytes": 66762,
+      "sha256": "29aa03e3373a8d747e3a34227463fd42bad478f33fc90d4be5ac442a42c1fa2e"
+    },
+    {
+      "file": "clustering/dbscan/params_used.json",
+      "bytes": 876,
+      "sha256": "7e782381bac413b4786cf09a02530ec832471ccd87c1a3f4077104712a89ae4c"
+    },
+    {
+      "file": "clustering/dbscan/profile_categorical.csv",
+      "bytes": 16002,
+      "sha256": "1b6664462557d085ca57a40aff403f7b2c04115c48a5fd9d3916ffd1ecd71d72"
+    },
+    {
+      "file": "clustering/dbscan/profile_differentiation.csv",
+      "bytes": 1359,
+      "sha256": "af57491ec6511de995c19f3455ae5ad949186140a6da581822c388435f25c783"
+    },
+    {
+      "file": "clustering/dbscan/profile_numeric.csv",
+      "bytes": 4127,
+      "sha256": "4ba2f53867d270375fd212a8913371d2a28bb16e9418f9a33e6a23a7c53f724b"
+    },
+    {
+      "file": "clustering/dbscan/profile_sizes.csv",
+      "bytes": 283,
+      "sha256": "af323ee674e9fda1667b82aea352e4c076fcf3ef4a36706e6d562c81ecdc95d5"
+    },
+    {
+      "file": "clustering/kmeans/informe.md",
+      "bytes": 6118,
+      "sha256": "c1ed03651b223b7c29e42d8c4e38868f77abf777779954e83cdc023e639cb96b"
+    },
+    {
+      "file": "clustering/kmeans/labels.csv",
+      "bytes": 66385,
+      "sha256": "510d17a1e8257eb6897ff9e8a0bffb74f102f711d50d3f9cdfbbc2ffa6e61af0"
+    },
+    {
+      "file": "clustering/kmeans/params_used.json",
+      "bytes": 997,
+      "sha256": "3e47724916bfc5df2c0d9c1eccd9cc4dbebbfaff8b86b4962329ce449c48f885"
+    },
+    {
+      "file": "clustering/kmeans/profile_categorical.csv",
+      "bytes": 7049,
+      "sha256": "780d9997ab1632ef1985b33d5f899226774dde3ba64860c75d5345ed677b21c9"
+    },
+    {
+      "file": "clustering/kmeans/profile_differentiation.csv",
+      "bytes": 1349,
+      "sha256": "92ca9e7178dcd6d73e8d5de092ddd12b16054d9f512747bd65cc861d9d9f0d99"
+    },
+    {
+      "file": "clustering/kmeans/profile_numeric.csv",
+      "bytes": 2027,
+      "sha256": "bd6c72987d2a1b666d86e2465ee29269de0da82563fec66742406f95cd261e15"
+    },
+    {
+      "file": "clustering/kmeans/profile_sizes.csv",
+      "bytes": 127,
+      "sha256": "7b197350306793829f001f5b4e14f865aa6ed91f4deae37441fa9cccf8e8d1fd"
+    },
+    {
+      "file": "clustering/kprototypes/informe.md",
+      "bytes": 6553,
+      "sha256": "9fc31b9fc87d95415664e0459b25ca1bd10bc8994dd99d0af090006ecafe9333"
+    },
+    {
+      "file": "clustering/kprototypes/labels.csv",
+      "bytes": 66385,
+      "sha256": "fa4b07e477860b33287cf117dfdc13927c53657bb36cae360cf1419900567c62"
+    },
+    {
+      "file": "clustering/kprototypes/params_used.json",
+      "bytes": 1262,
+      "sha256": "7f9b764bfc250d71e97a55ac704f1e0af8e3560ddd1c9e2fb9320bf0811a3273"
+    },
+    {
+      "file": "clustering/kprototypes/profile_categorical.csv",
+      "bytes": 7042,
+      "sha256": "1a44dd12b0c98bf166a24ad1d6ee1a9d2297f9bb308cf966a6f21365d0d6ed13"
+    },
+    {
+      "file": "clustering/kprototypes/profile_differentiation.csv",
+      "bytes": 1349,
+      "sha256": "e62822d7fb13bd0b57b8d87b6cb9667990a379d28a86027f947ede35950f710f"
+    },
+    {
+      "file": "clustering/kprototypes/profile_numeric.csv",
+      "bytes": 2008,
+      "sha256": "66561f2f5ff2272b2ba0966dfc506a2fa2179653b90d5017e903710b7609f1b1"
+    },
+    {
+      "file": "clustering/kprototypes/profile_sizes.csv",
+      "bytes": 127,
+      "sha256": "79b4b332d40431368ed3879c5a5ff38f441c95dd4a58c2621276c95fa9e4da5c"
+    },
+    {
+      "file": "comparison/anomaly_comparison_external_metrics.csv",
+      "bytes": 179,
+      "sha256": "a5640df233cdaa03d6047d34059a98aa188d3eb15ace723e9df3259d30ccf046"
+    },
+    {
+      "file": "comparison/anomaly_comparison_summary.csv",
+      "bytes": 3757,
+      "sha256": "4038563a6df7192520ef3dbc66887c1f6562918ed5d64949a2cde801d45b2577"
+    },
+    {
+      "file": "comparison/anomaly_flag_jaccard.csv",
+      "bytes": 417,
+      "sha256": "b225c8ffb33ba44ab9b92308443cba035ac84324dbacb010bb82defb83193d6b"
+    },
+    {
+      "file": "comparison/anomaly_rank_correlation.csv",
+      "bytes": 411,
+      "sha256": "9821364f8191f789031c16e61fc17424bc146e20e809dbdc5b90674b05c2aa6f"
+    },
+    {
+      "file": "comparison/anomaly_topk_overlap.csv",
+      "bytes": 229,
+      "sha256": "e9a7cc04acc7330513a0fbfae457ba401d3a0c36e8d6ce4cf60aea00edf391d5"
+    },
+    {
+      "file": "comparison/clustering_ari.csv",
+      "bytes": 192,
+      "sha256": "70755cef283871a268027097caed7150dbfcbf35af1f3424d07d4db194f22cae"
+    },
+    {
+      "file": "comparison/clustering_comparison_metrics.csv",
+      "bytes": 403,
+      "sha256": "df6f601f53714d2445b1e4e33df4130962f6f5618869ca2a35f0fc6f8279a18b"
+    },
+    {
+      "file": "comparison/clustering_comparison_summary.csv",
+      "bytes": 2550,
+      "sha256": "73db44f450d7b54051115efa05daa4ed8fa852d29f49974b1c3e112ef77476f9"
+    },
+    {
+      "file": "comparison/clustering_n_common.csv",
+      "bytes": 105,
+      "sha256": "a755662b7b02d9fd9e0973b0027af38ef3dadfd11b12ec603fa4ad1faa2f7368"
+    },
+    {
+      "file": "comparison/clustering_nmi.csv",
+      "bytes": 190,
+      "sha256": "a98bbea97510dbfb2810fad0e990ae99a343689a5cd2c4ee563f1dda2f76ecec"
+    },
+    {
+      "file": "comparison/dimensionality_comparison_metrics.csv",
+      "bytes": 850,
+      "sha256": "2d604e433ce05fb6454d11c68ecda7e80687afae199fc3d543202507f4015da4"
+    },
+    {
+      "file": "comparison/dimensionality_comparison_summary.csv",
+      "bytes": 1989,
+      "sha256": "91ee0e8d7e4233c7722c47deef02c9e3d3f1344d3d07a65ac2e202b1b2e9f3bb"
+    },
+    {
+      "file": "comparison/dimensionality_neighborhood_curves.csv",
+      "bytes": 1247,
+      "sha256": "8c94a4b5986db99fdde40e90653bce26c39a84168c15f32958374253c432033c"
+    },
+    {
+      "file": "comparison/dimensionality_neighborhood_overlap.csv",
+      "bytes": 265,
+      "sha256": "a2971e3426356fec10bd067a8f7e950904c3d25eae8f6c93837ddf63c2faf613"
+    },
+    {
+      "file": "comparison/general_cluster_anomaly.csv",
+      "bytes": 3033,
+      "sha256": "046373ae8341a9fe4b55327ccce1596bb5e9ad374fb076ca2b82df9545719b79"
+    },
+    {
+      "file": "comparison/general_noise_vs_flagged.csv",
+      "bytes": 241,
+      "sha256": "b30ecbfbaf9f292bdf1a79a902306b208d936cb11e7322e3247eb1fde253883f"
+    },
+    {
+      "file": "comparison/general_overview.csv",
+      "bytes": 6700,
+      "sha256": "0c35c45446dd6599441504941d1f617aaf2b950820ddf48c339e52805e65e833"
+    },
+    {
+      "file": "comparison/general_variables_used.csv",
+      "bytes": 1291,
+      "sha256": "2d927e659a621d65fa61d916001c440ce8878df8e75de824fc370e1b83942581"
+    },
+    {
+      "file": "comparison/informe_comparacion.md",
+      "bytes": 2326,
+      "sha256": "af58e2f57661cd1179c848f16302ff6f087e56f62cca52b745ded463279f2e57"
+    },
+    {
+      "file": "comparison/informe_comparacion_anomalias.md",
+      "bytes": 4052,
+      "sha256": "b24ed20e3e1274f62c67f58e3c4c8299edb6599e4fe72f85d8009947029ea801"
+    },
+    {
+      "file": "comparison/informe_comparacion_general.md",
+      "bytes": 9429,
+      "sha256": "fdb713e625170a69a53fd49b00493002010a2aa9705895498532aab84f15e1d6"
+    },
+    {
+      "file": "comparison/informe_comparacion_reduccion.md",
+      "bytes": 4247,
+      "sha256": "2b281cb342562c37489d0ad82d81b0a72f331f127c9221793170bed1d8a08c41"
+    },
+    {
+      "file": "configuracion_usada.yaml",
+      "bytes": 39701,
+      "sha256": "308f295c979b15b7c22c96b66b865e46f6db6cde56a83f075c49cf9128db9857"
+    },
+    {
+      "file": "dimensionality_reduction/dimensionality_reduction_capabilities.csv",
+      "bytes": 338,
+      "sha256": "cd23b7475bc1eacd21de27f71878ce67c200d32fff185f0adf834fe2ca2a5567"
+    },
+    {
+      "file": "dimensionality_reduction/dimensionality_reduction_summary.csv",
+      "bytes": 784,
+      "sha256": "a3002bc026590214cde087414156a8a44814203337f6b104fbad250874546576"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/dimension_associations.csv",
+      "bytes": 1449,
+      "sha256": "329c6180b27f9a8220b8413826350650935123ab8fbfe8f6dba18f6cad7148fe"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/embedding.csv",
+      "bytes": 346906,
+      "sha256": "b17ec94fb3c91081c8350768b21a1832df70bf2501bce378c6d4c20fb3990dc4"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/informe.md",
+      "bytes": 6680,
+      "sha256": "7defbe4f96dc6e49675dba78c646c326227db98606a06cc0d866109d06d7cbe1"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/loadings.csv",
+      "bytes": 1213,
+      "sha256": "9e04988e0d2a3a53d65abf83384a6db08dbcf65c09621a9ab65655a6dbce3c1d"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/neighborhood_curve.csv",
+      "bytes": 366,
+      "sha256": "bad6067aac8c666bd660ee8657b0fdb35936a144f8ff280d6233b4175468909d"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/params_used.json",
+      "bytes": 1147,
+      "sha256": "596729e6c12f189d25777524d40316c0dde313d016adcf96969b3ee1e4da2c5e"
+    },
+    {
+      "file": "dimensionality_reduction/nmf/variable_share.csv",
+      "bytes": 951,
+      "sha256": "82b013bbe6b992fe5b457ef67fd57459854731143dd759381c6ef78a600648ee"
+    },
+    {
+      "file": "dimensionality_reduction/pca/dimension_associations.csv",
+      "bytes": 1450,
+      "sha256": "ade72a1f1466f7baa565f8f2d8fcf0fc98e277cb7911fe4ac36b6aa57a46ffbe"
+    },
+    {
+      "file": "dimensionality_reduction/pca/embedding.csv",
+      "bytes": 353274,
+      "sha256": "d2163110bdefc23545eae1c40ce7b996c2567abbb32b6b4675949fc42edfc90b"
+    },
+    {
+      "file": "dimensionality_reduction/pca/explained_variance.csv",
+      "bytes": 275,
+      "sha256": "65fad3e42dbe33d79094afb16f056c9a74b1b4958e0d6461d54ce1c896f0f19e"
+    },
+    {
+      "file": "dimensionality_reduction/pca/informe.md",
+      "bytes": 6851,
+      "sha256": "a84301a2e7ccfb36180485687c11a878be9ee267129851dab6e2a87816b9dce6"
+    },
+    {
+      "file": "dimensionality_reduction/pca/loadings.csv",
+      "bytes": 1279,
+      "sha256": "9cb7045b244a38f771616c761f4932655b94b168c4902affcdb859d0a0248186"
+    },
+    {
+      "file": "dimensionality_reduction/pca/neighborhood_curve.csv",
+      "bytes": 344,
+      "sha256": "1b4d00cfc43da1212d2650587057d4f72eea16d31e97783470b759d27bdbd8d0"
+    },
+    {
+      "file": "dimensionality_reduction/pca/params_used.json",
+      "bytes": 1014,
+      "sha256": "6d1bae3e3820a7f27877e16298d8c9604cfd96c3d25e8362cf0939b6c791218e"
+    },
+    {
+      "file": "dimensionality_reduction/pca/variable_share.csv",
+      "bytes": 1079,
+      "sha256": "1aa469cd795d59d019ae067dfb1ad82afd966d33e34a28b91f53a1c0d502e9c3"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/dimension_associations.csv",
+      "bytes": 4832,
+      "sha256": "2abf0305a390eea6dca001e495e976eeb18b2fc872c05fff8c00b9c74c029e36"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/embedding.csv",
+      "bytes": 346054,
+      "sha256": "9cb5c4c62cbb69bb3b1f8f5a82ee5e78aa1982611add04aff42ad18440c4cd39"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/explained_variance.csv",
+      "bytes": 311,
+      "sha256": "2ac19924735206958146bfdcbf82dc589c046ca1adc424695f7f196a783f8616"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/informe.md",
+      "bytes": 7623,
+      "sha256": "c386789afe8b8ab6686408842f40bd47d13b990731977e60a8abc7fe91bd1fb4"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/loadings.csv",
+      "bytes": 8117,
+      "sha256": "d541f0e79a825e4749b9fbcde8266fd569adaf4a48102eed066dd06812ee5863"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/neighborhood_curve.csv",
+      "bytes": 394,
+      "sha256": "2dec1cb06d6afa6a849a9eeacd4526aada96175aee6c077dbf570b7722456174"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/params_used.json",
+      "bytes": 854,
+      "sha256": "1bd21d23e4fc7c70164c9eec6016e26402a32cabe06b64cccb562489a098324c"
+    },
+    {
+      "file": "dimensionality_reduction/truncated_svd/variable_share.csv",
+      "bytes": 3793,
+      "sha256": "927bd3b9070a2ac0065fae1f9ce0fefa15f97dcd569af70d47a4f2445e3f402d"
+    },
+    {
+      "file": "dimensionality_reduction/tsne/dimension_associations.csv",
+      "bytes": 982,
+      "sha256": "e542b1dbbfa70c107be19f1474276bddb2185c4c94f5b3d692c8af51efb75882"
+    },
+    {
+      "file": "dimensionality_reduction/tsne/embedding.csv",
+      "bytes": 245905,
+      "sha256": "780985fb162cb9ddacf0525a310f19d770fc2271b5581372413ca086b26d64fb"
+    },
+    {
+      "file": "dimensionality_reduction/tsne/informe.md",
+      "bytes": 5430,
+      "sha256": "609aa3959e5bd4c0f86b8d2505b0c1d0d3f7c6e58a9a48934c2033b24e5d9634"
+    },
+    {
+      "file": "dimensionality_reduction/tsne/neighborhood_curve.csv",
+      "bytes": 383,
+      "sha256": "54a1cd25023207b0cf156443d739f60ca7e0f3d12d7f327faca6878ccac9c6d8"
+    },
+    {
+      "file": "dimensionality_reduction/tsne/params_used.json",
+      "bytes": 1125,
+      "sha256": "3a6e33ab7137819d5254ca79d2105354f6186bad05efdf8b9b7de5e5f0881c50"
+    },
+    {
+      "file": "enriched_dataset/anomaly_flags_scores.csv",
+      "bytes": 851294,
+      "sha256": "c4d26293d7adf97691f99648162775a8616a4dda40cd0dc0aa87995c366de88a"
+    },
+    {
+      "file": "enriched_dataset/clustering_labels.csv",
+      "bytes": 86932,
+      "sha256": "bc5a704bec2c13d4dc52a932bdcf97aa7d7026c755491c8d74c7c81ba2aec6d7"
+    },
+    {
+      "file": "enriched_dataset/dimensionality_embeddings.csv",
+      "bytes": 1123276,
+      "sha256": "0003bb8e59f0c318182b8700d5c03fc0c5eb68b4f4f2e469ad6ddeb500f18e58"
+    },
+    {
+      "file": "export/column_dictionary.csv",
+      "bytes": 8562,
+      "sha256": "99cb1aea8a55a33415d64170ca9af8dec91c8f4f3e71473832b788d854efb537"
+    },
+    {
+      "file": "export/dataset_enriquecido.csv",
+      "bytes": 2072150,
+      "sha256": "c505afa9d396bee140f9d8bb2565ada37649587beb15e7b47b0f5cf6c4546c9c"
+    },
+    {
+      "file": "export/dataset_enriquecido.parquet",
+      "bytes": 583073,
+      "sha256": "1c3c1c3e658296e49886566a4f2e1a4d3c2c9e398483055b0f5721e604f49815"
+    },
+    {
+      "file": "export/dataset_enriquecido.xlsx",
+      "bytes": 1643710,
+      "sha256": "5b0733f6c9f96fe94218d176d85bd07a6604e17377bd4e9e27f1546e7577ff61"
+    },
+    {
+      "file": "export/resumen_resultados.xlsx",
+      "bytes": 25044,
+      "sha256": "c893e783f4fc1845b870e6f094c07716d43db39113a42fa88723abad66ce4243"
+    },
+    {
+      "file": "metrics/anomaly_detection_metrics.csv",
+      "bytes": 10408,
+      "sha256": "e64e22e6522bc576ae01d7e491426e628ba8fde51c0fb7fe5b6afdddd617d00d"
+    },
+    {
+      "file": "metrics/clustering_metrics.csv",
+      "bytes": 1889,
+      "sha256": "7c73cab4654791756a4cd2c824229eb6fd136d717d6f599c633cb5d16489b8c5"
+    },
+    {
+      "file": "metrics/dimensionality_reduction_metrics.csv",
+      "bytes": 11528,
+      "sha256": "7f8162e69d04fefbd35278b0273eecd144a49c3a50578c6b4706f3e866dfc451"
+    },
+    {
+      "file": "metrics/stability_metrics.csv",
+      "bytes": 5915,
+      "sha256": "277899ae2ca20b20c9e629c978a46f0ee724f7bcf6111af1c9f4727b34b85267"
+    },
+    {
+      "file": "preparation/preparation_profiles.json",
+      "bytes": 12340,
+      "sha256": "786643c42463fa376096cf7ff9e6ceb8164f3e24c3a46dbef297b685b4d84997"
+    },
+    {
+      "file": "preparation/preparation_summary.csv",
+      "bytes": 1246,
+      "sha256": "610abfdc056424b8cce0cad975c0e2373859007739bfb59d883f432eb29133b9"
+    },
+    {
+      "file": "preparation/preparation_traces.json",
+      "bytes": 42652,
+      "sha256": "e703fc1d45ca3b7cfd824e63359f5dfca5c6c0f782c9d36d5f80dc51c5390bdc"
+    },
+    {
+      "file": "run_info.json",
+      "bytes": 13500,
+      "sha256": "455c411f2beaf8d3a47e635d843fd262eab2c9caab1999e31920bf12d9df472a"
+    },
+    {
+      "file": "stability/anomaly_detection/elliptic_envelope/flag_frequency.csv",
+      "bytes": 96605,
+      "sha256": "07be4ae615ec04d348d9f5c46a56ffc8ea2b29936229f55c699ddac0402db8d8"
+    },
+    {
+      "file": "stability/anomaly_detection/elliptic_envelope/pairs.csv",
+      "bytes": 453,
+      "sha256": "2bb2ad7774c4279dd26fc548ca646a249db58145527baa61e7d0cc78badb029f"
+    },
+    {
+      "file": "stability/anomaly_detection/elliptic_envelope/runs.csv",
+      "bytes": 217,
+      "sha256": "10f1258ecbc4824782174ec5d248f6bda09b421bfb903ae1881eb0643f2868d2"
+    },
+    {
+      "file": "stability/anomaly_detection/elliptic_envelope/summary.csv",
+      "bytes": 541,
+      "sha256": "3b0e2fe7ec6fd4ea25ed5bcecfc92fa4893fd52f8c5b2eb9f560a00984a408d1"
+    },
+    {
+      "file": "stability/anomaly_detection/isolation_forest/flag_frequency.csv",
+      "bytes": 96605,
+      "sha256": "3cbf2f95fed8581c52f0d1b434b19b24e785ad642b83b8384b69162bc9a9b559"
+    },
+    {
+      "file": "stability/anomaly_detection/isolation_forest/pairs.csv",
+      "bytes": 555,
+      "sha256": "f15b97907bca21455dd98caec15ab6bd4dfb1b1ba075145ba0a1ef815bfd337e"
+    },
+    {
+      "file": "stability/anomaly_detection/isolation_forest/runs.csv",
+      "bytes": 217,
+      "sha256": "a7c0b0441e9ad50e4911ce49b155e8cde6eb25345d1a77faecfa6f2fbbdfb672"
+    },
+    {
+      "file": "stability/anomaly_detection/isolation_forest/summary.csv",
+      "bytes": 581,
+      "sha256": "9936217b3283944fe788b316e8fa98f71f78992222fe61b4483163d0c35c553a"
+    },
+    {
+      "file": "stability/clustering/kmeans/pairs.csv",
+      "bytes": 237,
+      "sha256": "5d8ad74a204a4607de26ad8c4be209314327f891e7884124f29118c09453efc3"
+    },
+    {
+      "file": "stability/clustering/kmeans/runs.csv",
+      "bytes": 677,
+      "sha256": "e6df04d709267fa6e7f40fefedfb7ba0a1510c89077fe9e1f29ba3a948186b14"
+    },
+    {
+      "file": "stability/clustering/kmeans/summary.csv",
+      "bytes": 675,
+      "sha256": "5d912c2f0ec71e62b02c1fe990f66511152d45ddf8c11e6eec5743d5018ec962"
+    },
+    {
+      "file": "stability/dimensionality_reduction/nmf/pairs.csv",
+      "bytes": 514,
+      "sha256": "a9f611d7e66d1da9dd279858bce9845e98d2ed2d7d7909be85a72e133497eea3"
+    },
+    {
+      "file": "stability/dimensionality_reduction/nmf/runs.csv",
+      "bytes": 649,
+      "sha256": "d49ac57fdc3afad76c3d0cc82dc34b7c5b068e117f934756113a7d2c1181d4d7"
+    },
+    {
+      "file": "stability/dimensionality_reduction/nmf/summary.csv",
+      "bytes": 901,
+      "sha256": "4c1a0c8d8c6d5863bca1736e69e2f0af4d4fbe550c865e80c8da339d37bc5723"
+    },
+    {
+      "file": "stability/dimensionality_reduction/pca/pairs.csv",
+      "bytes": 366,
+      "sha256": "cda11e8636e75c01537dd051fa819a6cd8544aefe8c8b9683efec6fc8ae7c922"
+    },
+    {
+      "file": "stability/dimensionality_reduction/pca/runs.csv",
+      "bytes": 745,
+      "sha256": "29dd46b7da5cac32dfb6dc6c5de3058498b9589d1170855f42c3d376c661989b"
+    },
+    {
+      "file": "stability/dimensionality_reduction/pca/summary.csv",
+      "bytes": 907,
+      "sha256": "1030861069c630e1a90c4efd898ccf61acf820092f5d980a63e62c8f03c4fda1"
+    },
+    {
+      "file": "stability/dimensionality_reduction/truncated_svd/pairs.csv",
+      "bytes": 531,
+      "sha256": "d3ec6dee1609dc0207674b833b13dfca5dc554d3e52fcbf7434e5eafaa2b635e"
+    },
+    {
+      "file": "stability/dimensionality_reduction/truncated_svd/runs.csv",
+      "bytes": 748,
+      "sha256": "fe4da4bebc2bd6b1274327e0b2e937fadc27c257772cf70d23f7d312f09f7caa"
+    },
+    {
+      "file": "stability/dimensionality_reduction/truncated_svd/summary.csv",
+      "bytes": 1046,
+      "sha256": "da3c9dba21e39b8dc9103de5216960f3c22d7aac367ba5a4b444fc25dfa6ca5a"
+    },
+    {
+      "file": "stability/informe_estabilidad.md",
+      "bytes": 6378,
+      "sha256": "8c475fba6cec038e5bee21de5d935f13e2a82867429c861a812ccf6f9d89d2a4"
+    },
+    {
+      "file": "stability/stability_summary.csv",
+      "bytes": 1754,
+      "sha256": "1bb64fea77daeb669ea55f1231ae8246db350bd17cb2719cad2ddf0cbc209921"
+    },
+    {
+      "file": "sweeps/clustering/kmeans_sweep.csv",
+      "bytes": 1041,
+      "sha256": "f7cb96570f9ad10aa19830b6c6f0e9fd464a3689f7fb316631a1fddaa02df60a"
+    },
+    {
+      "file": "sweeps/dimensionality_reduction/nmf_sweep.csv",
+      "bytes": 658,
+      "sha256": "38788d8dba2c03be49e7b5023d16e58b7e8d549b1e07cf6669904e1fe06f48db"
+    },
+    {
+      "file": "sweeps/dimensionality_reduction/pca_sweep.csv",
+      "bytes": 699,
+      "sha256": "107a82a0e1998a894a1848011296723dac3de9cd6e5710003b6c19ed2b363c97"
+    },
+    {
+      "file": "sweeps/dimensionality_reduction/truncated_svd_sweep.csv",
+      "bytes": 1510,
+      "sha256": "4cea073f4b5ccc4f4615424d5fcbbef431fea41022f18909920de26660a50ee0"
+    },
+    {
+      "file": "sweeps/informe_barridos.md",
+      "bytes": 4868,
+      "sha256": "ea652e6570e1321001f52562d8f912350bd162d9956b5f35fea0d03ed571148b"
+    },
+    {
+      "file": "sweeps/sweeps_summary.csv",
+      "bytes": 513,
+      "sha256": "845cb371340fd20517e5968ebf6f46d421b4feb6c1ff0e55df8208ce3f77d417"
+    },
+    {
+      "file": "validation/column_roles.csv",
+      "bytes": 1122,
+      "sha256": "0d23c438223cef4f9f8bfc12138ad37d42bb4a978e7a78aaad58f1fb695b8220"
+    },
+    {
+      "file": "validation/informe_validacion.md",
+      "bytes": 3255,
+      "sha256": "15ab2981fb51056eaa92e76e833e4c7c17cf16d0fdf5afb7192620d652dd31f3"
+    },
+    {
+      "file": "validation/input_summary.json",
+      "bytes": 1815,
+      "sha256": "33aa1b30db98ea3a86a50ad0c43da4be690019da81c771a01531fef6b0eb3eb6"
+    },
+    {
+      "file": "validation/validation_issues.csv",
+      "bytes": 1732,
+      "sha256": "84323d0c02ffc544a17783da0c3586ada807e194ddb81ce434e134eef0f50a95"
+    },
+    {
+      "file": "visualizations/anomaly_detection/elliptic_envelope_dispersion_2d.png",
+      "bytes": 159730,
+      "sha256": "063ac368a27a610bb84acd1ea2873c6cf5b5b793630a9cf860f4d0fd18c92b70"
+    },
+    {
+      "file": "visualizations/anomaly_detection/elliptic_envelope_puntuaciones.png",
+      "bytes": 47873,
+      "sha256": "a1585cac8ca8a437281e8a2e01949af1bb05d70ffc8c035bcd601b312dc57ec2"
+    },
+    {
+      "file": "visualizations/anomaly_detection/elliptic_envelope_puntuaciones_ordenadas.png",
+      "bytes": 41961,
+      "sha256": "ff88338a34549167d7470d1be2073700f5e6ef01ca0e600ff41424ce6c1e1a46"
+    },
+    {
+      "file": "visualizations/anomaly_detection/elliptic_envelope_variables.png",
+      "bytes": 47225,
+      "sha256": "7fe825a99c232510f1efe05ee12d4e786cd55ea65b5d5fdd1be71dfa1a2b9aab"
+    },
+    {
+      "file": "visualizations/anomaly_detection/isolation_forest_dispersion_2d.png",
+      "bytes": 105746,
+      "sha256": "0ed6cd86bc86b1d2be8aa87215173626192c6daea1df1e307eb607a04b84def2"
+    },
+    {
+      "file": "visualizations/anomaly_detection/isolation_forest_puntuaciones.png",
+      "bytes": 52259,
+      "sha256": "2fc54eb9851d938ec0270cbfe69ee0a91dec5afabba946d139a4f0b6f692fec8"
+    },
+    {
+      "file": "visualizations/anomaly_detection/isolation_forest_puntuaciones_ordenadas.png",
+      "bytes": 47537,
+      "sha256": "49399054bb38687d21da8e8068ae033f006df8d269859bf63f065b7185e8f8f1"
+    },
+    {
+      "file": "visualizations/anomaly_detection/isolation_forest_variables.png",
+      "bytes": 75877,
+      "sha256": "d0f26b080e58d8b803ba2673650390f17910a041990bfea94bc4789761c87cbf"
+    },
+    {
+      "file": "visualizations/anomaly_detection/local_outlier_factor_dispersion_2d.png",
+      "bytes": 172554,
+      "sha256": "076dd1b97b6b5a041448f1cc7d5b01b927e082107c9f67b21b623ee104d948df"
+    },
+    {
+      "file": "visualizations/anomaly_detection/local_outlier_factor_puntuaciones.png",
+      "bytes": 53614,
+      "sha256": "33d7bfc9812e987da201da5a75c4a8bb8a11bd5b588028aa354f22c734a96c2e"
+    },
+    {
+      "file": "visualizations/anomaly_detection/local_outlier_factor_puntuaciones_ordenadas.png",
+      "bytes": 46197,
+      "sha256": "68fd4df1a2300e9f7f14ac8c791deeea0b804214c9b2a6714225942b842983a0"
+    },
+    {
+      "file": "visualizations/anomaly_detection/local_outlier_factor_variables.png",
+      "bytes": 80921,
+      "sha256": "e20e51da1e8f3732ffb60e6640d865b1b03646e454f662a81d10f58497d97e9d"
+    },
+    {
+      "file": "visualizations/anomaly_detection/one_class_svm_dispersion_2d.png",
+      "bytes": 188432,
+      "sha256": "9de9442e4d746e6e7deca93db4057381808e0c006db2cc1b524bd133e0bc3632"
+    },
+    {
+      "file": "visualizations/anomaly_detection/one_class_svm_puntuaciones.png",
+      "bytes": 50532,
+      "sha256": "d9623ff4c0f075707c6598ee88434bcf3726038ab07f7119be0748087f0de90c"
+    },
+    {
+      "file": "visualizations/anomaly_detection/one_class_svm_puntuaciones_ordenadas.png",
+      "bytes": 43498,
+      "sha256": "4bb1da6d47a8c26a89eea634c7bbc4d25aa13ceaedde5addc0bb97d6340e7c56"
+    },
+    {
+      "file": "visualizations/anomaly_detection/one_class_svm_variables.png",
+      "bytes": 77057,
+      "sha256": "22f4f97679adface564ea7b94c6ae8ce42f5e5cb9fd0a1f6ef3f4efbdc27a83b"
+    },
+    {
+      "file": "visualizations/clustering/dbscan_dispersion.png",
+      "bytes": 183665,
+      "sha256": "10df97f1dbe4bf04f33d97b94d445275ccaf267f7ea663b10e9eebaedf3dd8b1"
+    },
+    {
+      "file": "visualizations/clustering/dbscan_k_distancia.png",
+      "bytes": 38805,
+      "sha256": "c672aa6c3afd6487c41925792cfe9721cf03d9408942b5ef27cb18726bc8a698"
+    },
+    {
+      "file": "visualizations/clustering/dbscan_tamanos.png",
+      "bytes": 36533,
+      "sha256": "773a2a218e3fe0d47f8ed583debd3b2bb02125ded63d55a52da8e94159f936b4"
+    },
+    {
+      "file": "visualizations/clustering/dbscan_variables.png",
+      "bytes": 94257,
+      "sha256": "a7a8faebb77d2c1242339a1c2b0c419532e5072fe20163c02d7073717e9014a3"
+    },
+    {
+      "file": "visualizations/clustering/kmeans_dispersion.png",
+      "bytes": 148923,
+      "sha256": "cddbe454be0263c247c03bb0618311886ca9471848ed29b05703524df5adf928"
+    },
+    {
+      "file": "visualizations/clustering/kmeans_tamanos.png",
+      "bytes": 24081,
+      "sha256": "198678f250107787e139bfc83523a9d208da4905b10ec1cf04de0ee0d10e327a"
+    },
+    {
+      "file": "visualizations/clustering/kmeans_variables.png",
+      "bytes": 103752,
+      "sha256": "095eb64f13e353416fe4e7c45a43634f5fd13dad5a470c4be06d807484aad76f"
+    },
+    {
+      "file": "visualizations/clustering/kprototypes_dispersion.png",
+      "bytes": 147047,
+      "sha256": "35fd0a53c5d70df88e4e074a9ab5f8b8f2b0a9415ce12d6e66259e72269bbee3"
+    },
+    {
+      "file": "visualizations/clustering/kprototypes_tamanos.png",
+      "bytes": 24787,
+      "sha256": "3bc2ebf396f9a4a57afe54b6ca9944b996f3018e9914829fccf57d1614f0101a"
+    },
+    {
+      "file": "visualizations/clustering/kprototypes_variables.png",
+      "bytes": 104440,
+      "sha256": "5f254c29b71d5cfc7806433defc8f8cb1413aa6cf685d2c44a7da2022e7fa3cb"
+    },
+    {
+      "file": "visualizations/comparison/anomaly_jaccard.png",
+      "bytes": 63861,
+      "sha256": "4aa9d49718dca0dfed7988c41078fb97778c11bf289df29a4390e3fc05ab9ead"
+    },
+    {
+      "file": "visualizations/comparison/anomaly_marcadas.png",
+      "bytes": 43305,
+      "sha256": "c3c1cabfc5b6eeaa3cc69c28747742db884f30bf0c2a593bbbdc5c51c1e7f2c7"
+    },
+    {
+      "file": "visualizations/comparison/anomaly_topk.png",
+      "bytes": 59343,
+      "sha256": "ab8bd426f9cbe50bc128a32424133f8bd20e1b498be6645862ce6db5725f263d"
+    },
+    {
+      "file": "visualizations/comparison/clustering_ari.png",
+      "bytes": 37763,
+      "sha256": "9eeef7c5bc909d126d1afe268cffde2e3f966d95f6c3682fbbe4e13878183d01"
+    },
+    {
+      "file": "visualizations/comparison/dimensionality_embeddings.png",
+      "bytes": 330710,
+      "sha256": "afdc95e6bf56f71e98adff7fbab0ee3355de016f410d5302e1e1a0c67d37ff86"
+    },
+    {
+      "file": "visualizations/comparison/dimensionality_solapamiento.png",
+      "bytes": 49946,
+      "sha256": "65d779f9169b773761516df70f1561d8167a940b3cb59f83175611a0c382a1f5"
+    },
+    {
+      "file": "visualizations/comparison/dimensionality_vecindad.png",
+      "bytes": 65940,
+      "sha256": "790a4afb9888dc9471afc438eb0e6399ef49d14bdeb3aa9d7b4dd153f6424f5d"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/nmf_dispersion_2d.png",
+      "bytes": 75585,
+      "sha256": "8a77b7e8f6f774087d1eef997632c2047847d27964ef5565edc2ead57b00af19"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/nmf_dispersion_3d.png",
+      "bytes": 183353,
+      "sha256": "7cb94ee107df82be4c161ae99088a15d5e469a15f2a09a930738506842a49202"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/nmf_pares.png",
+      "bytes": 139615,
+      "sha256": "3be83f2c5b4c075160508e58015ecb35b1d2895094fdcdbca47fd927cde0a290"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/nmf_pesos.png",
+      "bytes": 93020,
+      "sha256": "b16073fe089b66d7fef4344493d6df61ef5a4f2d1c737f08d411af2a9030e9c7"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/nmf_vecindad.png",
+      "bytes": 50906,
+      "sha256": "8eb4c6ff35b8cf20a6fefb7e75ecba105c71ea168358b6512b6eb49caf180b58"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_dispersion_2d.png",
+      "bytes": 104273,
+      "sha256": "9acd5523157bdea8d9b2887c017eeca2cdafc5991f64931211fc78f02a545655"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_dispersion_3d.png",
+      "bytes": 126089,
+      "sha256": "bbe5e039be74509b795ed78e00f1b42f63a3efea9bd2cdec33057826fde2a850"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_pares.png",
+      "bytes": 201712,
+      "sha256": "e3871df2d2b9af318c661276d3c47e2d7a5914e9e755238b614edade8fdf1278"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_pesos.png",
+      "bytes": 102744,
+      "sha256": "b3574d48a2f6287187eb5b99241b389ac05b6d7c9467f79449e67b6d1cede3cf"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_varianza.png",
+      "bytes": 40421,
+      "sha256": "71b584580e25f0e090e2c8c730c5946717e289feb0f5c2fe89dd27ff448e9463"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/pca_vecindad.png",
+      "bytes": 51144,
+      "sha256": "4029ef5f0e19765c48097a66150d3e08582e62b06d54ccc473bc8819a3595cb4"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_dispersion_2d.png",
+      "bytes": 115567,
+      "sha256": "a42cbe63c5f904299e20fc319ee33c9a7f43eda04301b40d0227f29bc5eb5f9a"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_dispersion_3d.png",
+      "bytes": 136723,
+      "sha256": "a21cd365b25adb6699e32d3d288e3bbf19a2bdf055818421b1db19a071a12fe0"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_pares.png",
+      "bytes": 240327,
+      "sha256": "a7aeb72df7622de674785d0d6fcced24fab9f8181dfee9926ad21868c3c8b891"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_pesos.png",
+      "bytes": 119064,
+      "sha256": "5840eecd3b645514805ea812065927275781fb795d056e1b715fe1de2bb3e57c"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_varianza.png",
+      "bytes": 38429,
+      "sha256": "8c5638363c221be1b5a8ba770808004f6e8cb6cac3922ec4c0daa8ea03419a33"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/truncated_svd_vecindad.png",
+      "bytes": 53425,
+      "sha256": "4aa10d5be84a4a9ea4ece9a740a85875a347bca378c095a4c053d731f639be2e"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/tsne_dispersion_2d.png",
+      "bytes": 135179,
+      "sha256": "bf7618bd9ad3b39d320213866c35685848d5152e91e3222b4a492c5de74e4578"
+    },
+    {
+      "file": "visualizations/dimensionality_reduction/tsne_vecindad.png",
+      "bytes": 51618,
+      "sha256": "6bfb865bcbb4b460a56b46dfed0babfc85d98612344408e7c99cba07cf4409e7"
+    },
+    {
+      "file": "visualizations/stability/stability_anomaly_detection.png",
+      "bytes": 41788,
+      "sha256": "996bf4584681d8f66d2429f4ef49c08b652b7a75c56faa85b76291ee4bf1637a"
+    },
+    {
+      "file": "visualizations/stability/stability_clustering.png",
+      "bytes": 35229,
+      "sha256": "046e9f2597acac462666858f6b57caa9665cb50e1111158999d9e80e0d67f4f6"
+    },
+    {
+      "file": "visualizations/stability/stability_dimensionality_reduction.png",
+      "bytes": 42361,
+      "sha256": "9ff3d272e106b8714b2db5282ae3457639d0484fce504b75c9d61e5c7763f215"
+    },
+    {
+      "file": "visualizations/sweeps/sweep_kmeans.png",
+      "bytes": 102291,
+      "sha256": "9fabcfad7c009d65fb84f832fe673e37339f3212e8779d801d79cc369f726599"
+    },
+    {
+      "file": "visualizations/sweeps/sweep_nmf.png",
+      "bytes": 97514,
+      "sha256": "4ba725422a81a9a8230b19387ce7328db55223ed56db2103335528768a26c36a"
+    },
+    {
+      "file": "visualizations/sweeps/sweep_pca.png",
+      "bytes": 112368,
+      "sha256": "99bbd652247d05dbaac3df8a070e0c0baa8cc12935942b577623b97cae521f47"
+    },
+    {
+      "file": "visualizations/sweeps/sweep_truncated_svd.png",
+      "bytes": 122872,
+      "sha256": "18fc31aef2b4944e08aaea08fa695119601de8f38764bef7de33ba24d501c4c9"
+    }
+  ],
+  "note": "run_manifest.json no se incluye en su propia lista (su hash dependería de sí mismo); run_info.json se lista porque se escribe antes.",
+  "privacy": "Este manifiesto no contiene valores de filas: solo nombres, recuentos, parámetros y hashes."
+}

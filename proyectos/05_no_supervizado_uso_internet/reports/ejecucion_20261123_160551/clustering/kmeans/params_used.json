@@ -1,0 +1,35 @@
+{
+  "algorithm": "kmeans",
+  "params_used": {
+    "n_clusters": 3,
+    "init": "k-means++",
+    "n_init": 10,
+    "max_iter": 300,
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "tol": 0.0001,
+    "verbose": 0,
+    "copy_x": true,
+    "algorithm": "lloyd"
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": true,
+    "has_transform": true,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada. Una categoría no vista queda con todas sus columnas One-Hot en 0 (handle_unknown=ignore). Los centros no se actualizan: si cambia la población, conviene reajustar.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "cost": 19327.506565848977,
+    "cost_name": "inercia",
+    "n_iter": 18
+  },
+  "warnings": []
+}

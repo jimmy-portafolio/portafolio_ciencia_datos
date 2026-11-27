@@ -1,0 +1,43 @@
+{
+  "algorithm": "kprototypes",
+  "params_used": {
+    "n_clusters": 3,
+    "init": "Huang",
+    "n_init": 10,
+    "max_iter": 100,
+    "gamma": 0.5,
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "num_dissim": "euclidean_dissim",
+    "cat_dissim": "matching_dissim",
+    "verbose": 0,
+    "n_jobs": 1
+  },
+  "forced_by_template": {
+    "gamma": {
+      "value": 0.5,
+      "reason": "gamma estimado por la plantilla (0.5 × media de las desviaciones estándar de las numéricas escaladas); es el mismo valor de la Fase 2"
+    }
+  },
+  "capabilities": {
+    "has_predict": true,
+    "has_transform": false,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada (misma escala numérica). Una categoría no vista cuenta como distinta de todos los prototipos. gamma queda fijo.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "cost": 12334.140244761893,
+    "cost_name": "coste de K-Prototypes",
+    "n_iter": 9,
+    "gamma": 0.5,
+    "gamma_source": "estimated"
+  },
+  "warnings": []
+}

@@ -1,0 +1,5 @@
+﻿,Isolation Forest,Local Outlier Factor (LOF),One-Class SVM,Elliptic Envelope
+Isolation Forest,1.0,0.0,0.15,0.2
+Local Outlier Factor (LOF),0.0,1.0,0.0,0.0
+One-Class SVM,0.15,0.0,1.0,0.45
+Elliptic Envelope,0.2,0.0,0.45,1.0

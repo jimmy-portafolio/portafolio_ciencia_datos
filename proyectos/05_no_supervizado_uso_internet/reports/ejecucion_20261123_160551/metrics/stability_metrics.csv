@@ -1,0 +1,48 @@
+﻿family,algorithm,scope,measure,n,mean,std,min,max
+clustering,kmeans,pares de repeticiones,ari,10,1.0,0.0,1.0,1.0
+clustering,kmeans,pares de repeticiones,nmi,10,1.0,0.0,1.0,1.0
+clustering,kmeans,pares de repeticiones,n_compared,10,5032.0,0.0,5032.0,5032.0
+clustering,kmeans,cada repetición,n_clusters,5,3.0,0.0,3.0,3.0
+clustering,kmeans,cada repetición,noise_pct,5,0.0,0.0,0.0,0.0
+clustering,kmeans,cada repetición,silhouette,5,0.2655237729629873,0.0,0.2655237729629873,0.2655237729629873
+clustering,kmeans,cada repetición,davies_bouldin,5,1.3876292017710574,0.0,1.3876292017710574,1.3876292017710574
+clustering,kmeans,cada repetición,calinski_harabasz,5,1486.0561398303246,0.0,1486.0561398303246,1486.0561398303246
+clustering,kmeans,cada repetición,cost,5,19327.506565848977,2.5724394843074972e-12,19327.506565848977,19327.50656584898
+dimensionality_reduction,pca,pares de repeticiones,neighbor_overlap,10,1.0,0.0,1.0,1.0
+dimensionality_reduction,pca,pares de repeticiones,procrustes_disparity,10,4.6719955581187e-30,0.0,4.6719955581187e-30,4.6719955581187e-30
+dimensionality_reduction,pca,cada repetición,n_components,5,3.0,0.0,3.0,3.0
+dimensionality_reduction,pca,cada repetición,explained_variance_ratio_total,5,0.9103916254391237,1.2412670766236366e-16,0.9103916254391238,0.9103916254391238
+dimensionality_reduction,pca,cada repetición,reconstruction_r2,5,0.910391625439124,0.0,0.910391625439124,0.910391625439124
+dimensionality_reduction,pca,cada repetición,reconstruction_rel_error,5,0.29934657933718894,0.0,0.29934657933718894,0.29934657933718894
+dimensionality_reduction,pca,cada repetición,trustworthiness,5,0.976408195677668,0.000373976240510442,0.9759174401072206,0.9768547830457363
+dimensionality_reduction,pca,cada repetición,continuity,5,0.9957363824202826,8.735597224776257e-05,0.9956383872228738,0.9958544703188698
+dimensionality_reduction,pca,cada repetición,knn_preservation,5,0.58166,0.006567656439789666,0.5765,0.5902333333333333
+dimensionality_reduction,nmf,pares de repeticiones,neighbor_overlap,10,0.9936299999999999,0.0009819921802006763,0.9923333333333333,0.9953333333333333
+dimensionality_reduction,nmf,pares de repeticiones,procrustes_disparity,10,1.9378824718064107e-28,2.0114877943687368e-28,3.872294412117509e-29,5.521664871994378e-28
+dimensionality_reduction,nmf,cada repetición,n_components,5,3.0,0.0,3.0,3.0
+dimensionality_reduction,nmf,cada repetición,reconstruction_r2,5,0.9745574132712396,1.2412670766236366e-16,0.9745574132712395,0.9745574132712395
+dimensionality_reduction,nmf,cada repetición,reconstruction_rel_error,5,0.07134460515304342,0.0,0.07134460515304342,0.07134460515304342
+dimensionality_reduction,nmf,cada repetición,trustworthiness,5,0.9905398849611883,0.0005421596953893447,0.9897059027196069,0.9912145306304797
+dimensionality_reduction,nmf,cada repetición,continuity,5,0.9921978957949407,0.00026737118665320095,0.991850739934104,0.9925322834645669
+dimensionality_reduction,nmf,cada repetición,knn_preservation,5,0.63128,0.016891888257056693,0.6054999999999999,0.6453333333333333
+dimensionality_reduction,truncated_svd,pares de repeticiones,neighbor_overlap,10,0.9979133333333333,0.0009273884745434643,0.9965666666666666,0.9993666666666666
+dimensionality_reduction,truncated_svd,pares de repeticiones,procrustes_disparity,10,7.898580655040175e-17,8.871358545628185e-17,6.298242687537119e-18,2.1375769531037566e-16
+dimensionality_reduction,truncated_svd,cada repetición,n_components,5,3.0,0.0,3.0,3.0
+dimensionality_reduction,truncated_svd,cada repetición,explained_variance_ratio_total,5,0.5442039911364468,2.8164595491132596e-12,0.5442039911338794,0.5442039911412051
+dimensionality_reduction,truncated_svd,cada repetición,reconstruction_r2,5,0.5431209006119706,5.4672143489065705e-16,0.5431209006119697,0.543120900611971
+dimensionality_reduction,truncated_svd,cada repetición,reconstruction_rel_error,5,0.4465690195394217,2.6477131637640694e-16,0.4465690195394216,0.4465690195394222
+dimensionality_reduction,truncated_svd,cada repetición,trustworthiness,5,0.9043797844418384,0.0009781793323601462,0.9033976322108672,0.905672072373932
+dimensionality_reduction,truncated_svd,cada repetición,continuity,5,0.9755484045345396,0.00039782936739677434,0.9752231752945776,0.9762233651644608
+dimensionality_reduction,truncated_svd,cada repetición,knn_preservation,5,0.28284666666666664,0.008851697891114205,0.2696,0.2925666666666667
+anomaly_detection,isolation_forest,pares de repeticiones,jaccard_flagged,10,0.806476144043297,0.036902470781484925,0.7622377622377622,0.8736059479553904
+anomaly_detection,isolation_forest,pares de repeticiones,spearman_scores,10,0.9846822699049079,0.00718541442193226,0.973037050626972,0.9919579089442844
+anomaly_detection,isolation_forest,pares de repeticiones,topk_overlap,10,0.6950000000000001,0.0685160159703149,0.6,0.8
+anomaly_detection,isolation_forest,cada repetición,n_anomalies,5,252.0,0.0,252.0,252.0
+anomaly_detection,isolation_forest,cada repetición,anomaly_pct,5,5.0079,0.0,5.0079,5.0079
+anomaly_detection,isolation_forest,cada repetición,threshold,5,-0.6341977119656408,0.001608886024282003,-0.6364854461686473,-0.6324270076222462
+anomaly_detection,elliptic_envelope,pares de repeticiones,jaccard_flagged,10,0.9874446349686121,0.011778341138552613,0.96875,1.0
+anomaly_detection,elliptic_envelope,pares de repeticiones,spearman_scores,10,0.998584018879375,0.0017986833474790305,0.9964819255610008,1.0
+anomaly_detection,elliptic_envelope,pares de repeticiones,topk_overlap,10,0.9800000000000001,0.025819888974716137,0.95,1.0
+anomaly_detection,elliptic_envelope,cada repetición,n_anomalies,5,252.0,0.0,252.0,252.0
+anomaly_detection,elliptic_envelope,cada repetición,anomaly_pct,5,5.0079,0.0,5.0079,5.0079
+anomaly_detection,elliptic_envelope,cada repetición,threshold,5,-175140.8229452468,630.8503059844387,-175680.7889272649,-174046.36505230892

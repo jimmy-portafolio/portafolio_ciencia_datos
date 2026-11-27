@@ -1,0 +1,42 @@
+{
+  "algorithm": "isolation_forest",
+  "params_used": {
+    "n_estimators": 100,
+    "max_samples": "auto",
+    "contamination": 0.05,
+    "max_features": 1.0,
+    "bootstrap": false,
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "n_jobs": null,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": true,
+    "has_transform": false,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada. El modelo no se actualiza: si cambia la población normal conviene reajustarlo. La puntuación de una fila nueva se compara con el umbral del ajuste original.",
+    "has_inverse_transform": false,
+    "only_fit_transform": false,
+    "has_score_samples": true,
+    "detection_mode": "outlier_and_novelty"
+  },
+  "score": {
+    "name": "score_samples",
+    "direction": "lower_is_more_anomalous",
+    "threshold": -0.6364854461686473,
+    "threshold_rule": "contamination=0.05: el umbral es el percentil 5 % de las puntuaciones del ajuste, así que se marca esa proporción de filas por construcción.",
+    "detection_mode": "outlier_and_novelty"
+  },
+  "results": {
+    "n_estimators": 100,
+    "max_samples_effective": 256,
+    "contamination": 0.05
+  },
+  "warnings": []
+}

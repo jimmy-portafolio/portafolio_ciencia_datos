@@ -1,0 +1,761 @@
+# =============================================================================
+#  configs/settings.yaml  ·  ARCHIVO CENTRAL DE CONFIGURACIÓN
+# =============================================================================
+#  Esta plantilla SOLO LIMPIA datos (versión 2.0.0). Lee tu archivo, lo revisa,
+#  lo limpia y entrega UN dataset limpio, en su escala y categorías originales
+#  (sin codificar y sin escalar). La codificación y el escalado los hace después
+#  la plantilla de modelos, según lo que pida cada algoritmo.
+#
+#  CÓMO LEER ESTE ARCHIVO (pensado para quien empieza):
+#   Encima de cada línea de configuración hay una explicación con esta forma:
+#       QUÉ ES:    para qué sirve esa línea, en palabras simples.
+#       OPCIONES:  qué valores puedes escribir. El símbolo  |  significa "o".
+#       EJEMPLO:   (a veces) cómo se escribe en la práctica.
+#   Lo que escribas en el archivo MANDA sobre la detección automática.
+#   Si borras una línea, se usa el valor por defecto (siempre el más seguro:
+#   lo que modifica datos viene APAGADO).
+#
+#  CÓMO USARLO CON UN DATASET NUEVO:
+#   Normalmente solo cambias ESTE archivo (o haces una copia, por ejemplo
+#   configs/mi_proyecto.yaml, y la indicas con --config). No se toca ningún .py.
+#
+#  IMPORTANTE: las rutas que escribas aquí (dataset.ruta, directorio_salida...)
+#  se miden desde la carpeta PRINCIPAL del proyecto (la que contiene "preproc"),
+#  NO desde la carpeta "configs".
+#
+#  REGLAS RÁPIDAS DE YAML (léelas una vez):
+#   1) La sangría (espacios al inicio de la línea) es parte de la sintaxis.
+#      Usa 2 espacios. NUNCA tabuladores.
+#   2) Escribe SIEMPRE entre comillas los textos: "No", "Sí", "NA", ",", ";".
+#      Sin comillas, YAML convierte No/Yes/On/Off en verdadero/falso y rompe cosas.
+#   3) Para encender/apagar usa  true  o  false  (minúsculas, sin comillas).
+#   4) Una lista se escribe  ["a", "b"]  y una lista vacía  [] .
+#   5) Un diccionario vacío se escribe  {} .  null significa "nada / sin valor".
+#   6) Una línea que empieza con # es un comentario: se ignora.
+#
+#  ETAPAS QUE EJECUTA LA PLANTILLA (en este orden):
+#   detección de tipos -> diagnóstico inicial -> validación previa -> limpieza
+#   -> validación final -> diagnóstico final -> reportes -> exportación.
+#   El dataset ORIGINAL nunca se modifica: la limpieza escribe dataset_limpio.
+#   Las marcas 0/1 de la limpieza (es_duplicado, __era_nulo...) se guardan APARTE en marcas_de_limpieza.csv.
+#
+#  Todas las claves también están en docs/14_referencia_de_configuracion.md
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# 1. PROYECTO  (datos generales del trabajo)
+# -----------------------------------------------------------------------------
+proyecto:
+  # QUÉ ES: nombre corto de tu proyecto. Aparece en el log y en los reportes.
+  # OPCIONES: cualquier texto entre comillas.
+  nombre: "Ejemplo_Ventas_Mixto"
+
+  # QUÉ ES: nota libre para recordar de qué trata el proyecto. Aparece en el resumen de la ejecución.
+  # OPCIONES: cualquier texto entre comillas, o "" para dejarlo vacío.
+  descripcion: "Dataset sintético de ventas con variables numéricas, categóricas y de fecha."
+
+  # QUÉ ES: versión de la plantilla con la que escribiste este archivo. Solo informa.
+  # OPCIONES: normalmente no la cambies. Si no coincide con la plantilla, solo se avisa en el log.
+  version_plantilla: "2.0.0"
+
+  # QUÉ ES: carpeta donde se busca tu dataset cuando en dataset.ruta escribes SOLO el nombre del archivo.
+  # OPCIONES: una ruta de carpeta relativa al proyecto, por ejemplo "datos/entrada".
+  directorio_entrada: "datos/entrada"
+
+  # QUÉ ES: carpeta donde se guardan los resultados. Cada ejecución crea dentro su propia carpeta nueva
+  #         (ejecucion_AAAAMMDD_HHMMSS), así que nunca se sobrescribe nada.
+  # OPCIONES: una ruta de carpeta relativa al proyecto (por ejemplo "salidas") o una ruta absoluta.
+  directorio_salida: "salidas"
+
+
+# -----------------------------------------------------------------------------
+# 2. DATASET  (qué archivo leer y cómo)
+# -----------------------------------------------------------------------------
+dataset:
+  # QUÉ ES: el archivo de datos que se va a limpiar.
+  # OPCIONES: solo el nombre ("ventas.csv", se busca en directorio_entrada) | ruta relativa al proyecto
+  #           ("datos/ejemplos/mixto.csv") | ruta absoluta ("C:/Datos/ventas.csv"). En Windows usa "/" o "\\" (doble barra).
+  ruta: "datos/ejemplos/mixto.csv"
+
+  # QUÉ ES: el tipo de archivo que vas a leer. Debe coincidir con la extensión del archivo.
+  # OPCIONES: "csv" | "excel" | "parquet"
+  formato: "csv"
+
+  # QUÉ ES: cómo leer un archivo CSV. Solo se usa si formato es "csv".
+  csv:
+    # QUÉ ES: el carácter que separa las columnas en el CSV.
+    # OPCIONES: "," | ";" (los CSV de Excel en español suelen usar ";") | "\t" (tabulador) | "|"
+    separador: ","
+
+    # QUÉ ES: la "tabla de caracteres" del archivo. Si ves letras raras (Ã³, �), este valor está mal.
+    # OPCIONES: "utf-8" | "utf-8-sig" | "cp1252" | "latin-1"
+    codificacion: "utf-8"
+
+    # QUÉ ES: el símbolo que separa los decimales en los números del archivo.
+    # OPCIONES: "." (3.14) | "," (3,14)
+    decimal: "."
+
+  # QUÉ ES: cómo leer un archivo Excel. Solo se usa si formato es "excel".
+  excel:
+    # QUÉ ES: la hoja del Excel que se lee.
+    # OPCIONES: 0 (la primera hoja) | otro número (1 = segunda hoja...) | el nombre exacto entre comillas ("Ventas")
+    hoja: 0
+
+  # QUÉ ES: textos que se consideran "valor ausente" (nulo) al leer el archivo.
+  #         CUIDADO: si "NA" es un dato real en tu archivo (por ejemplo Namibia), quítalo de la lista.
+  # OPCIONES: una lista de textos entre comillas. Puedes agregar los tuyos, por ejemplo "NS/NR" o "Sin dato".
+  valores_nulos: ["", "NA", "N/A", "NULL", "null", "NaN", "nan"]
+
+  # QUÉ ES: cuántas filas leer. Sirve para probar rápido con un archivo muy grande.
+  # OPCIONES: null (leer todo) | un número entero, por ejemplo 1000 (solo las primeras 1000 filas)
+  muestra_filas: null
+
+  # QUÉ ES: columnas que DEBEN existir en el archivo. Si falta alguna, el proceso se detiene con un error claro.
+  # OPCIONES: una lista de nombres de columna, o [] si ninguna es obligatoria.
+  columnas_obligatorias: ["id_venta", "fecha_venta", "monto_total"]
+
+  # QUÉ ES: lista de columnas que SÍ quieres usar (las demás se descartan del procesamiento).
+  #         Además entran las obligatorias, los identificadores y las que aparezcan en "variables".
+  # OPCIONES: [] (usar todas las columnas) | una lista de nombres de columna.
+  columnas_conservar: []
+
+  # QUÉ ES: columnas que NO quieres procesar. El archivo original no se toca.
+  # OPCIONES: [] (no excluir ninguna) | una lista de nombres de columna.
+  columnas_excluir: []
+
+  # QUÉ ES: columnas que identifican cada registro (una clave, como un id). Nunca se tratan como datos para modelar.
+  # OPCIONES: [] | una lista de nombres de columna, por ejemplo ["id_venta"].
+  identificadores: ["id_venta"]
+
+  # QUÉ ES: columnas que deben leerse como texto aunque parezcan números (para no perder ceros a la izquierda en códigos).
+  # OPCIONES: [] | una lista de nombres de columna, por ejemplo ["codigo_postal"].
+  leer_como_texto: []
+
+
+# -----------------------------------------------------------------------------
+# 3. VARIABLES  (qué es cada columna)
+# -----------------------------------------------------------------------------
+# Lo que escribas aquí tiene PRIORIDAD sobre la detección automática.
+# Una columna solo puede estar en UNA de estas listas.
+# Las columnas que NO aparezcan en ninguna lista las clasifica la detección automática (sección 4);
+# si hay duda, quedan como "revision_manual" en lugar de adivinarse. Mira el resultado en
+# reportes/deteccion_de_tipos.csv y reportes/diagnostico_inicial.md, y escribe aquí solo lo que quieras fijar.
+#
+# En este ejemplo solo se fija a mano lo que la plantilla no puede saber con seguridad:
+#   descuento_pct son enteros con pocos valores distintos (0, 5, 10...): podría ser una cantidad o una categoría.
+#   Tú sabes que es un porcentaje, así que lo declaras numérica.
+variables:
+  # QUÉ ES: columnas que TÚ declaras numéricas (montos, edades, cantidades, porcentajes...).
+  # OPCIONES: [] | una lista de nombres de columna.
+  numericas: ["descuento_pct"]
+
+  # QUÉ ES: columnas que TÚ declaras categóricas (etiquetas o grupos). Útil para códigos con números (1, 2, 3...) que en realidad son categorías.
+  # OPCIONES: [] | una lista de nombres de columna.
+  categoricas: []
+
+  # QUÉ ES: columnas que TÚ declaras de fecha u hora.
+  # OPCIONES: [] | una lista de nombres de columna.
+  temporales: []
+
+  # QUÉ ES: columnas identificadoras (claves). Es lo mismo que dataset.identificadores; puedes usar cualquiera de las dos.
+  # OPCIONES: [] | una lista de nombres de columna.
+  identificadoras: []
+
+  # QUÉ ES: columnas que quieres revisar tú antes de decidir qué hacer con ellas. No se limpian automáticamente.
+  # OPCIONES: [] | una lista de nombres de columna.
+  revision_manual: []
+
+
+# -----------------------------------------------------------------------------
+# 4. DETECCIÓN AUTOMÁTICA DE TIPOS
+# -----------------------------------------------------------------------------
+# Clasifica cada columna como: numerica, categorica, temporal, identificadora o revision_manual.
+# NO basta con que tenga dígitos: la plantilla combina el tipo de dato, el NOMBRE de la columna y
+# cuántos valores distintos tiene. Si las pistas no son claras, pide tu decisión (revision_manual).
+# Solo clasifica: no modifica ningún dato. El resultado queda en reportes/deteccion_de_tipos.csv.
+deteccion:
+  # QUÉ ES: interruptor de la detección automática.
+  # OPCIONES: true (detecta los tipos) | false (solo se usan las listas de la sección 3).
+  activar: true
+
+  # --- Categóricas (se cuentan las etiquetas ya normalizadas: sin espacios sobrantes ni mayúsculas) ---
+
+  # QUÉ ES: tope de categorías distintas para llamar "categórica" a una columna de pocas categorías (baja cardinalidad).
+  # OPCIONES: un número entero positivo. Con 30, una columna con hasta 30 valores distintos puede ser categórica.
+  max_categorias_absolutas: 30
+
+  # QUÉ ES: además del tope anterior, los valores distintos no pueden ser más de esta fracción de las filas.
+  # OPCIONES: un número entre 0 y 1 (0.5 = la mitad de las filas).
+  max_proporcion_unicos_categorica: 0.5
+
+  # QUÉ ES: tope de categorías para las columnas categóricas de "alta cardinalidad" (muchas categorías; conviene revisar si agruparlas).
+  # OPCIONES: un número entero mayor que max_categorias_absolutas. Con 100: de 31 a 100 categorías es alta cardinalidad.
+  max_categorias_alta_cardinalidad: 100
+
+  # QUÉ ES: para alta cardinalidad, los valores distintos no pueden pasar de esta fracción de las filas.
+  # OPCIONES: un número entre 0 y 1 (0.2 = el 20 % de las filas).
+  max_proporcion_unicos_alta_cardinalidad: 0.2
+
+  # --- Identificadores y códigos ---
+
+  # QUÉ ES: si el NOMBRE de la columna parece un id, se confirma como identificadora cuando esta fracción de sus valores son distintos.
+  # OPCIONES: un número entre 0 y 1 (0.95 = el 95 % o más de los valores son distintos).
+  min_proporcion_unicos_identificador: 0.95
+
+  # QUÉ ES: patrones (expresiones regulares) del nombre de una columna que hacen sospechar que es un identificador.
+  #         Se comparan con el nombre en minúsculas, sin tildes y con guiones bajos ("Código Depto" -> "codigo_depto").
+  #         "(^|_)id($|_)" = la palabra "id" sola, al inicio, al final o entre guiones bajos (id_venta, cliente_id).
+  #         Así "ancho_ideal" NO cuenta como identificador.
+  # OPCIONES: una lista de patrones entre comillas SIMPLES ('...'). Puedes agregar los tuyos.
+  patrones_identificador: ['(^|_)id($|_)', 'identificador', '(^|_)uuid($|_)', '(^|_)guid($|_)']
+
+  # QUÉ ES: patrones del nombre que hacen sospechar un "código" (una categoría escrita con números).
+  # OPCIONES: una lista de patrones entre comillas SIMPLES ('...').
+  patrones_codigo: ['(^|_)cod($|_)', 'codigo', '(^|_)code($|_)']
+
+  # --- Números con poca información ---
+
+  # QUÉ ES: un entero con este número de valores distintos o menos es ambiguo (¿cantidad o categoría?) y se manda a revision_manual.
+  # OPCIONES: un número entero positivo.
+  max_unicos_entero_ambiguo: 10
+
+  # --- Fechas y números escritos como texto ---
+
+  # QUÉ ES: un texto se considera fecha si esta fracción de sus valores coincide con algún formato de formatos_fecha.
+  # OPCIONES: un número entre 0 y 1 (0.90 = el 90 % o más).
+  min_proporcion_fechas_validas: 0.90
+
+  # QUÉ ES: los ÚNICOS formatos de fecha que se reconocen. La plantilla no adivina si 03/04/2026 es 3 de abril o 4 de marzo.
+  #         Si tus fechas tienen otro formato, agrégalo aquí (por ejemplo "%d.%m.%Y").
+  # OPCIONES: una lista de formatos de Python entre comillas. %Y año de 4 cifras | %m mes | %d día | %H hora | %M minuto | %S segundo.
+  formatos_fecha: ["%Y-%m-%d", "%d/%m/%Y", "%Y-%m-%d %H:%M:%S", "%d/%m/%Y %H:%M:%S"]
+
+  # QUÉ ES: un texto compuesto por números se considera numérico si esta fracción de sus valores son números.
+  #         Con el 100 % -> numérica; con menos -> revision_manual.
+  # OPCIONES: un número entre 0 y 1 (0.90 = el 90 % o más).
+  min_proporcion_texto_numerico: 0.90
+
+  # QUÉ ES: en datasets enormes, las pruebas de patrones usan una muestra fija (siempre la misma) de este tamaño.
+  # OPCIONES: un número entero positivo, por ejemplo 10000.
+  max_filas_muestra: 10000
+
+
+# -----------------------------------------------------------------------------
+# 5. LIMPIEZA Y CALIDAD  (la única etapa que modifica datos; escribe dataset_limpio)
+# -----------------------------------------------------------------------------
+# Por defecto NO se hace nada automático: cada técnica se indica COLUMNA POR COLUMNA.
+# Orden en que se ejecutan los pasos (fijo, para que el resultado sea predecible):
+#   1) categorías (etiquetas)  2) fechas  3) duplicados
+#   4) conversión numérica  5) infinitos  6) atípicos  7) nulos numéricos
+# (Los atípicos van antes de imputar para que la media/mediana no se contamine con valores imposibles.)
+# Las columnas indicadas en los pasos numéricos deben ser numéricas (o texto que conviertes en el paso 4).
+# Guías: docs/05_fase4_guia_principiante.md (numéricas), docs/06_fase5_guia_principiante.md (categóricas),
+#        docs/07_fase6_guia_principiante.md (fechas).
+limpieza:
+  # QUÉ ES: interruptor general de la limpieza. En false no se ejecuta ningún paso de abajo.
+  # OPCIONES: true | false
+  activar: true
+
+  # --- Calidad general: filas duplicadas ---------------------------------------------------------------------
+  # QUÉ ES: busca filas repetidas y las marca o las elimina.
+  duplicados:
+    # QUÉ ES: interruptor del paso de duplicados.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: qué columnas definen que dos filas son "la misma". Si se repite esa combinación, es un duplicado.
+    # OPCIONES: [] (la fila completa idéntica) | una lista de columnas clave, por ejemplo ["id_venta"] o ["id_boleta", "fecha"].
+    subset: []
+
+    # QUÉ ES: de un grupo de filas repetidas, cuál se considera "la original".
+    # OPCIONES: "first" (la primera) | "last" (la última)
+    conservar: "first"
+
+    # QUÉ ES: qué hacer con las filas repetidas.
+    # OPCIONES: "marcar" (agrega la columna es_duplicado con 0/1 y NO borra nada) | "eliminar" (borra las repetidas; exige autorizar_eliminacion: true)
+    accion: "marcar"
+
+    # QUÉ ES: permiso explícito para BORRAR filas duplicadas. Si accion es "eliminar" y esto está en false, la plantilla se detiene.
+    # OPCIONES: false (no se permite borrar) | true (se permite)
+    autorizar_eliminacion: false
+
+  # --- Etiquetas categóricas ---------------------------------------------------------------------------------
+  # QUÉ ES: limpia columnas de etiquetas (texto): espacios, mayúsculas, equivalencias, categorías raras y vacíos.
+  #         Orden dentro de este bloque: 1) espacios  2) mapa_equivalencias  3) mayusculas  4) nulos  5) agrupar_raras.
+  categorias:
+    # QUÉ ES: interruptor de la limpieza de etiquetas.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: a qué columnas se aplican los espacios y las mayúsculas.
+    # OPCIONES: [] (todas las columnas categóricas) | una lista de columnas para limitarlo.
+    columnas: []
+
+    # QUÉ ES: quita espacios sobrantes al inicio, al final y repetidos en medio ("La  Paz " -> "La Paz").
+    # OPCIONES: true | false
+    espacios: true
+
+    # QUÉ ES: cómo se escriben las letras de las etiquetas.
+    # OPCIONES: null (no cambia nada) | "titulo" (La Paz) | "mayusculas" (LA PAZ) | "minusculas" (la paz)
+    mayusculas: "titulo"
+
+    # QUÉ ES: tabla de equivalencias para unir etiquetas escritas distinto. SOLO se corrige lo que escribas aquí; no hay correcciones "aproximadas".
+    #         Se compara con el texto ya sin espacios sobrantes y distingue mayúsculas de minúsculas. Escribe todo entre comillas.
+    # OPCIONES: {} (sin equivalencias) | un bloque por columna con "texto original": "texto corregido".
+    # EJEMPLO:
+    #   mapa_equivalencias:
+    #     departamento:
+    #       "Atlantida": "Beni"
+    mapa_equivalencias: {}
+
+    # QUÉ ES: junta las categorías muy poco frecuentes en una sola etiqueta.
+    agrupar_raras:
+      # QUÉ ES: interruptor de la agrupación de categorías raras.
+      # OPCIONES: true (exige indicar las columnas) | false
+      activar: false
+
+      # QUÉ ES: una categoría con menos de esta fracción de los registros no nulos se considera rara.
+      # OPCIONES: un número entre 0 y 1 (0.02 = menos del 2 %).
+      frecuencia_minima: 0.02
+
+      # QUÉ ES: el nombre de la categoría nueva que reúne a las raras.
+      # OPCIONES: cualquier texto entre comillas ("Otros", "Resto").
+      etiqueta: "Otros"
+
+      # QUÉ ES: en qué columnas se agrupan las raras. Es obligatorio nombrarlas cuando activar es true (no se agrupa "a ciegas").
+      # OPCIONES: [] | una lista de columnas categóricas.
+      columnas: []
+
+    # QUÉ ES: qué hacer con los vacíos (nulos) de las columnas categóricas.
+    nulos:
+      # QUÉ ES: interruptor del tratamiento de vacíos categóricos.
+      # OPCIONES: true | false
+      activar: true
+
+      # QUÉ ES: agrega una columna <columna>__era_nulo (0/1) para recordar qué filas estaban vacías.
+      # OPCIONES: true | false
+      agregar_indicador: true
+
+      # QUÉ ES: permiso explícito para BORRAR filas con vacíos (estrategia "eliminar_controlado"). Sin esto, la plantilla se detiene.
+      # OPCIONES: false | true
+      autorizar_eliminacion: false
+
+      # QUÉ ES: la estrategia para cada columna categórica con vacíos. Se indica columna por columna.
+      # OPCIONES de estrategia: "conservar" (no hace nada) | "constante" (rellena con un texto; escribe valor: "texto")
+      #                         | "moda" (rellena con la categoría más frecuente) | "eliminar_controlado" (borra esas filas).
+      # EJEMPLO: genero: { estrategia: "constante", valor: "Desconocido" }
+      por_columna:
+        genero: { estrategia: "constante", valor: "Desconocido" }
+
+  # --- Fechas ------------------------------------------------------------------------------------------------
+  # QUÉ ES: convierte texto en fecha con un formato que TÚ escribes (no se adivina). Lo que no coincida queda como nulo y se cuenta.
+  #         También revisa el rango esperado, las claves repetidas y los periodos faltantes.
+  fechas:
+    # QUÉ ES: interruptor del paso de fechas.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: las reglas de cada columna de fecha. Cada columna lleva estas opciones:
+    #   formato: cómo está escrita la fecha en tu archivo (obligatorio si la columna es texto). %Y año | %m mes | %d día | %H hora | %M minuto | %S segundo.
+    #   zona_horaria: null (sin zona) | un nombre de zona entre comillas, por ejemplo "America/La_Paz".
+    #   rango_esperado: [mínimo, máximo] entre comillas; null en un lado = sin límite. Lo que quede fuera se avisa.
+    #   accion_fuera_de_rango: "conservar" (solo contar) | "marcar" (agrega <col>__fuera_de_rango) | "a_nulo" (queda vacío).
+    #   marcar_invalidas: true (agrega <col>__invalida con 0/1 para los textos que no coinciden con el formato) | false.
+    #   frecuencia: (opcional) "diaria" | "semanal" | "mensual" | "trimestral" | "anual" | "horaria". Con esta clave el informe cuenta los periodos faltantes.
+    # OPCIONES: {} (ninguna) | un bloque por cada columna de fecha, como el de abajo.
+    por_columna:
+      fecha_venta:
+        formato: "%Y-%m-%d"
+        zona_horaria: null
+        rango_esperado: ["2025-01-01", "2026-12-31"]
+        accion_fuera_de_rango: "marcar"
+        marcar_invalidas: true
+        # frecuencia: "diaria"
+
+    # QUÉ ES: columnas cuya combinación no debería repetirse (por ejemplo una fecha por sucursal).
+    # OPCIONES: [] | una lista de columnas, por ejemplo ["fecha_venta", "sucursal"].
+    clave_temporal: []
+
+    # QUÉ ES: qué hacer cuando la clave_temporal se repite. Nunca se borran filas.
+    # OPCIONES: "reportar" (solo cuenta) | "marcar" (agrega la columna es_clave_temporal_repetida)
+    duplicados_clave: "reportar"
+
+    # QUÉ ES: columnas para contar los periodos faltantes dentro de cada grupo (por ejemplo por sucursal).
+    # OPCIONES: [] | una lista de columnas.
+    agrupar_por: []
+
+  # --- Paso numérico 1: texto que contiene números ("1.234,50", "N/D") ----------------------------------------
+  # QUÉ ES: convierte columnas guardadas como texto en números. Solo convierte textos que SON números completos:
+  #         "N/D", "12 kg" o "12%" no se adivinan; quedan nulos y se cuentan.
+  conversion_numerica:
+    # QUÉ ES: interruptor del paso. En este ejemplo ninguna columna está guardada como texto.
+    # OPCIONES: true | false
+    activar: false
+
+    # QUÉ ES: las reglas de cada columna de texto que quieres convertir.
+    #   decimal: "." | ","   (el símbolo decimal del texto)
+    #   separador_miles: null | "." | "," | " " | "_"   (el separador de miles del texto)
+    #   marcar_no_convertibles: true (agrega <col>__no_convertible con 0/1) | false
+    # OPCIONES: {} (ninguna) | un bloque por columna.
+    # EJEMPLO: monto_texto: { decimal: ",", separador_miles: ".", marcar_no_convertibles: true }
+    por_columna: {}
+
+  # --- Paso numérico 2: valores infinitos (por ejemplo, dividir entre cero) -----------------------------------
+  # QUÉ ES: detecta valores infinitos (inf / -inf) en columnas numéricas.
+  infinitos:
+    # QUÉ ES: interruptor del paso. En este ejemplo no hay infinitos.
+    # OPCIONES: true | false
+    activar: false
+
+    # QUÉ ES: en qué columnas numéricas se buscan.
+    # OPCIONES: [] (todas las numéricas) | una lista de columnas.
+    columnas: []
+
+    # QUÉ ES: qué hacer con los infinitos.
+    # OPCIONES: "a_nulo" (quedan vacíos y luego se pueden imputar) | "conservar" (solo contarlos)
+    accion: "a_nulo"
+
+  # --- Paso numérico 3: valores atípicos (outliers) ----------------------------------------------------------
+  # QUÉ ES: valores raros o extremos. DETECTAR (metodo) es distinto de TRATAR (accion).
+  outliers:
+    # QUÉ ES: interruptor del paso.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: permiso explícito para BORRAR filas atípicas (accion "eliminar"). Sin esto, la plantilla se detiene.
+    # OPCIONES: false | true
+    autorizar_eliminacion: false
+
+    # QUÉ ES: con "limitar" o "a_nulo" agrega <columna>__atipico (0/1) para saber qué filas cambiaron.
+    # OPCIONES: true | false
+    agregar_indicador: true
+
+    # QUÉ ES: la regla de cada columna numérica. Cada columna lleva un metodo (cómo detectar) y una accion (qué hacer).
+    #   metodo:  "iqr" (usa factor; por defecto 1.5)
+    #            | "zscore" (usa umbral; por defecto 3)
+    #            | "regla_negocio" (usa minimo y/o maximo que tú fijas)
+    #            | "winsor" (usa percentil_inferior y percentil_superior; por defecto 0.01 y 0.99)
+    #   accion:  "conservar" (solo reportar)
+    #            | "marcar" (agrega <col>__atipico)
+    #            | "limitar" (recorta al límite)
+    #            | "a_nulo" (queda vacío y luego se puede imputar)
+    #            | "eliminar" (borra la fila; exige autorizar_eliminacion: true)
+    # OPCIONES: {} (ninguna) | un bloque por columna, como los de abajo.
+    por_columna:
+      monto_total: { metodo: "iqr", factor: 1.5, accion: "marcar" }
+      edad_cliente: { metodo: "regla_negocio", minimo: 0, maximo: 100, accion: "a_nulo" }
+      descuento_pct: { metodo: "regla_negocio", minimo: 0, maximo: 100, accion: "limitar" }
+
+  # --- Paso numérico 4: valores ausentes (nulos) numéricos ---------------------------------------------------
+  # QUÉ ES: rellena (imputa) los vacíos de las columnas numéricas. No existe una estrategia única: la eliges por columna.
+  nulos_numericos:
+    # QUÉ ES: interruptor del paso.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: agrega una columna <columna>__era_nulo (0/1) para recordar qué filas estaban vacías.
+    # OPCIONES: true | false
+    agregar_indicador: true
+
+    # QUÉ ES: la estrategia para cada columna numérica con vacíos.
+    # OPCIONES de estrategia:
+    #   "media" | "mediana" | "moda" (si hay empate gana el valor menor)
+    #   | "constante" (escribe valor: un número)
+    #   | "por_grupo" (agrupar_por: [columnas], estadistico: "media" | "mediana" | "moda", respaldo: "global" | "ninguno")
+    #   | "knn" (columnas_auxiliares: [columnas numéricas], n_vecinos: 5, pesos: "uniforme" | "distancia")
+    # EJEMPLO KNN: precio_unitario: { estrategia: "knn", columnas_auxiliares: ["cantidad", "monto_total"], n_vecinos: 5 }
+    por_columna:
+      edad_cliente: { estrategia: "mediana" }
+      monto_total: { estrategia: "por_grupo", agrupar_por: ["categoria_producto"], estadistico: "mediana", respaldo: "global" }
+      precio_unitario: { estrategia: "mediana" }
+
+
+# -----------------------------------------------------------------------------
+# 6. VALIDACIÓN Y CONTROL DE CALIDAD  (con Pandera)
+# -----------------------------------------------------------------------------
+# La validación NO corrige nada: solo comprueba reglas y te dice qué cumple y qué no.
+# Cada regla tiene una severidad:
+#   "ERROR"   -> detiene el proceso (antes guarda el informe y el dataset original).
+#   "WARNING" -> continúa y deja una advertencia en el resumen.
+#   "REVIEW"  -> continúa y SEPARA las filas dudosas (reportes/validacion_filas_para_revision.csv) para revisarlas a mano.
+#                Solo para reglas que señalan filas: rangos, valores_aceptados, identificadores_unicos, sin_infinitos, comparaciones.
+# Dos momentos:
+#   - PREVIA (antes de limpiar): columnas_obligatorias y minimo_filas, sobre el archivo recién cargado.
+#   - FINAL  (después de limpiar): el resto de las reglas, sobre el dataset que elijas en aplicar_a.
+# Guía de cuándo usar cada regla: docs/08_fase7_guia_principiante.md
+validacion:
+  # QUÉ ES: interruptor de la validación. Solo mira y avisa: no corrige datos.
+  # OPCIONES: true | false
+  activar: true
+
+  # QUÉ ES: qué dataset se valida al final.
+  # OPCIONES: null (el limpio; o el original si no hay limpieza) | "original" | "limpio" | una lista: ["original", "limpio"]
+  aplicar_a: null
+
+  # QUÉ ES: si hay un ERROR, ¿se entrega igual el dataset_limpio?
+  # OPCIONES: false (no se entrega el dataset_limpio si hay un ERROR) | true (se entrega igual)
+  exportar_si_hay_error: false
+
+  # QUÉ ES: agrega al dataset validado la columna requiere_revision (0/1) para las filas con regla REVIEW.
+  # OPCIONES: true | false
+  marcar_filas_en_dataset: true
+
+  # QUÉ ES: si el informe de filas para revisión muestra los valores de los datos (cuidado si son sensibles).
+  # OPCIONES: false (no los muestra) | true (los muestra)
+  incluir_valores_en_reporte: false
+
+  # --- Antes de limpiar ---
+
+  # QUÉ ES: columnas que deben existir en el archivo cargado.
+  columnas_obligatorias:
+    # QUÉ ES: la lista de columnas que deben existir.
+    # OPCIONES: [] | una lista de nombres de columna.
+    columnas: ["id_venta", "fecha_venta", "monto_total"]
+
+    # QUÉ ES: qué pasa si falta alguna.
+    # OPCIONES: "ERROR" | "WARNING"
+    severidad: "ERROR"
+
+  # QUÉ ES: número mínimo de filas esperado. Se evalúa antes y después de limpiar.
+  minimo_filas:
+    # QUÉ ES: el mínimo de filas.
+    # OPCIONES: null (no se comprueba) | un número entero, por ejemplo 100.
+    valor: 100
+
+    # QUÉ ES: qué pasa si hay menos filas.
+    # OPCIONES: "ERROR" | "WARNING"
+    severidad: "ERROR"
+
+  # --- Después de limpiar ---
+
+  # QUÉ ES: proporción máxima de vacíos permitida por columna.
+  max_proporcion_nulos:
+    # QUÉ ES: límite para todas las columnas que no estén en por_columna.
+    # OPCIONES: null (ninguno) | un número entre 0 y 1 (0.20 = 20 %).
+    por_defecto: 0.20
+
+    # QUÉ ES: límite propio por columna (gana sobre por_defecto).
+    # OPCIONES: {} | un bloque columna: proporción, por ejemplo { monto_total: 0.05 }.
+    por_columna: { monto_total: 0.05 }
+
+    # QUÉ ES: qué pasa si una columna tiene más vacíos que el límite.
+    # OPCIONES: "ERROR" | "WARNING"
+    severidad: "WARNING"
+
+  # QUÉ ES: valores mínimo y máximo permitidos por columna (límites inclusivos). Los vacíos no se evalúan aquí.
+  # OPCIONES: {} | un bloque por columna: { minimo: número o fecha entre comillas, maximo: número o fecha, severidad: "ERROR" | "WARNING" | "REVIEW" }.
+  # EJEMPLO: edad_cliente: { minimo: 0, maximo: 120, severidad: "REVIEW" }
+  rangos:
+    descuento_pct: { minimo: 0, maximo: 100, severidad: "REVIEW" }
+    edad_cliente: { minimo: 0, maximo: 120, severidad: "REVIEW" }
+
+  # QUÉ ES: lista de valores permitidos para una columna categórica. Cualquier otro valor se avisa.
+  #         Escribe los valores ENTRE COMILLAS (Si/No sin comillas cambian de significado en YAML).
+  # OPCIONES: {} | un bloque por columna: { valores: ["a", "b"], severidad: "ERROR" | "WARNING" | "REVIEW" }.
+  valores_aceptados:
+    estado_transaccion: { valores: ["Completada", "Pendiente", "Cancelada", "Devuelta"], severidad: "WARNING" }
+
+  # QUÉ ES: columnas cuyos valores no deben repetirse (por ejemplo un id).
+  identificadores_unicos:
+    # QUÉ ES: las columnas que no deben tener valores repetidos.
+    # OPCIONES: [] | una lista de nombres de columna.
+    columnas: ["id_venta"]
+
+    # QUÉ ES: qué pasa si hay repetidos. Con "REVIEW" los repetidos se listan para revisarlos (no se borran).
+    # OPCIONES: "ERROR" | "WARNING" | "REVIEW"
+    severidad: "REVIEW"
+
+  # QUÉ ES: el tipo que debe tener cada columna después de limpiar.
+  tipos_esperados:
+    # QUÉ ES: el tipo esperado por columna.
+    # OPCIONES: {} | un bloque columna: tipo, con tipo = "numerica" | "categorica" | "temporal".
+    por_columna: { monto_total: "numerica", fecha_venta: "temporal" }
+
+    # QUÉ ES: qué pasa si una columna no tiene el tipo esperado.
+    # OPCIONES: "ERROR" | "WARNING"
+    severidad: "ERROR"
+
+  # QUÉ ES: comprueba que no queden infinitos (inf / -inf) en las columnas numéricas.
+  sin_infinitos:
+    # QUÉ ES: interruptor de la regla.
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: en qué columnas se comprueba.
+    # OPCIONES: [] (todas las numéricas) | una lista de columnas.
+    columnas: []
+
+    # QUÉ ES: qué pasa si queda algún infinito.
+    # OPCIONES: "ERROR" | "WARNING" | "REVIEW"
+    severidad: "ERROR"
+
+  # QUÉ ES: compara dos columnas entre sí (solo dos numéricas o dos de fecha). Por ejemplo, que la fecha de fin no sea anterior a la de inicio.
+  # OPCIONES: [] (ninguna) | una lista de reglas. Operadores: > | < | >= | <= | == | !=
+  # EJEMPLO: - { izquierda: "fecha_fin", operador: ">=", derecha: "fecha_inicio", severidad: "REVIEW" }
+  comparaciones: []
+
+  # QUÉ ES: una segunda opinión opcional y avanzada con Great Expectations (instálalo con: python -m pip install great-expectations).
+  great_expectations:
+    # QUÉ ES: interruptor de la segunda opinión.
+    # OPCIONES: false | true
+    activar: false
+
+
+# -----------------------------------------------------------------------------
+# 7. EXPORTACIÓN  (qué archivos se guardan y cómo)
+# -----------------------------------------------------------------------------
+# El resultado principal para llevar a tu modelo es: dataset_limpio (en la carpeta de la ejecución).
+exportacion:
+  # QUÉ ES: en qué formatos se escriben los datasets.
+  # OPCIONES: una lista con uno o más de: "csv" | "excel" (necesita openpyxl) | "parquet" (necesita pyarrow)
+  formatos: ["csv"]
+
+  # QUÉ ES: dónde se guardan las MARCAS 0/1 que crea la limpieza (es_duplicado, <col>__era_nulo, <col>__no_convertible,
+  #         <col>__atipico, <col>__invalida, <col>__fuera_de_rango, es_clave_temporal_repetida y requiere_revision).
+  #         Estas marcas NO son una transformación de tus datos: solo avisan qué fila o celda se tocó o es dudosa.
+  # OPCIONES: "archivo_aparte"      (RECOMENDADO) dataset_limpio queda SOLO con tus columnas originales y las marcas van a
+  #                                 datos/marcas_de_limpieza.csv (con fila_original y tus identificadores para poder cruzarlas)
+  #           | "dentro_del_dataset" (las marcas se agregan como columnas nuevas dentro de dataset_limpio)
+  #           | "no_guardar"         (las marcas no se guardan; los reportes igual las cuentan)
+  marcas_de_limpieza: "archivo_aparte"
+
+  # QUÉ ES: qué resultados se generan dentro de la carpeta de la ejecución. Cada línea es true (se genera) o false (no).
+  generar:
+    # QUÉ ES: copia EXACTA del dataset cargado (siempre el original, aunque limpies).
+    # OPCIONES: true | false
+    dataset_sin_cambios: true
+
+    # QUÉ ES: el dataset después de la limpieza. ES EL ARCHIVO QUE LLEVAS A LA PLANTILLA DE MODELOS. Requiere limpieza.activar: true.
+    #         Con marcas_de_limpieza: "archivo_aparte" (arriba) trae solo tus columnas originales, sin columnas nuevas.
+    # OPCIONES: true | false
+    dataset_limpio: true
+
+    # QUÉ ES: reportes/informe_numerico.md y las tablas numerico_*.csv. OJO: numerico_atipicos_detectados.csv
+    #         muestra el VALOR de cada atípico; si tus datos son sensibles, pon false o no lo compartas.
+    # OPCIONES: true | false
+    reporte_numerico: true
+
+    # QUÉ ES: reportes/deteccion_de_tipos.csv: el rol de cada columna (numérica, categórica...). Requiere deteccion.activar: true.
+    # OPCIONES: true | false
+    reporte_deteccion: true
+
+    # QUÉ ES: reportes/informe_categorico.md y las tablas categorico_*.csv (con la limpieza categórica activa).
+    # OPCIONES: true | false
+    reporte_categorico: true
+
+    # QUÉ ES: reportes/informe_temporal.md y las tablas temporal_*.csv (con fechas activas).
+    # OPCIONES: true | false
+    reporte_temporal: true
+
+    # QUÉ ES: reportes/diagnostico_inicial.md y sus tablas CSV. Requiere reportes.diagnostico_inicial: true.
+    # OPCIONES: true | false
+    reporte_inicial: true
+
+    # QUÉ ES: reportes/reporte_final.md: compara el original con el dataset limpio (antes y después) con gráficos.
+    # OPCIONES: true | false
+    reporte_final: true
+
+    # QUÉ ES: la bitácora de qué operaciones se le hicieron a cada columna (CSV y JSON).
+    # OPCIONES: true | false
+    registro_transformaciones: true
+
+    # QUÉ ES: el archivo de log de la ejecución (lo que pasó, paso a paso).
+    # OPCIONES: true | false
+    log_ejecucion: true
+
+    # QUÉ ES: copia de la configuración efectiva usada en esta ejecución (para poder repetirla).
+    # OPCIONES: true | false
+    configuracion_usada: true
+
+    # QUÉ ES: reportes/informe_validacion.md y validacion_*.csv (si la validación está activa).
+    # OPCIONES: true | false
+    resultados_validacion: true
+
+  # QUÉ ES: cómo se escriben los CSV de salida.
+  csv:
+    # QUÉ ES: el separador de columnas de los CSV que se escriben.
+    # OPCIONES: "," | ";" | "\t" (tabulador) | "|"
+    separador: ","
+
+    # QUÉ ES: la tabla de caracteres de los CSV que se escriben. "utf-8-sig" hace que Excel en Windows muestre bien las tildes.
+    # OPCIONES: "utf-8-sig" | "utf-8" | "cp1252" | "latin-1"
+    codificacion: "utf-8-sig"
+
+    # QUÉ ES: el símbolo decimal de los CSV que se escriben.
+    # OPCIONES: "." | ","
+    decimal: "."
+
+  # QUÉ ES: cómo se escribe el archivo Excel. Solo se usa si "excel" está en formatos.
+  excel:
+    # QUÉ ES: nombre de la hoja donde van los datos.
+    # OPCIONES: cualquier texto entre comillas ("datos", "limpio").
+    hoja_nombre: "datos"
+
+  # QUÉ ES: después de exportar, vuelve a leer cada archivo para comprobar que no se corrompió.
+  # OPCIONES: true | false
+  verificar_relectura: true
+
+
+# -----------------------------------------------------------------------------
+# 8. REPORTES Y GRÁFICOS
+# -----------------------------------------------------------------------------
+reportes:
+  # QUÉ ES: nombre de la subcarpeta (dentro de la carpeta de cada ejecución) donde van los reportes.
+  # OPCIONES: cualquier nombre de carpeta entre comillas ("reportes").
+  carpeta: "reportes"
+
+  # QUÉ ES: mide el dataset tal como llegó (nulos, duplicados, atípicos, fechas...). Solo lee.
+  # OPCIONES: true | false
+  diagnostico_inicial: true
+
+  # QUÉ ES: mide el dataset limpio con el mismo diagnóstico que el inicial, para comparar antes y después. Solo lee.
+  # OPCIONES: true | false
+  diagnostico_final: true
+
+  # QUÉ ES: en las tablas de frecuencias, cuántas categorías se muestran por columna (el resto se suma).
+  # OPCIONES: un número entero positivo, por ejemplo 15.
+  frecuencias_max_categorias: 15
+
+  # QUÉ ES: versión HTML del reporte final.
+  html:
+    # QUÉ ES: además de reporte_final.md crea reporte_final.html (un solo archivo con gráficos; se abre con doble clic).
+    #         Requiere exportacion.generar.reporte_final: true.
+    # OPCIONES: false | true
+    activar: false
+
+  # QUÉ ES: los gráficos (PNG) de los reportes.
+  graficos:
+    # QUÉ ES: interruptor de los gráficos. Con false solo se generan tablas y texto (más rápido).
+    # OPCIONES: true | false
+    activar: true
+
+    # QUÉ ES: resolución de los PNG. Más alto = más nítido y más pesado.
+    # OPCIONES: un número entero positivo, por ejemplo 120 (rápido) o 200 (más nítido).
+    dpi: 120
+
+    # QUÉ ES: máximo de gráficos por tipo de variable (para datasets con muchas columnas).
+    # OPCIONES: un número entero positivo, por ejemplo 20.
+    max_por_tipo: 20
+
+
+# -----------------------------------------------------------------------------
+# 9. LOGGING  (los mensajes que va escribiendo la plantilla)
+# -----------------------------------------------------------------------------
+logging:
+  # QUÉ ES: cuánto detalle tienen los mensajes.
+  # OPCIONES: "DEBUG" (muy detallado) | "INFO" (normal) | "WARNING" (solo avisos) | "ERROR" (solo errores)
+  nivel: "INFO"
+
+  # QUÉ ES: además de guardarlos en el archivo de log, ¿se muestran en la pantalla?
+  # OPCIONES: true | false
+  consola: true
+
+
+# -----------------------------------------------------------------------------
+# 10. PRUEBAS Y DIAGNÓSTICOS ADICIONALES
+# -----------------------------------------------------------------------------
+pruebas:
+  # QUÉ ES: reservada para uso futuro: hoy no cambia nada.
+  # OPCIONES: false | true
+  diagnosticos_adicionales: false

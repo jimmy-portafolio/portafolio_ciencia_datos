@@ -1,0 +1,4 @@
+﻿algorithm,status,has_predict,has_transform,only_fit_predict,reusable,model_file
+kmeans,ajustado,True,True,False,True,clustering_kmeans.joblib
+kprototypes,ajustado,True,False,False,True,clustering_kprototypes.joblib
+dbscan,ajustado,False,False,True,False,

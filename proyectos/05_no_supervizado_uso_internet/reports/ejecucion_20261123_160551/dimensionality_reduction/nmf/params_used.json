@@ -1,0 +1,37 @@
+{
+  "algorithm": "nmf",
+  "params_used": {
+    "n_components": 3,
+    "init": null,
+    "max_iter": 500,
+    "random_state": 42
+  },
+  "params_library_defaults_not_set": {
+    "solver": "cd",
+    "beta_loss": "frobenius",
+    "tol": 0.0001,
+    "alpha_W": 0.0,
+    "alpha_H": "same",
+    "l1_ratio": 0.0,
+    "verbose": 0,
+    "shuffle": false
+  },
+  "forced_by_template": {},
+  "capabilities": {
+    "has_predict": false,
+    "has_transform": true,
+    "only_fit_predict": false,
+    "needs_refit": false,
+    "reusable": true,
+    "limitations": "Los datos nuevos deben pasar por la MISMA preparación guardada y ser NO negativos (si no, se detiene con un error; no se corrigen). transform ajusta los pesos con los componentes fijos (re-solución numérica: coincide con la representación de entrenamiento solo de forma aproximada); los componentes no se actualizan.",
+    "has_inverse_transform": true,
+    "only_fit_transform": false,
+    "has_score_samples": false,
+    "detection_mode": ""
+  },
+  "results": {
+    "library_reconstruction_err": 5.644635787248463,
+    "n_iter": 438
+  },
+  "warnings": []
+}

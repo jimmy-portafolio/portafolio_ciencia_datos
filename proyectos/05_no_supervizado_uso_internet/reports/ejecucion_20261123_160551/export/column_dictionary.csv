@@ -1,0 +1,46 @@
+column,origin,role,family,algorithm,kind,description,score_direction,model_file,run_id
+id_boleta,original,id,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q038_paga_mes_promedio_servicio_internet,original,numeric,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q039_megas_consume_promedio_cantidad,original,numeric,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q043_promedio_dias_semana_utiliza_internet,original,numeric,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q050_recabar_informacion_requisitos_formularios_tramites,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q054_realizar_tramites_completamente_traves_internet,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q069_realizado_curso_diplomado_maestria_internet,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q077_realizado_compra_traves_internet,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q086_vez_vendido_algo_ofertandolo_internet,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q095_consulta_movimientos_saldos_cuenta_banco,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q096_transferencia_cuentas_bancarias,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q097_pagos_servicios_productos_traves_cuenta,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q099_utiliza_redes_sociales_internet,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q102_promedio_dias_semana_utiliza_redes,original,numeric,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+q125_utiliza_correo_electronico,original,categorical,,,,Columna original del dataset limpio (sin cambios).,,,ejecucion_20261123_160551
+cluster_kmeans,resultado,,clustering,kmeans,label,"Grupo asignado por K-means (-1 = ruido, no es un grupo).",,clustering_kmeans.joblib,ejecucion_20261123_160551
+cluster_kprototypes,resultado,,clustering,kprototypes,label,"Grupo asignado por K-Prototypes (-1 = ruido, no es un grupo).",,clustering_kprototypes.joblib,ejecucion_20261123_160551
+cluster_dbscan,resultado,,clustering,dbscan,label,"Grupo asignado por DBSCAN (-1 = ruido, no es un grupo).",,,ejecucion_20261123_160551
+pca_dim_1,resultado,,dimensionality_reduction,pca,dimension,Dimensión 1 de la representación reducida de PCA (sus ejes no tienen significado propio).,,dimensionality_pca.joblib,ejecucion_20261123_160551
+pca_dim_2,resultado,,dimensionality_reduction,pca,dimension,Dimensión 2 de la representación reducida de PCA (sus ejes no tienen significado propio).,,dimensionality_pca.joblib,ejecucion_20261123_160551
+pca_dim_3,resultado,,dimensionality_reduction,pca,dimension,Dimensión 3 de la representación reducida de PCA (sus ejes no tienen significado propio).,,dimensionality_pca.joblib,ejecucion_20261123_160551
+tsne_dim_1,resultado,,dimensionality_reduction,tsne,dimension,Dimensión 1 de la representación reducida de t-SNE (sus ejes no tienen significado propio).,,,ejecucion_20261123_160551
+tsne_dim_2,resultado,,dimensionality_reduction,tsne,dimension,Dimensión 2 de la representación reducida de t-SNE (sus ejes no tienen significado propio).,,,ejecucion_20261123_160551
+nmf_dim_1,resultado,,dimensionality_reduction,nmf,dimension,Dimensión 1 de la representación reducida de NMF (sus ejes no tienen significado propio).,,dimensionality_nmf.joblib,ejecucion_20261123_160551
+nmf_dim_2,resultado,,dimensionality_reduction,nmf,dimension,Dimensión 2 de la representación reducida de NMF (sus ejes no tienen significado propio).,,dimensionality_nmf.joblib,ejecucion_20261123_160551
+nmf_dim_3,resultado,,dimensionality_reduction,nmf,dimension,Dimensión 3 de la representación reducida de NMF (sus ejes no tienen significado propio).,,dimensionality_nmf.joblib,ejecucion_20261123_160551
+truncated_svd_dim_1,resultado,,dimensionality_reduction,truncated_svd,dimension,Dimensión 1 de la representación reducida de TruncatedSVD (sus ejes no tienen significado propio).,,dimensionality_truncated_svd.joblib,ejecucion_20261123_160551
+truncated_svd_dim_2,resultado,,dimensionality_reduction,truncated_svd,dimension,Dimensión 2 de la representación reducida de TruncatedSVD (sus ejes no tienen significado propio).,,dimensionality_truncated_svd.joblib,ejecucion_20261123_160551
+truncated_svd_dim_3,resultado,,dimensionality_reduction,truncated_svd,dimension,Dimensión 3 de la representación reducida de TruncatedSVD (sus ejes no tienen significado propio).,,dimensionality_truncated_svd.joblib,ejecucion_20261123_160551
+isolation_forest_score,resultado,,anomaly_detection,isolation_forest,score,Puntuación original de Isolation Forest: más baja = más anómala (no comparable entre detectores).,lower_is_more_anomalous,anomaly_isolation_forest.joblib,ejecucion_20261123_160551
+isolation_forest_rank,resultado,,anomaly_detection,isolation_forest,rank,Rango de anomalía en Isolation Forest: 1 = más anómala; las empatadas comparten el mejor rango.,lower_is_more_anomalous,anomaly_isolation_forest.joblib,ejecucion_20261123_160551
+isolation_forest_is_anomaly,resultado,,anomaly_detection,isolation_forest,flag,1 si Isolation Forest marcó la fila como anómala (puntuación por debajo de su umbral); 0 si no.,,anomaly_isolation_forest.joblib,ejecucion_20261123_160551
+local_outlier_factor_score,resultado,,anomaly_detection,local_outlier_factor,score,Puntuación original de Local Outlier Factor (LOF): más baja = más anómala (no comparable entre detectores).,lower_is_more_anomalous,,ejecucion_20261123_160551
+local_outlier_factor_rank,resultado,,anomaly_detection,local_outlier_factor,rank,Rango de anomalía en Local Outlier Factor (LOF): 1 = más anómala; las empatadas comparten el mejor rango.,lower_is_more_anomalous,,ejecucion_20261123_160551
+local_outlier_factor_is_anomaly,resultado,,anomaly_detection,local_outlier_factor,flag,1 si Local Outlier Factor (LOF) marcó la fila como anómala (puntuación por debajo de su umbral); 0 si no.,,,ejecucion_20261123_160551
+one_class_svm_score,resultado,,anomaly_detection,one_class_svm,score,Puntuación original de One-Class SVM: más baja = más anómala (no comparable entre detectores).,lower_is_more_anomalous,anomaly_one_class_svm.joblib,ejecucion_20261123_160551
+one_class_svm_rank,resultado,,anomaly_detection,one_class_svm,rank,Rango de anomalía en One-Class SVM: 1 = más anómala; las empatadas comparten el mejor rango.,lower_is_more_anomalous,anomaly_one_class_svm.joblib,ejecucion_20261123_160551
+one_class_svm_is_anomaly,resultado,,anomaly_detection,one_class_svm,flag,1 si One-Class SVM marcó la fila como anómala (puntuación por debajo de su umbral); 0 si no.,,anomaly_one_class_svm.joblib,ejecucion_20261123_160551
+elliptic_envelope_score,resultado,,anomaly_detection,elliptic_envelope,score,Puntuación original de Elliptic Envelope: más baja = más anómala (no comparable entre detectores).,lower_is_more_anomalous,anomaly_elliptic_envelope.joblib,ejecucion_20261123_160551
+elliptic_envelope_rank,resultado,,anomaly_detection,elliptic_envelope,rank,Rango de anomalía en Elliptic Envelope: 1 = más anómala; las empatadas comparten el mejor rango.,lower_is_more_anomalous,anomaly_elliptic_envelope.joblib,ejecucion_20261123_160551
+elliptic_envelope_is_anomaly,resultado,,anomaly_detection,elliptic_envelope,flag,1 si Elliptic Envelope marcó la fila como anómala (puntuación por debajo de su umbral); 0 si no.,,anomaly_elliptic_envelope.joblib,ejecucion_20261123_160551
+n_detectors_flagged,resultado,,anomaly_detection,,consensus,Cuántos de los 4 detectores marcaron la fila (consenso; no es una probabilidad de anomalía).,,,ejecucion_20261123_160551
+flagged_by,resultado,,anomaly_detection,,consensus,Detectores que marcaron la fila.,,,ejecucion_20261123_160551
+row_index,trazabilidad,,,,trace,Posición interna de la fila en esta ejecución (no es estable entre ejecuciones).,,,ejecucion_20261123_160551
+run_id,trazabilidad,,,,trace,Identificador de la ejecución que produjo estos resultados.,,,ejecucion_20261123_160551

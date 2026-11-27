@@ -1,0 +1,27 @@
+# Ejemplo: dataset MIXTO (numérico + categórico + temporal) (datos/ejemplos/mixto.csv).
+# Es parecido a configs/settings.yaml (el principal), pero escrito solo con lo que cambia respecto a los valores por defecto.
+proyecto:
+  nombre: "Ejemplo_Mixto"
+  descripcion: "Dataset sintético de ventas con los tres tipos de variables."
+
+dataset:
+  ruta: "datos/ejemplos/mixto.csv"
+  formato: "csv"
+  columnas_obligatorias: ["id_venta", "fecha_venta", "monto_total"]
+  identificadores: ["id_venta"]
+
+variables:
+  numericas: ["cantidad", "precio_unitario", "descuento_pct", "monto_total", "edad_cliente"]
+  categoricas: ["sucursal", "departamento", "codigo_departamento", "producto", "categoria_producto", "genero", "estado_transaccion"]
+  temporales: ["fecha_venta"]
+  identificadoras: ["id_venta"]
+  revision_manual: []
+
+# ---- Fase 8: reporte final ------------------------------------------------------------------------
+# Este ejemplo no activa la limpieza, así que el reporte final muestra "antes = después".
+exportacion:
+  generar:
+    reporte_final: true
+
+reportes:
+  diagnostico_final: true

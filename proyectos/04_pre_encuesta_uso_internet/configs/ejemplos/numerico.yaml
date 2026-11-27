@@ -1,0 +1,73 @@
+# Ejemplo: dataset SOLO numérico (datos/ejemplos/numerico.csv).
+# Los valores que no escribes aquí se toman de los valores por defecto (ver configs/settings.yaml para todas las opciones).
+proyecto:
+  nombre: "Ejemplo_Numerico"
+  descripcion: "Dataset sintético con variables numéricas: nulos, atípicos, infinitos y un número guardado como texto."
+
+dataset:
+  ruta: "datos/ejemplos/numerico.csv"
+  formato: "csv"
+  columnas_obligatorias: ["id_registro", "edad", "salario"]
+  identificadores: ["id_registro"]
+
+variables:
+  numericas: ["edad", "salario", "ingresos_mensuales", "gastos_mensuales", "temperatura", "porcentaje_avance", "cantidad_unidades", "indice_ratio"]
+  categoricas: []
+  temporales: []
+  identificadoras: ["id_registro"]
+  # version_sistema es constante y monto_texto es un número guardado como texto con "N/D":
+  # se dejan para revisión manual en vez de adivinar qué hacer con ellas.
+  revision_manual: ["version_sistema", "monto_texto"]
+
+# -----------------------------------------------------------------------------
+# Limpieza numérica (Fase 4). Cada técnica se elige COLUMNA POR COLUMNA.
+# Cuándo usar cada una: docs/05_fase4_guia_principiante.md
+# -----------------------------------------------------------------------------
+limpieza:
+  activar: true
+  conversion_numerica:                # monto_texto es un número guardado como texto, con "N/D" en algunas filas.
+    activar: true
+    por_columna:
+      monto_texto: { decimal: ".", marcar_no_convertibles: true }
+  infinitos:                          # indice_ratio tiene infinitos (división entre cero).
+    activar: true
+    accion: "a_nulo"
+  outliers:
+    activar: true
+    por_columna:
+      edad: { metodo: "regla_negocio", minimo: 0, maximo: 120, accion: "a_nulo" }          # edades imposibles -> nulo
+      salario: { metodo: "iqr", factor: 1.5, accion: "marcar" }                            # se marcan, no se tocan
+      temperatura: { metodo: "regla_negocio", minimo: -50, maximo: 60, accion: "a_nulo" }  # 999 = código de "sin dato"
+      porcentaje_avance: { metodo: "regla_negocio", minimo: 0, maximo: 100, accion: "limitar" }
+  nulos_numericos:
+    activar: true
+    por_columna:
+      edad: { estrategia: "mediana" }
+      temperatura: { estrategia: "mediana" }
+      indice_ratio: { estrategia: "media" }
+      salario: { estrategia: "knn", columnas_auxiliares: ["ingresos_mensuales", "gastos_mensuales"], n_vecinos: 5 }
+      monto_texto: { estrategia: "mediana" }
+
+# ---- Fase 7: validación de calidad ----------------------------------------------------------------
+# ERROR detiene, WARNING avisa, REVIEW separa filas para revisar. Guía: docs/08_fase7_guia_principiante.md
+validacion:
+  activar: true
+  columnas_obligatorias: { columnas: ["id_registro", "edad", "salario"], severidad: "ERROR" }
+  rangos:
+    edad: { minimo: 0, maximo: 120, severidad: "REVIEW" }
+    porcentaje_avance: { minimo: 0, maximo: 100, severidad: "REVIEW" }
+  max_proporcion_nulos: { por_columna: { salario: 0.10 }, severidad: "WARNING" }
+  sin_infinitos: { activar: true, severidad: "ERROR" }
+  comparaciones:
+    - { izquierda: "gastos_mensuales", operador: "<=", derecha: "ingresos_mensuales", severidad: "REVIEW" }
+
+exportacion:
+  generar:
+    dataset_limpio: true
+    reporte_final: true               # Fase 8: reportes/reporte_final.md (antes y después, con gráficos)
+
+# ---- Fase 8: diagnóstico final y HTML ---------------------------------------------------------------
+reportes:
+  diagnostico_final: true             # mide el dataset final con el mismo diagnóstico que el inicial
+  html:
+    activar: true                     # además del .md, crea reporte_final.html (un solo archivo; doble clic para abrirlo)

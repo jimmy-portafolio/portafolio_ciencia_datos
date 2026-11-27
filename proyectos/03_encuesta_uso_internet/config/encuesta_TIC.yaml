@@ -1,0 +1,61 @@
+# =============================================================================
+# EDA de la encuesta TIC — 14 variables de uso de Internet (4 numéricas + 10 categóricas)
+# -----------------------------------------------------------------------------
+# Ejecuta con:  python main.py --config config/encuesta_uso_internet.yaml
+# =============================================================================
+
+project:
+  name: "Encuesta TIC — Uso de Internet (14 variables)"   # título del reporte
+
+dataset:
+  path: "data/raw/encuesta_TIC_corta.csv"   # <-- ajusta si tu archivo tiene otro nombre
+  format: "csv"
+  csv_options:
+    encoding: "utf-8-sig"          # el CSV trae BOM (marca al inicio del archivo)
+  # SOLO estas columnas se cargan; todo el reporte trabaja únicamente con ellas.
+  use_columns:
+    # Variables numéricas
+    - q038_paga_mes_promedio_servicio_internet      # monto en Bs que se paga al mes
+    - q039_megas_consume_promedio_cantidad          # megas que se consumen
+    - q102_promedio_dias_semana_utiliza_redes       # número 1-7 (días por semana)  <-- nombre corregido
+    - q043_promedio_dias_semana_utiliza_internet    # número 1-7 (días por semana)
+    # Variables categóricas
+    - q050_recabar_informacion_requisitos_formularios_tramites   # Si / No / NS/NR
+    - q054_realizar_tramites_completamente_traves_internet       # Si / No / NS/NR
+    - q069_realizado_curso_diplomado_maestria_internet           # Si / No
+    - q077_realizado_compra_traves_internet                      # Si / No
+    - q086_vez_vendido_algo_ofertandolo_internet                 # Si / No
+    - q095_consulta_movimientos_saldos_cuenta_banco              # Si / No
+    - q096_transferencia_cuentas_bancarias                       # Si / No
+    - q097_pagos_servicios_productos_traves_cuenta               # Si / No
+    - q099_utiliza_redes_sociales_internet                       # Si / No
+    - q125_utiliza_correo_electronico                            # Si / No
+  # NOTA: "NS/NR" (no sabe / no responde) se deja como una categoría más porque es
+  # una respuesta real. Si prefieres tratarla como dato faltante, agrega dentro de
+  # csv_options:   na_values: ["NS/NR"]
+
+validation:
+  enabled: false                   # encuesta cruda: solo documentar, no detener
+
+analysis:
+  duplicates:
+    enabled: false                 # con pocas columnas casi todas Si/No, muchas filas serán
+                                   # idénticas por casualidad: el resultado no significaría nada (en la seleccion de variables no ponemos un IDENTIFICADOR unico. por eso  colocamos false)
+  numeric:
+    max_plots: 10                  # hay 4 variables numéricas; todas reciben gráficos
+  categorical:
+    max_categories_to_plot: 5      # como máximo 3 categorías (Si / No / NS/NR)
+    horizontal_bar_threshold: 10
+  datetime:
+    enabled: false                 # no hay columnas de fecha
+    autodetect: false
+  correlation:
+    enabled: true                  # ahora hay 4 columnas numéricas: se puede correlacionar
+    method: "spearman"             # recomendado: las variables 1-7 son escalas, no medidas continuas
+  outliers:
+    enabled: true                  # q038 (pago) y q039 (megas) pueden tener valores muy altos
+
+report:
+  include_findings: false
+  include_recommendations: false
+  html_theme: "auto"
