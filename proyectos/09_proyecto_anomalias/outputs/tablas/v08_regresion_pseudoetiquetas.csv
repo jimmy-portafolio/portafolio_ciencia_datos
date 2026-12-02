@@ -1,0 +1,16 @@
+variable,coeficiente,razon_de_momios,p_valor
+megas_log,1.284,3.61,5.0299999999999984e-89
+dias_int,-0.337,0.714,7.47e-17
+redes,-2.286,0.102,1.16e-16
+(Intercept),-3.366,0.035,3.12e-14
+pago_log,-0.761,0.467,1.85e-9
+banco_pagos,0.715,2.044,0.0079
+correo,0.394,1.482,0.00958
+dias_redes,0.101,1.107,0.0199
+curso,0.412,1.51,0.118
+tram_info,0.273,1.314,0.131
+compra,0.237,1.268,0.293
+banco_transf,0.241,1.272,0.389
+banco_saldo,0.09,1.094,0.707
+venta,0.088,1.091,0.741
+tram_comp,0.024,1.024,0.916

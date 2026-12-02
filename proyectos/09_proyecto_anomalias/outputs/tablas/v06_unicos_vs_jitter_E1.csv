@@ -1,0 +1,7 @@
+comparacion,valor
+Spearman entre LOF por perfiles únicos y LOF con jitter (E1),0.287
+Jaccard del 5 % superior: perfiles únicos frente a jitter (E1),0.029
+"Filas con LOF > 1,5: perfiles únicos (E1)",33
+"Filas con LOF > 1,5: con jitter (E1)",795
+LOF máximo: perfiles únicos (E1),2.9
+LOF máximo: con jitter (E1),271.034

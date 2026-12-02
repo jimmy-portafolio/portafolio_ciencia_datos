@@ -1,0 +1,3 @@
+escenario,dimension,G_codo,G_mejor_bic,modelo,bic,log_verosimilitud,retrocesos_bic,n_densidad_p5,n_densidad_p1,p5_prob_posterior_max,n_pmax_bajo_p5,pmax_informativo
+E1,4,3,9,VVV,-16788.1,-8206.5,1,252,51,0.9857,251,FALSE
+E2,12,4,4,VVV,-335.8,1379.1,1,252,51,0.9997,242,FALSE

@@ -1,0 +1,29 @@
+hallazgo,esperado,obtenido,coincide
+Filas del dataset,5032,5032,TRUE
+Columnas del dataset,15,15,TRUE
+Valores perdidos (total),0,0,TRUE
+id_boleta: saltos en la numeración,88,88,TRUE
+q039 = 55 (filas),2731,2731,TRUE
+q039 = 55 (% de filas),54.3,54.3,TRUE
+q039 <= 60 (% de filas),79,79,TRUE
+q039: atípicos Tukey 1.5*IQR (leves + extremos),1048,1048,TRUE
+q039: atípicos Tukey 3*IQR (extremos),1035,1035,TRUE
+q039: MAD sin escalar,0,0,TRUE
+q038: atípicos Tukey 1.5*IQR,94,94,TRUE
+q038: atípicos Tukey 3*IQR,7,7,TRUE
+q038: |z| > 2,195,195,TRUE
+q043: atípicos Tukey 1.5*IQR,0,0,TRUE
+q102: atípicos Tukey 1.5*IQR,0,0,TRUE
+q102: |z| > 2,287,287,TRUE
+Filas duplicadas (sin id_boleta),1974,1974,TRUE
+Perfiles únicos (sin id_boleta),3058,3058,TRUE
+Incoherencia: días de redes > días de internet,946,946,TRUE
+Incoherencia: trámite completo en línea sin buscar información,111,111,TRUE
+Incoherencia: transferencia sin consultar saldos,62,62,TRUE
+Incoherencia: paga desde cuenta sin consultar saldos ni transferir,70,70,TRUE
+Coherente: sin redes (q099 = No) pero con días de redes > 0,0,0,TRUE
+Coherente: con redes (q099 = Si) pero 0 días de redes,0,0,TRUE
+Spearman q043 con q102,0.65,0.65,TRUE
+Spearman q038 con q039,0.24,0.24,TRUE
+Filas con pago > 200 y megas = 55,7,7,TRUE
+Filas con megas >= 2000,132,132,TRUE

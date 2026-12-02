@@ -1,0 +1,17 @@
+prueba,estado
+El CSV original no cambió durante la ejecución (MD5 inicial = final),CORRECTO
+No se perdió ninguna fila: el dataset limpio tiene las mismas filas que el original,CORRECTO
+Los datos limpios están en orden cronológico estricto,CORRECTO
+Sin fechas duplicadas,CORRECTO
+Los únicos NA nuevos son las celdas que valían cero,CORRECTO
+No quedan ceros ni negativos en las 4 cotizaciones,CORRECTO
+El punto medio está entre la compra y la venta del paralelo (donde existe),CORRECTO
+La serie diaria no tiene días calendario faltantes,CORRECTO
+Los registros por día suman el total de filas,CORRECTO
+La serie diaria usable no tiene NA en el punto medio,CORRECTO
+La mediana diaria del oficial no inventa valores no observados,CORRECTO
+La serie_temporal.csv guardada coincide en número de días con la calculada,CORRECTO
+Las banderas marcan sin eliminar: filas marcadas <= filas totales,CORRECTO
+Comparación de frecuencias coherente: celdas vacías diarias = días calendario faltantes,CORRECTO
+Comparación de frecuencias coherente: los registros caben en celdas (ninguna frecuencia con 100 % vacías),CORRECTO
+Los 4 encabezados de cotización están en español,CORRECTO

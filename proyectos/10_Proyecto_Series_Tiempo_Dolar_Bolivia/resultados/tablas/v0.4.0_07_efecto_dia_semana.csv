@@ -1,0 +1,5 @@
+variable,prueba,estadistico,gl,p_valor,decision
+diferencia d (Bs),ANOVA (F),3.653496,6 y 593,0.001432,Difiere según el día de la semana
+diferencia d (Bs),Kruskal-Wallis,44.412821,6,0,Difiere según el día de la semana
+tamaño |d| (Bs),ANOVA (F),4.372946,6 y 593,2.47e-4,Difiere según el día de la semana
+tamaño |d| (Bs),Kruskal-Wallis,36.696433,6,2e-6,Difiere según el día de la semana

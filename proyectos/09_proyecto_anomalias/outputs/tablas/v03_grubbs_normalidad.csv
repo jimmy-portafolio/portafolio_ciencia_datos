@@ -1,0 +1,7 @@
+variable,n,G,p_valor_grubbs,valor_mas_extremo,id_boleta_extremo,rechaza_h0,n_marcados_iterativo,iterativo_convergio,p_valor_shapiro_muestra_5000,normal_al_5pct
+pago,5032,6.455,4.98e-07,350,114,TRUE,11,TRUE,1.34e-48,FALSE
+pago_log,5032,4.976,0.00317,1.0986,143,TRUE,8,TRUE,5.99e-33,FALSE
+megas,5032,10.504,2.26e-22,5000,5010,TRUE,100,FALSE,3.99e-84,FALSE
+megas_log,5032,4.014,0.297,8.5174,5010,FALSE,0,TRUE,3.36e-78,FALSE
+dias_int,5032,1.988,1,1,15,FALSE,0,TRUE,3.87e-60,FALSE
+dias_redes,5032,2.13,1,0,24,FALSE,0,TRUE,1.01e-57,FALSE

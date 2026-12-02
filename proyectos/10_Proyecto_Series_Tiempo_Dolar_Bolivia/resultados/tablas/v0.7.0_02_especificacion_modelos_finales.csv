@@ -1,0 +1,10 @@
+modelo,etiqueta,rol,especificacion,escala,observaciones_usadas,parametros_reajuste_todos_los_datos,parametros_entrenamiento_v050,aicc_reajuste
+naive,Naive,principal,Último valor observado,Bs por USD,858,sin parámetros estimados,sin parámetros estimados,
+naive_estacional,Naive estacional (7),comparación,Valor del mismo día de la semana (período 7),Bs por USD,858,sin parámetros estimados,sin parámetros estimados,
+media_movil_7,Media móvil 7 d,comparación,Promedio de los últimos 7 días,Bs por USD,858,sin parámetros estimados,sin parámetros estimados,
+media_movil_30,Media móvil 30 d,comparación,Promedio de los últimos 30 días,Bs por USD,858,sin parámetros estimados,sin parámetros estimados,
+ets,ETS,comparación,"ETS(M,Ad,N)",Bs por USD,858,alpha = 0.9999; beta = 0.0441; phi = 0.8661,alpha = 0.9981; beta = 0.0300; phi = 0.9186,2586.2928
+ets_log,ETS (log),comparación,"ETS(A,Ad,N)",logaritmo,858,alpha = 0.9999; beta = 0.1018; phi = 0.8004,alpha = 0.9999; beta = 0.0928; phi = 0.8000,-1617.1407
+arima,ARIMA,alternativa,"ARIMA(0,1,2)",Bs por USD,858,ma1 = 0.3949; ma2 = -0.0603,ma1 = 0.3767; ma2 = -0.0658,-798.9159
+arima_log,ARIMA (log),comparación,"ARIMA(0,1,1)",logaritmo,858,ma1 = 0.4031,ma1 = 0.3746,-5068.1938
+sarima,SARIMA,comparación,"ARIMA(0,1,2)(1,0,0)[7]",Bs por USD,858,ma1 = 0.3939; ma2 = -0.0623; sar1 = -0.0200,ma1 = 0.3765; ma2 = -0.0664; sar1 = -0.0051,-797.2308

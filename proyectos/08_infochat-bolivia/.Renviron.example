@@ -1,0 +1,24 @@
+# Copia este archivo como ".Renviron" (con el punto, sin extension) en la carpeta
+# del proyecto y reinicia R. NUNCA subas tu .Renviron real a GitHub.
+
+# Proveedor del modelo de lenguaje: anthropic | openai | google | ollama | ninguno
+INFOCHAT_LLM=ollama
+# Opcional: nombre del modelo (vacio = el predeterminado de ellmer).
+# Google: usa un modelo Flash vigente que veas en aistudio.google.com (los modelos viejos se retiran).
+INFOCHAT_MODELO=llama3.1
+# Opcional: modelo de respaldo si el principal está saturado (error 503). Ej. Google: gemini-3.5-flash-lite
+# INFOCHAT_MODELO_RESPALDO=
+# Segundos máximos de espera al modelo (Ollama sin tarjeta gráfica: 90)
+INFOCHAT_TIMEOUT=90
+# 0 = el chat solo habla de noticias; 1 = también conversa de cualquier tema (con IA)
+INFOCHAT_GENERAL=1
+
+# Segun el proveedor elegido, pon UNA de estas claves:
+# ANTHROPIC_API_KEY=pon_tu_clave_aqui
+# OPENAI_API_KEY=pon_tu_clave_aqui
+# GOOGLE_API_KEY=pon_tu_clave_aqui
+
+# Opcion gratuita y local: instala Ollama (https://ollama.com), ejecuta
+# "ollama pull llama3.1" y usa:  INFOCHAT_LLM=ollama   INFOCHAT_MODELO=llama3.1
+# Sin modelo (INFOCHAT_LLM=ninguno) la app igual responde mostrando las notas
+# mas relevantes con sus fuentes.

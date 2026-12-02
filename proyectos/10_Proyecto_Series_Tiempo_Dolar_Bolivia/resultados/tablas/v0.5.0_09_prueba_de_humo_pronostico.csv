@@ -1,0 +1,10 @@
+modelo,etiqueta,horizonte_dias,punto_dia_1,punto_ultimo_dia,ancho_intervalo_dia_1,ancho_intervalo_ultimo_dia,intervalos_coherentes,nivel_confianza,nota
+naive,Naive,30,9.3375,9.3375,0.7076,3.8756,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+naive_estacional,Naive estacional (7),30,9.475,9.515,2.2897,5.12,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+media_movil_7,Media móvil 7 d,30,9.3511,9.3511,1.6255,5.3119,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+media_movil_30,Media móvil 30 d,30,9.1599,9.1599,2.9966,6.134,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+ets,ETS,30,9.3401,9.3675,0.539,3.5924,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+ets_log,ETS (log),30,9.3403,9.3517,0.529,3.8336,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+arima,ARIMA,30,9.3518,9.349,0.662,4.728,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+arima_log,ARIMA (log),30,9.3544,9.3544,0.507,3.8123,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)
+sarima,SARIMA,30,9.3512,9.349,0.6625,4.711,TRUE,0.95,Pronóstico desde el último día de entrenamiento; solo verifica que el modelo funciona (no es una evaluación)

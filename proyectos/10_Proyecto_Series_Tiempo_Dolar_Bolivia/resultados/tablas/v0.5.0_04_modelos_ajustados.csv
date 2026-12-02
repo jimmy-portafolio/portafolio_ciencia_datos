@@ -1,0 +1,10 @@
+modelo,etiqueta,familia,escala,especificacion,n_entrenamiento,aicc,nota
+naive,Naive,Naive,Bs,El pronóstico es el último valor observado,601,,Referencia obligatoria: todo modelo debe compararse con ella
+naive_estacional,Naive estacional (7),Seasonal Naive,Bs,El pronóstico repite el valor de hace 7 días,601,,Se incluye como contraste; la estacionalidad del nivel es casi nula (v0.4.0)
+media_movil_7,Media móvil 7 d,Media móvil,Bs,Promedio de los últimos 7 días (pronóstico plano),601,,Intervalos empíricos (errores reales del entrenamiento a cada horizonte)
+media_movil_30,Media móvil 30 d,Media móvil,Bs,Promedio de los últimos 30 días (pronóstico plano),601,,Intervalos empíricos (errores reales del entrenamiento a cada horizonte)
+ets,ETS,ETS,Bs,"ETS(M,Ad,N)",601,1735.1626,Elegido entre 6 especificaciones (regla de parsimonia sobre el AICc)
+ets_log,ETS (log),ETS,logaritmo,"ETS(A,Ad,N)",601,-1240.6143,Elegido entre 3 especificaciones (error aditivo) ajustadas sobre ln(x)
+arima,ARIMA,ARIMA,Bs,"ARIMA(0,1,2)",601,-427.3894,"Elegido entre 32 combinaciones: el más simple con ΔAICc ≤ 2 (menor AICc: ARIMA(2,1,3))"
+arima_log,ARIMA (log),ARIMA,logaritmo,"ARIMA(0,1,1) sobre ln(x)",601,-3431.7333,"Elegido entre 32 combinaciones: el más simple con ΔAICc ≤ 2 (menor AICc: ARIMA(0,1,2))"
+sarima,SARIMA,SARIMA,Bs,"SARIMA(0,1,2)(1,0,0)[7]",601,-425.3773,La parte estacional NO mejora el AICc frente al ARIMA base (contraste)

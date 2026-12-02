@@ -1,0 +1,11 @@
+indicador,valor
+archivo,dolar-blue-bolivia-historico.csv
+huella_md5_archivo,67284a311e850c6d13eef7f2bf9b3e65
+n_filas,84181
+n_columnas,5
+fecha_hora_inicial,2024-07-21 17:36:42
+fecha_hora_final,2026-11-27 19:56:22
+n_dias_calendario_con_registros,860
+zona_horaria_supuesta,UTC
+total_valores_vacios,0
+total_valores_no_convertibles,0

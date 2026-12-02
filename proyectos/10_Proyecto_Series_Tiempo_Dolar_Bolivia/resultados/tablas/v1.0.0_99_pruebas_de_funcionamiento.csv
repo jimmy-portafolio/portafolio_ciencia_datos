@@ -1,0 +1,31 @@
+prueba,estado
+Existe un script independiente por versión (v0.1.0 a v1.0.0) y ninguno falta,CORRECTO
+Cada script declara en su cabecera la versión que indica su nombre,CORRECTO
+Los únicos .Rmd del proyecto son los dos informes de la carpeta informes/ (regla: .Rmd solo en v1.0.0),CORRECTO
+"El proyecto no contiene archivos de otros lenguajes o herramientas prohibidas (py, ipynb, sql, js, pbix, twb, twbx, java, cs, cpp, ts)",CORRECTO
+Los scripts y los informes no contienen rutas absolutas de ninguna computadora (usan rutas relativas al proyecto),CORRECTO
+"Existe toda la documentación: README, manuales, metodología, diccionario, guía del tablero y los 7 informes de etapa",CORRECTO
+"Existen los archivos de resultados de cada etapa (tablas, gráficos y pronósticos) y el original no se modificó",CORRECTO
+El CSV original no fue modificado (su MD5 coincide con el registrado en la auditoría y con el del inicio),CORRECTO
+config.R declara la versión del proyecto igual a la de este script,CORRECTO
+Todas las pruebas de funcionamiento de v0.2.0 a v0.8.0 están en CORRECTO (tablas 99 de cada versión),CORRECTO
+"El número de pruebas por versión es el entregado (16, 23, 23, 29, 29, 30 y 28)",CORRECTO
+Cada versión de v0.2.0 a v0.8.0 tiene su tabla de paquetes y versiones (98),CORRECTO
+"Si se reprodujo el pipeline, todos los resultados son idénticos byte a byte a los previos; si no, no cambió ningún archivo durante este script",CORRECTO
+La serie diaria tiene 858 días consecutivos y la partición reproduce las de la v0.4.0,CORRECTO
+El modelo principal del pronóstico es el recomendado por la regla de la v0.6.0 y la decisión queda documentada,CORRECTO
+"El pronóstico empieza el día siguiente al último dato, dura HORIZONTE_PRONOSTICO días y sus intervalos están ordenados",CORRECTO
+Los horizontes de evaluación están dentro del horizonte de pronóstico y el nivel de confianza es válido,CORRECTO
+"La bitácora (CSV) es acumulativa: 12 columnas, IDs únicos y consecutivos desde B001 y sin registros eliminados (al menos 45)",CORRECTO
+La bitácora en Markdown tiene el mismo número de registros que la del CSV,CORRECTO
+El historial de versiones describe las 9 versiones (v0.1.0 a v1.0.0) y no deja versiones previstas pendientes,CORRECTO
+Los dos informes HTML existen y pesan más de 500 KB (llevan sus gráficos incluidos),CORRECTO
+Los informes son autocontenidos: no cargan recursos externos de Internet,CORRECTO
+Los informes no contienen errores de ejecución de R,CORRECTO
+El informe exploratorio incluye los 14 gráficos de la v0.3.0 con su interpretación,CORRECTO
+El informe final incluye los gráficos de cada etapa y las 12 secciones previstas,CORRECTO
+"Las cifras del informe final coinciden con las tablas (último dato, máximo, mínimo y pronóstico a 30 días con su intervalo)",CORRECTO
+"Los informes dicen que el pronóstico es estadístico, con incertidumbre y sin recomendación financiera, y no atribuyen causas",CORRECTO
+El inventario de entregables tiene todos sus archivos y los 9 scripts de versión,CORRECTO
+El tablero (v0.8.0) conserva sus 28 pruebas en CORRECTO y se entregan sus capturas de referencia,CORRECTO
+"Los archivos de entrada no fueron modificados por este script (MD5 de datos y resultados iguales al inicio, salvo lo que reprodujo el pipeline)",CORRECTO

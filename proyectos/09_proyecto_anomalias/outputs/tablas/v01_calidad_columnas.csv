@@ -1,0 +1,16 @@
+columna,tipo,n_perdidos,n_vacios,n_unicos
+id_boleta,integer,0,0,5032
+q038_paga_mes_promedio_servicio_internet,numeric,0,0,83
+q039_megas_consume_promedio_cantidad,numeric,0,0,80
+q043_promedio_dias_semana_utiliza_internet,numeric,0,0,7
+q050_recabar_informacion_requisitos_formularios_tramites,character,0,0,2
+q054_realizar_tramites_completamente_traves_internet,character,0,0,2
+q069_realizado_curso_diplomado_maestria_internet,character,0,0,2
+q077_realizado_compra_traves_internet,character,0,0,2
+q086_vez_vendido_algo_ofertandolo_internet,character,0,0,2
+q095_consulta_movimientos_saldos_cuenta_banco,character,0,0,2
+q096_transferencia_cuentas_bancarias,character,0,0,2
+q097_pagos_servicios_productos_traves_cuenta,character,0,0,2
+q099_utiliza_redes_sociales_internet,character,0,0,2
+q102_promedio_dias_semana_utiliza_redes,numeric,0,0,8
+q125_utiliza_correo_electronico,character,0,0,2

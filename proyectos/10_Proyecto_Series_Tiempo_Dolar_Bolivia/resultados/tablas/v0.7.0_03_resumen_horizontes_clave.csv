@@ -1,0 +1,9 @@
+rol,modelo,etiqueta,horizonte,fecha,punto,inferior,superior,ancho_intervalo,cambio_vs_ultimo_bs,cambio_vs_ultimo_pct,rmse_prueba,mae_prueba,cobertura_observada_prueba,n_origenes_prueba
+principal,naive,Naive,1,2026-11-27,12.04,11.7203,12.3597,0.6394,0,0,0.1474,0.0869,0.9457,129
+principal,naive,Naive,7,2026-12-03,12.04,11.1942,12.8858,1.6916,0,0,0.4261,0.2739,0.9431,123
+principal,naive,Naive,14,2026-12-10,12.04,10.8438,13.2362,2.3923,0,0,0.4534,0.3311,0.9655,116
+principal,naive,Naive,30,2026-12-26,12.04,10.289,13.791,3.502,0,0,0.4357,0.2971,1,100
+alternativa,arima,ARIMA,1,2026-11-27,12.0355,11.7387,12.3323,0.5937,-0.0045,-0.0375,0.1297,0.0819,0.9457,129
+alternativa,arima,ARIMA,7,2026-12-03,12.0356,11.0137,13.0576,2.0439,-0.0044,-0.0362,0.4233,0.2703,0.9593,123
+alternativa,arima,ARIMA,14,2026-12-10,12.0356,10.5717,13.4995,2.9278,-0.0044,-0.0362,0.4567,0.3322,0.9828,116
+alternativa,arima,ARIMA,30,2026-12-26,12.0356,9.8782,14.193,4.3148,-0.0044,-0.0362,0.4393,0.2984,1,100

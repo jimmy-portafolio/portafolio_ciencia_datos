@@ -1,0 +1,9 @@
+version,tabla_de_pruebas,n_pruebas,n_correctas
+0.1.0,no tiene (solo auditoría),,
+0.2.0,v0.2.0_99_pruebas_de_funcionamiento.csv,16,16
+0.3.0,v0.3.0_99_pruebas_de_funcionamiento.csv,23,23
+0.4.0,v0.4.0_99_pruebas_de_funcionamiento.csv,23,23
+0.5.0,v0.5.0_99_pruebas_de_funcionamiento.csv,29,29
+0.6.0,v0.6.0_99_pruebas_de_funcionamiento.csv,29,29
+0.7.0,v0.7.0_99_pruebas_de_funcionamiento.csv,30,30
+0.8.0,v0.8.0_99_pruebas_de_funcionamiento.csv,28,28

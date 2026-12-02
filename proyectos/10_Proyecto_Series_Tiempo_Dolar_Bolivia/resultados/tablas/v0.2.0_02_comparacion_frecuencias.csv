@@ -1,0 +1,4 @@
+frecuencia,celdas_esperadas,celdas_vacias,pct_celdas_vacias,celdas_con_mas_de_un_registro,registros_por_celda_mediana,lectura
+Intradía (15 min),82474,1265,1.53,2938,1,No es regular: hay celdas vacías y celdas con varios registros (mayo 2025). Requeriría descartar o inventar datos para regularizarla.
+Horaria,20619,14,0.07,20522,4,Casi regular: muy pocas horas vacías; sirve como análisis de sensibilidad y de volatilidad. Las horas vacías NO se rellenan (quedan NA).
+Diaria,860,0,0,860,96,Regular sin ningún día vacío y sin imputar. Es la serie principal.

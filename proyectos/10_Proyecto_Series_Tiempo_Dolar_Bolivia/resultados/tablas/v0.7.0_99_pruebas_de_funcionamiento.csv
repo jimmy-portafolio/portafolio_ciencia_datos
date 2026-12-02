@@ -1,0 +1,31 @@
+prueba,estado
+"Los datos, los modelos de la v0.5.0 y las tablas de la v0.6.0 NO fueron modificados por este script (MD5 igual al inicial)",CORRECTO
+"La serie es diaria, consecutiva, sin valores ausentes",CORRECTO
+Los modelos finales se reajustaron con todos los datos usables (y solo con ellos),CORRECTO
+El horizonte es HORIZONTE_PRONOSTICO y el nivel es NIVEL_CONFIANZA,CORRECTO
+Las fechas pronosticadas son consecutivas y empiezan el día siguiente al último dato,CORRECTO
+Hay un pronóstico por modelo y horizonte (9 modelos × horizonte),CORRECTO
+"Todos los pronósticos e intervalos son finitos, y el límite inferior <= pronóstico <= límite superior",CORRECTO
+"El ancho del intervalo es positivo y no decrece con el horizonte en el Naive, el ARIMA y el ETS",CORRECTO
+Naive: el pronóstico a todos los horizontes es el último valor observado,CORRECTO
+Naive: la mitad del intervalo coincide con z × desviación de los cambios diarios × raíz del horizonte (cálculo a mano),CORRECTO
+Naive estacional: repite el valor del mismo día de la semana más reciente,CORRECTO
+Media móvil de 7 y de 30 días: el pronóstico es el promedio de los últimos 7 y 30 días,CORRECTO
+"ARIMA(0,1,q<=2) sin deriva: el pronóstico es constante desde el tercer día (propiedad teórica)",CORRECTO
+"ARIMA y SARIMA reajustados conservan el orden (p, q, P, Q, período, d, D) del entrenamiento",CORRECTO
+"ETS reajustados conservan sus componentes (error, tendencia, estacional, amortiguada)",CORRECTO
+Modelos en logaritmo: intervalos positivos y asimétricos (el superior se aleja más que el inferior),CORRECTO
+"Con MODELO_PRINCIPAL = automático, el principal es el recomendado de la v0.6.0 y la alternativa es el mejor numérico (si no es el principal)",CORRECTO
+El principal y la alternativa son modelos distintos y cada rol aparece una sola vez,CORRECTO
+"La tabla de decisión tiene los 9 modelos, un solo principal y un solo alternativa",CORRECTO
+"Resumen de horizontes clave: 2 modelos × cada horizonte clave, con RMSE y cobertura de la prueba",CORRECTO
+Cambio frente al último dato = pronóstico − último valor observado,CORRECTO
+"Últimos datos observados: 14 días, coinciden con la serie y la variación diaria es la resta de días consecutivos",CORRECTO
+Los archivos de pronóstico existen y el principal en disco tiene H filas y coincide con la tabla en memoria,CORRECTO
+El archivo con todos los modelos tiene 9 × H filas,CORRECTO
+Las tablas de decisión y de especificación tienen los 9 modelos,CORRECTO
+Se generaron los 5 gráficos y existen en disco,CORRECTO
+Los encabezados de los archivos de pronóstico están en español,CORRECTO
+El pronóstico no usa información posterior al último dato (la fecha del primer pronóstico es posterior a todos los datos),CORRECTO
+El intervalo del principal contiene al pronóstico puntual y su ancho a 1 día es mayor que 0,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

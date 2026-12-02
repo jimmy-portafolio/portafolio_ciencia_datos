@@ -1,0 +1,4 @@
+escenario,descripcion,n_filas,n_perfiles_unicos,n_dimensiones,pct_filas_repetidas
+E1,4 numéricas (log1p en pago y megas) estandarizadas,5032,1834,4,63.6
+E2,E1 + 8 componentes PCA de las 10 binarias (92.0 % de varianza),5032,3058,12,39.2
+E3,14 variables con distancia de Gower (solo LOF),5032,3058,14,39.2

@@ -1,0 +1,7 @@
+pestana,identificador_url,contenido,fuente_de_datos
+Resumen,resumen,"Indicadores, gráfico con pronóstico y texto en palabras simples",serie_temporal.csv; v0.7.0 pronósticos
+Serie histórica,serie,"Series de compra, venta y punto medio; oficial; brecha; media móvil; escala logarítmica",serie_temporal.csv
+Análisis temporal,temporal,"Cambios diarios, volatilidad móvil, autocorrelación, día de la semana, pruebas formales","serie_temporal.csv; v0.4.0 tablas 02, 04 y 08"
+Evaluación de modelos,evaluacion,"Selección, error por horizonte, cobertura de intervalos, Diebold-Mariano",v0.6.0 tablas 02 a 09
+Pronóstico,pronostico,"Pronóstico a 30 días de los 9 modelos, tabla y descarga en CSV",v0.7.0 pronósticos y tablas 01 y 03
+Documentación,documentacion,"Qué es, límites y bitácora acumulativa",bitacora_proyecto.csv

@@ -1,0 +1,5 @@
+variable,varianza_clasica,varianza_robusta_mcd_E1,razon_robusta_sobre_clasica
+pago_log,1,0.848182,0.848182
+megas_log,1,0.002301,0.002301
+dias_int,1,1.044427,1.044427
+dias_redes,1,0.999246,0.999246

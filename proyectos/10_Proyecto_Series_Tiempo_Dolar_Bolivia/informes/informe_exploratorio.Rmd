@@ -1,0 +1,97 @@
+---
+title: "Informe exploratorio del dólar oficial y paralelo en Bolivia"
+subtitle: "Versión 1.0.0 · exploración de la serie diaria (22/07/2024 – 26/11/2026)"
+author: "Proyecto de series de tiempo · Jimmy Callisaya Canaza (UMSA, Informática)"
+date: "`r format(Sys.Date(), '%d/%m/%Y')`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    toc_float: true
+    number_sections: false
+    theme: flatly
+    self_contained: true
+    df_print: paged
+lang: es
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.align = "center")
+options(knitr.kable.NA = "")
+source("configuracion/config.R", encoding = "UTF-8")
+source("scripts/funciones/funciones_informes.R", encoding = "UTF-8")
+suppressPackageStartupMessages({ library(dplyr); library(readr) })
+md <- leer_md("informe_exploratorio.md")
+serie <- readr::read_csv(file.path(DIR_DATOS_PROCESADOS, "serie_temporal.csv"), progress = FALSE, show_col_types = FALSE) |>
+  filter(usar_en_modelo) |> arrange(fecha)
+```
+
+## Alcance
+
+Este informe **describe** la serie: no ajusta modelos, no contrasta hipótesis y **no atribuye causas** económicas ni políticas a lo que se ve; los datos no contienen información sobre causas. Usa solo los días completos (`usar_en_modelo = TRUE`): **`r nrow(serie)` días continuos, del `r fecha_es(min(serie$fecha))` al `r fecha_es(max(serie$fecha))`**. El dólar paralelo se resume con el **punto medio** entre compra y venta; el oficial se muestra con sus valores de compra y venta.
+
+Cada gráfico se explica en tres partes: **qué muestra**, **qué se observa** (con cifras verificadas contra un cálculo independiente en la etapa 3) y **qué cuidado hay que tener** al interpretarlo. Las tablas de esta página se recalculan al generar el informe a partir de `resultados/tablas/`; los textos de interpretación son los verificados en la versión 0.3.0 (`documentacion/informe_exploratorio.md`).
+
+## 1. Resumen en diez líneas
+
+```{r resumen, results='asis'}
+cat(paste(seccion_md(md, "1\\."), collapse = "\n"))
+```
+
+## 2. Cifras principales (recalculadas desde las tablas)
+
+### Hitos y tendencia de cada cotización
+
+```{r hitos}
+leer_tabla("v0.3.0_01_hitos_y_tendencia") |>
+  transmute(Variable = etiqueta, Inicio = valor_inicio, Final = valor_fin, `Cambio (%)` = cambio_porcentual,
+            Máximo = maximo, `Fecha del máximo` = fecha_maximo, Mínimo = minimo, `Fecha del mínimo` = fecha_minimo,
+            Mediana = mediana, `Pendiente (Bs por día)` = pendiente_lineal_bs_por_dia, `R² lineal` = r2_lineal) |>
+  tabla(digitos = 3)
+```
+
+*Cómo leerla:* el oficial fue fijo casi todo el período, por eso su mediana es 6,86 y 6,96. La pendiente lineal del paralelo es casi cero y la recta explica muy poco: la serie sube, baja y vuelve a subir.
+
+### Brecha entre el paralelo y el oficial según el régimen del oficial
+
+```{r brecha}
+leer_tabla("v0.3.0_08_brecha_por_regimen") |>
+  filter(medida == "brecha_pct") |>
+  transmute(`Régimen del oficial` = grupo, Días = n, `Media (%)` = media, `Mediana (%)` = mediana, Mínimo = minimo, Máximo = maximo) |>
+  tabla(digitos = 1)
+```
+
+*Cómo leerla:* mientras el oficial fue fijo, la brecha refleja casi solo el movimiento del paralelo. Con el oficial variable, ambos mercados quedan muy cerca.
+
+### Episodios de alta volatilidad y de estabilidad
+
+```{r episodios}
+leer_tabla("v0.3.0_11_episodios_volatilidad") |>
+  transmute(Tipo = tipo, Desde = fecha_inicio, Hasta = fecha_fin, Días = dias, `Desviación móvil media (Bs)` = sd_movil_media,
+            `Mínimo (Bs)` = pm_minimo, `Máximo (Bs)` = pm_maximo, `Días a revisar` = dias_a_revisar) |>
+  tabla(digitos = 3)
+```
+
+*Cómo leerla:* los umbrales son percentiles de la propia serie: "alta" significa alta comparada con esta historia.
+
+## 3. Interpretación de cada gráfico
+
+```{r graficos, results='asis'}
+graficos_con_texto(seccion_md(md, "3\\."), nivel = "###")
+```
+
+## 4. Qué significan estos hallazgos para las siguientes etapas
+
+```{r siguientes, results='asis'}
+cat(paste(seccion_md(md, "4\\."), collapse = "\n"))
+```
+
+## 5. Límites de este análisis
+
+```{r limites, results='asis'}
+cat(paste(seccion_md(md, "5\\."), collapse = "\n"))
+```
+
+---
+
+*Informe generado automáticamente por `scripts/versiones/v1.0.0_proyecto_final.R` (o con **Knit** desde RStudio) a partir de los resultados del proyecto.*

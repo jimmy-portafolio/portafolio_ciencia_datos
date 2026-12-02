@@ -1,0 +1,67 @@
+alcance,variable_a,variable_b,n_pares,pearson,spearman
+"A. Niveles, todos los días",oficial_compra,oficial_compra,858,1,1
+"A. Niveles, todos los días",oficial_venta,oficial_compra,858,1,1
+"A. Niveles, todos los días",paralelo_compra,oficial_compra,858,0.0299,0.1558
+"A. Niveles, todos los días",paralelo_venta,oficial_compra,858,0.0505,0.1715
+"A. Niveles, todos los días",oficial_compra,oficial_venta,858,1,1
+"A. Niveles, todos los días",oficial_venta,oficial_venta,858,1,1
+"A. Niveles, todos los días",paralelo_compra,oficial_venta,858,0.0304,0.1558
+"A. Niveles, todos los días",paralelo_venta,oficial_venta,858,0.0509,0.1715
+"A. Niveles, todos los días",oficial_compra,paralelo_compra,858,0.0299,0.1558
+"A. Niveles, todos los días",oficial_venta,paralelo_compra,858,0.0304,0.1558
+"A. Niveles, todos los días",paralelo_compra,paralelo_compra,858,1,1
+"A. Niveles, todos los días",paralelo_venta,paralelo_compra,858,0.9995,0.9989
+"A. Niveles, todos los días",oficial_compra,paralelo_venta,858,0.0505,0.1715
+"A. Niveles, todos los días",oficial_venta,paralelo_venta,858,0.0509,0.1715
+"A. Niveles, todos los días",paralelo_compra,paralelo_venta,858,0.9995,0.9989
+"A. Niveles, todos los días",paralelo_venta,paralelo_venta,858,1,1
+"B. Niveles, solo oficial variable",oficial_compra,oficial_compra,152,1,1
+"B. Niveles, solo oficial variable",oficial_venta,oficial_compra,152,1,1
+"B. Niveles, solo oficial variable",paralelo_compra,oficial_compra,152,0.9153,0.8047
+"B. Niveles, solo oficial variable",paralelo_venta,oficial_compra,152,0.9149,0.8043
+"B. Niveles, solo oficial variable",oficial_compra,oficial_venta,152,1,1
+"B. Niveles, solo oficial variable",oficial_venta,oficial_venta,152,1,1
+"B. Niveles, solo oficial variable",paralelo_compra,oficial_venta,152,0.9153,0.8047
+"B. Niveles, solo oficial variable",paralelo_venta,oficial_venta,152,0.9149,0.8043
+"B. Niveles, solo oficial variable",oficial_compra,paralelo_compra,152,0.9153,0.8047
+"B. Niveles, solo oficial variable",oficial_venta,paralelo_compra,152,0.9153,0.8047
+"B. Niveles, solo oficial variable",paralelo_compra,paralelo_compra,152,1,1
+"B. Niveles, solo oficial variable",paralelo_venta,paralelo_compra,152,0.9996,0.9977
+"B. Niveles, solo oficial variable",oficial_compra,paralelo_venta,152,0.9149,0.8043
+"B. Niveles, solo oficial variable",oficial_venta,paralelo_venta,152,0.9149,0.8043
+"B. Niveles, solo oficial variable",paralelo_compra,paralelo_venta,152,0.9996,0.9977
+"B. Niveles, solo oficial variable",paralelo_venta,paralelo_venta,152,1,1
+"C. Cambios % diarios, solo oficial variable",oficial_compra,oficial_compra,152,1,1
+"C. Cambios % diarios, solo oficial variable",oficial_venta,oficial_compra,152,1,1
+"C. Cambios % diarios, solo oficial variable",paralelo_compra,oficial_compra,152,0.6613,0.555
+"C. Cambios % diarios, solo oficial variable",paralelo_venta,oficial_compra,152,0.6595,0.5488
+"C. Cambios % diarios, solo oficial variable",paralelo_punto_medio,oficial_compra,152,0.6595,0.561
+"C. Cambios % diarios, solo oficial variable",oficial_compra,oficial_venta,152,1,1
+"C. Cambios % diarios, solo oficial variable",oficial_venta,oficial_venta,152,1,1
+"C. Cambios % diarios, solo oficial variable",paralelo_compra,oficial_venta,152,0.6613,0.555
+"C. Cambios % diarios, solo oficial variable",paralelo_venta,oficial_venta,152,0.6595,0.5488
+"C. Cambios % diarios, solo oficial variable",paralelo_punto_medio,oficial_venta,152,0.6595,0.561
+"C. Cambios % diarios, solo oficial variable",oficial_compra,paralelo_compra,152,0.6613,0.555
+"C. Cambios % diarios, solo oficial variable",oficial_venta,paralelo_compra,152,0.6613,0.555
+"C. Cambios % diarios, solo oficial variable",paralelo_compra,paralelo_compra,152,1,1
+"C. Cambios % diarios, solo oficial variable",paralelo_venta,paralelo_compra,152,0.992,0.9803
+"C. Cambios % diarios, solo oficial variable",paralelo_punto_medio,paralelo_compra,152,0.9972,0.9938
+"C. Cambios % diarios, solo oficial variable",oficial_compra,paralelo_venta,152,0.6595,0.5488
+"C. Cambios % diarios, solo oficial variable",oficial_venta,paralelo_venta,152,0.6595,0.5488
+"C. Cambios % diarios, solo oficial variable",paralelo_compra,paralelo_venta,152,0.992,0.9803
+"C. Cambios % diarios, solo oficial variable",paralelo_venta,paralelo_venta,152,1,1
+"C. Cambios % diarios, solo oficial variable",paralelo_punto_medio,paralelo_venta,152,0.997,0.9887
+"C. Cambios % diarios, solo oficial variable",oficial_compra,paralelo_punto_medio,152,0.6595,0.561
+"C. Cambios % diarios, solo oficial variable",oficial_venta,paralelo_punto_medio,152,0.6595,0.561
+"C. Cambios % diarios, solo oficial variable",paralelo_compra,paralelo_punto_medio,152,0.9972,0.9938
+"C. Cambios % diarios, solo oficial variable",paralelo_venta,paralelo_punto_medio,152,0.997,0.9887
+"C. Cambios % diarios, solo oficial variable",paralelo_punto_medio,paralelo_punto_medio,152,1,1
+"D. Cambios % diarios del paralelo, todos los días",paralelo_compra,paralelo_compra,857,1,1
+"D. Cambios % diarios del paralelo, todos los días",paralelo_venta,paralelo_compra,857,0.923,0.9447
+"D. Cambios % diarios del paralelo, todos los días",paralelo_punto_medio,paralelo_compra,857,0.9802,0.9741
+"D. Cambios % diarios del paralelo, todos los días",paralelo_compra,paralelo_venta,857,0.923,0.9447
+"D. Cambios % diarios del paralelo, todos los días",paralelo_venta,paralelo_venta,857,1,1
+"D. Cambios % diarios del paralelo, todos los días",paralelo_punto_medio,paralelo_venta,857,0.9791,0.9728
+"D. Cambios % diarios del paralelo, todos los días",paralelo_compra,paralelo_punto_medio,857,0.9802,0.9741
+"D. Cambios % diarios del paralelo, todos los días",paralelo_venta,paralelo_punto_medio,857,0.9791,0.9728
+"D. Cambios % diarios del paralelo, todos los días",paralelo_punto_medio,paralelo_punto_medio,857,1,1

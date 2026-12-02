@@ -1,0 +1,9 @@
+particion,horizonte,n_origenes,primer_origen,ultimo_origen,primer_objetivo,ultimo_objetivo,modelos,nota
+validacion,1,128,2026-03-14,2026-07-19,2026-03-15,2026-07-20,Parámetros fijos del entrenamiento,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+validacion,7,122,2026-03-14,2026-07-13,2026-03-21,2026-07-20,Parámetros fijos del entrenamiento,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+validacion,14,115,2026-03-14,2026-07-06,2026-03-28,2026-07-20,Parámetros fijos del entrenamiento,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+validacion,30,99,2026-03-14,2026-06-20,2026-04-13,2026-07-20,Parámetros fijos del entrenamiento,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+prueba,1,129,2026-07-20,2026-11-25,2026-07-21,2026-11-26,Reajustados con entrenamiento + validación,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+prueba,7,123,2026-07-20,2026-11-19,2026-07-27,2026-11-26,Reajustados con entrenamiento + validación,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+prueba,14,116,2026-07-20,2026-11-12,2026-08-03,2026-11-26,Reajustados con entrenamiento + validación,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados
+prueba,30,100,2026-07-20,2026-10-27,2026-08-19,2026-11-26,Reajustados con entrenamiento + validación,Los orígenes consecutivos comparten información: los errores a un mismo horizonte están correlacionados

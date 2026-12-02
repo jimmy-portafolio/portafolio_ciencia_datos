@@ -1,0 +1,5 @@
+serie,muestra,n,veredicto
+logaritmo del nivel,entrenamiento (n = 601),601,No estacionaria (ADF y KPSS coinciden)
+nivel (paralelo punto medio),entrenamiento (n = 601),601,No estacionaria (ADF y KPSS coinciden)
+primera diferencia (Bs),entrenamiento (n = 601),600,Estacionaria (ADF y KPSS coinciden)
+retorno logarítmico (%),entrenamiento (n = 601),600,Estacionaria (ADF y KPSS coinciden)

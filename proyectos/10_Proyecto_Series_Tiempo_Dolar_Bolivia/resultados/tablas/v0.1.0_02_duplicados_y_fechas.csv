@@ -1,0 +1,7 @@
+control,cantidad,resultado
+filas completas duplicadas,0,OK
+fecha-hora duplicada,0,OK
+fechas no convertibles (NA),0,OK
+fechas fuera de rango (antes de 2000 o futuras),0,OK
+retrocesos en el orden cronológico,0,OK
+registros idénticos al registro anterior (las 4 cotizaciones),41146,INFORMATIVO

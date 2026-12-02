@@ -1,0 +1,13 @@
+escenario,dimension,alpha,filas_usadas_mcd,mcd_valido,n_sobre_chi_0975,n_sobre_chi_0999,pct_sobre_chi_0975,mediana_d2_sobre_mediana_chi2,aviso,etiqueta_valido
+E1,4,0.5,0,FALSE,5,0,0.1,0.12,The 2518-th order statistic of the absolute deviation of variable 2 is zero. There are 2731 observations (in the entire ,MCD con aviso (singular)
+E1,4,0.6,3020,TRUE,1496,1259,29.7,1.43,,MCD válido
+E1,4,0.75,3775,TRUE,1261,1118,25.1,1.26,,MCD válido
+E1,4,0.9,4529,TRUE,987,775,19.6,0.91,,MCD válido
+E1_sin_megas,3,0.5,0,FALSE,8,0,0.2,0.37,The covariance matrix has become singular during the iterations of the MCD algorithm. There are 2555 observations (in th,MCD con aviso (singular)
+E1_sin_megas,3,0.6,3020,TRUE,1561,1316,31,1.78,,MCD válido
+E1_sin_megas,3,0.75,3775,TRUE,789,479,15.7,1.06,,MCD válido
+E1_sin_megas,3,0.9,4529,TRUE,534,243,10.6,1.07,,MCD válido
+E2,12,0.5,0,FALSE,101,23,2,0.16,The 2522-th order statistic of the absolute deviation of variable 2 is zero. There are 2731 observations (in the entire ,MCD con aviso (singular)
+E2,12,0.6,0,FALSE,318,55,6.3,0.48,The covariance matrix has become singular during the iterations of the MCD algorithm. There are 3466 observations (in th,MCD con aviso (singular)
+E2,12,0.75,0,FALSE,481,139,9.6,0.54,The covariance matrix has become singular during the iterations of the MCD algorithm. There are 3750 observations (in th,MCD con aviso (singular)
+E2,12,0.9,4530,TRUE,1568,1276,31.2,0.81,,MCD válido

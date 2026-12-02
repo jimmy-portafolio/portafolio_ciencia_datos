@@ -1,0 +1,30 @@
+prueba,estado
+serie_temporal.csv y los modelos de la v0.5.0 NO fueron modificados por este script (MD5 igual al inicial),CORRECTO
+Las tres particiones suman el total de días y están en orden cronológico,CORRECTO
+Los modelos guardados se ajustaron con exactamente los días de entrenamiento,CORRECTO
+Validación: todo origen es de la validación (o su frontera) y todo objetivo cae dentro de la validación,CORRECTO
+Prueba: ningún origen ni objetivo cae antes de la prueba y todos los objetivos están dentro de ella,CORRECTO
+"Cantidad de pronósticos esperada por partición (todos los modelos, todos los orígenes y horizontes)",CORRECTO
+Cada modelo tiene la misma cantidad de orígenes en cada horizonte (comparación justa),CORRECTO
+El 'real' de cada pronóstico coincide con la serie observada en la fecha objetivo,CORRECTO
+Naive: el pronóstico a cualquier horizonte es el último valor conocido en el origen,CORRECTO
+Naive estacional: el pronóstico repite el valor del mismo día de la semana más reciente conocido,CORRECTO
+Media móvil de 7 días: el pronóstico es el promedio de los últimos 7 días conocidos en el origen,CORRECTO
+RMSE del Naive a 1 día en validación coincide con la fórmula calculada a mano,CORRECTO
+MASE del Naive a 1 día = MAE / error medio absoluto del Naive en el entrenamiento,CORRECTO
+"RMSE al cuadrado = MSE, MAE <= RMSE y MASE y sMAPE no son negativos",CORRECTO
+El RMSE relativo del Naive vale 1 en todos los horizontes,CORRECTO
+Diebold-Mariano: p-valores entre 0 y 1 y hay una fila por modelo (sin Naive) y horizonte clave,CORRECTO
+Los intervalos son coherentes: límite inferior <= pronóstico <= límite superior en todos los pronósticos,CORRECTO
+No hay valores ausentes ni infinitos en los pronósticos,CORRECTO
+"Cobertura: entre 0 y 1 y coincide con un conteo manual (ARIMA, 7 días, validación)",CORRECTO
+Primer origen de validación: el ARIMA y el ETS pronostican igual que el modelo guardado en la v0.5.0,CORRECTO
+Reajuste para la prueba: cada modelo usó exactamente entrenamiento + validación y conserva su especificación,CORRECTO
+Selección: el seleccionado tiene el menor puntaje y el recomendado cumple la regla declarada,CORRECTO
+El puntaje del Naive vale 1 y todos los modelos tienen puntaje positivo,CORRECTO
+El puntaje recalculado a mano para un modelo coincide con la tabla,CORRECTO
+"La tabla de detalle tiene un pronóstico por modelo, origen y horizonte clave de ambas particiones",CORRECTO
+Los horizontes clave están dentro del rango 1 a HORIZONTE_PRONOSTICO,CORRECTO
+Se generaron los 7 gráficos y existen en disco,CORRECTO
+Los encabezados de la serie diaria están en español,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

@@ -1,0 +1,199 @@
+ruta,tipo,version_de_origen,tamano_kb,existe
+Proyecto_Series_Tiempo_Dolar_Bolivia.Rproj,proyecto RStudio,,0.2,TRUE
+README.md,documento Markdown,,12.1,TRUE
+bitacora/bitacora_proyecto.csv,tabla / datos CSV,,38,TRUE
+bitacora/bitacora_proyecto.md,documento Markdown,,48.9,TRUE
+bitacora/historial_versiones.md,documento Markdown,,16.5,TRUE
+configuracion/config.R,script R,,15.7,TRUE
+configuracion/parametros_modelos.R,script R,,6.9,TRUE
+datos/originales/dolar-blue-bolivia-historico.csv,tabla / datos CSV,,3492,TRUE
+datos/procesados/datos_limpios.csv,tabla / datos CSV,,10906.1,TRUE
+datos/procesados/serie_horaria.csv,tabla / datos CSV,,1140.8,TRUE
+datos/procesados/serie_temporal.csv,tabla / datos CSV,,92.8,TRUE
+documentacion/capturas_dashboard/v0.8.0_documentacion.png,gráfico PNG,0.8.0,332.7,TRUE
+documentacion/capturas_dashboard/v0.8.0_evaluacion.png,gráfico PNG,0.8.0,349.7,TRUE
+documentacion/capturas_dashboard/v0.8.0_pronostico.png,gráfico PNG,0.8.0,309.1,TRUE
+documentacion/capturas_dashboard/v0.8.0_resumen.png,gráfico PNG,0.8.0,242.8,TRUE
+documentacion/capturas_dashboard/v0.8.0_serie.png,gráfico PNG,0.8.0,192.8,TRUE
+documentacion/capturas_dashboard/v0.8.0_temporal.png,gráfico PNG,0.8.0,162,TRUE
+documentacion/capturas_dashboard/v0.8.0_temporal_autocorrelacion.png,gráfico PNG,0.8.0,126.3,TRUE
+documentacion/diccionario_datos.md,documento Markdown,,12.1,TRUE
+documentacion/guia_dashboard.md,documento Markdown,,7.8,TRUE
+documentacion/informe_auditoria.md,documento Markdown,,11.7,TRUE
+documentacion/informe_evaluacion.md,documento Markdown,,17.2,TRUE
+documentacion/informe_exploratorio.md,documento Markdown,,21.6,TRUE
+documentacion/informe_limpieza.md,documento Markdown,,8.7,TRUE
+documentacion/informe_modelado.md,documento Markdown,,14.9,TRUE
+documentacion/informe_pronostico.md,documento Markdown,,12.9,TRUE
+documentacion/informe_temporal.md,documento Markdown,,13.8,TRUE
+documentacion/manual_ejecucion.md,documento Markdown,,20.4,TRUE
+documentacion/manual_instalacion.md,documento Markdown,,3.6,TRUE
+documentacion/metodologia.md,documento Markdown,,9.8,TRUE
+informes/informe_exploratorio.Rmd,informe RMarkdown,,4.3,TRUE
+informes/informe_exploratorio.html,informe HTML,,4065.5,TRUE
+informes/informe_final.Rmd,informe RMarkdown,,18.9,TRUE
+informes/informe_final.html,informe HTML,,4345.7,TRUE
+resultados/graficos/v0.1.0_01_serie_cuatro_variables.png,gráfico PNG,0.1.0,117.7,TRUE
+resultados/graficos/v0.1.0_02_intervalos_entre_registros.png,gráfico PNG,0.1.0,53.4,TRUE
+resultados/graficos/v0.1.0_03_registros_por_dia.png,gráfico PNG,0.1.0,88.8,TRUE
+resultados/graficos/v0.1.0_04_huecos_temporales.png,gráfico PNG,0.1.0,81,TRUE
+resultados/graficos/v0.1.0_05_paralelo_diferencia_venta_menos_compra.png,gráfico PNG,0.1.0,123.6,TRUE
+resultados/graficos/v0.1.0_06_saltos_bruscos_paralelo.png,gráfico PNG,0.1.0,130.4,TRUE
+resultados/graficos/v0.1.0_07_histogramas.png,gráfico PNG,0.1.0,65.5,TRUE
+resultados/graficos/v0.1.0_08_diagramas_de_caja.png,gráfico PNG,0.1.0,52.9,TRUE
+resultados/graficos/v0.1.0_09_registro_en_cero.png,gráfico PNG,0.1.0,70.9,TRUE
+resultados/graficos/v0.1.0_10_oficial_cambio_de_regimen.png,gráfico PNG,0.1.0,89.7,TRUE
+resultados/graficos/v0.2.0_01_celdas_vacias_por_frecuencia.png,gráfico PNG,0.2.0,50.1,TRUE
+resultados/graficos/v0.2.0_02_diferencia_entre_metodos_de_agregacion.png,gráfico PNG,0.2.0,174.1,TRUE
+resultados/graficos/v0.2.0_03_ejemplo_dia_con_pico.png,gráfico PNG,0.2.0,73.7,TRUE
+resultados/graficos/v0.2.0_04_serie_diaria_procesada.png,gráfico PNG,0.2.0,129.8,TRUE
+resultados/graficos/v0.3.0_01_serie_historica.png,gráfico PNG,0.3.0,136.9,TRUE
+resultados/graficos/v0.3.0_02_brecha_paralelo_oficial.png,gráfico PNG,0.3.0,145,TRUE
+resultados/graficos/v0.3.0_03_compra_vs_venta.png,gráfico PNG,0.3.0,114,TRUE
+resultados/graficos/v0.3.0_04_cambios_porcentuales_diarios.png,gráfico PNG,0.3.0,98.3,TRUE
+resultados/graficos/v0.3.0_05_histograma_cambios_porcentuales.png,gráfico PNG,0.3.0,60.2,TRUE
+resultados/graficos/v0.3.0_06_promedios_diario_semanal_mensual.png,gráfico PNG,0.3.0,135.6,TRUE
+resultados/graficos/v0.3.0_07_histogramas_niveles.png,gráfico PNG,0.3.0,63.7,TRUE
+resultados/graficos/v0.3.0_08_boxplots_variables.png,gráfico PNG,0.3.0,68.8,TRUE
+resultados/graficos/v0.3.0_09_boxplots_por_trimestre.png,gráfico PNG,0.3.0,70.6,TRUE
+resultados/graficos/v0.3.0_10_matrices_de_correlacion.png,gráfico PNG,0.3.0,149.8,TRUE
+resultados/graficos/v0.3.0_11_correlacion_cruzada.png,gráfico PNG,0.3.0,71.4,TRUE
+resultados/graficos/v0.3.0_12_volatilidad_movil_y_episodios.png,gráfico PNG,0.3.0,136.4,TRUE
+resultados/graficos/v0.3.0_13_tendencia_medias_moviles.png,gráfico PNG,0.3.0,147.3,TRUE
+resultados/graficos/v0.3.0_14_cambio_por_dia_de_semana.png,gráfico PNG,0.3.0,56.3,TRUE
+resultados/graficos/v0.4.0_01_particion_cronologica.png,gráfico PNG,0.4.0,140.2,TRUE
+resultados/graficos/v0.4.0_02_nivel_vs_diferencia.png,gráfico PNG,0.4.0,154.2,TRUE
+resultados/graficos/v0.4.0_03_acf_pacf_nivel.png,gráfico PNG,0.4.0,104.9,TRUE
+resultados/graficos/v0.4.0_04_acf_pacf_diferencia.png,gráfico PNG,0.4.0,97.4,TRUE
+resultados/graficos/v0.4.0_05_acf_volatilidad.png,gráfico PNG,0.4.0,103.5,TRUE
+resultados/graficos/v0.4.0_06_descomposicion_stl_semanal.png,gráfico PNG,0.4.0,234.5,TRUE
+resultados/graficos/v0.4.0_07_efecto_dia_semana.png,gráfico PNG,0.4.0,63.5,TRUE
+resultados/graficos/v0.4.0_08_puntos_de_quiebre.png,gráfico PNG,0.4.0,125.6,TRUE
+resultados/graficos/v0.4.0_09_comparacion_particiones.png,gráfico PNG,0.4.0,75.5,TRUE
+resultados/graficos/v0.4.0_10_variabilidad_segun_nivel.png,gráfico PNG,0.4.0,69,TRUE
+resultados/graficos/v0.4.0_11_qq_cambios_diarios.png,gráfico PNG,0.4.0,87.8,TRUE
+resultados/graficos/v0.5.0_01_ajuste_dentro_de_muestra.png,gráfico PNG,0.5.0,150.4,TRUE
+resultados/graficos/v0.5.0_02_rejilla_arima_aicc.png,gráfico PNG,0.5.0,114.4,TRUE
+resultados/graficos/v0.5.0_03_candidatos_ets.png,gráfico PNG,0.5.0,75.5,TRUE
+resultados/graficos/v0.5.0_04_contraste_sarima.png,gráfico PNG,0.5.0,76.1,TRUE
+resultados/graficos/v0.5.0_05_residuos_en_el_tiempo.png,gráfico PNG,0.5.0,220.3,TRUE
+resultados/graficos/v0.5.0_06_acf_residuos_arima.png,gráfico PNG,0.5.0,94.3,TRUE
+resultados/graficos/v0.5.0_07_ajuste_rmse_todos_los_modelos.png,gráfico PNG,0.5.0,84.8,TRUE
+resultados/graficos/v0.6.0_01_rmse_por_horizonte.png,gráfico PNG,0.6.0,162.4,TRUE
+resultados/graficos/v0.6.0_02_rmse_relativo_al_naive.png,gráfico PNG,0.6.0,145.1,TRUE
+resultados/graficos/v0.6.0_03_cobertura_de_intervalos.png,gráfico PNG,0.6.0,134.1,TRUE
+resultados/graficos/v0.6.0_04_ancho_de_intervalos.png,gráfico PNG,0.6.0,174.7,TRUE
+resultados/graficos/v0.6.0_05_pronosticos_de_ejemplo.png,gráfico PNG,0.6.0,123.9,TRUE
+resultados/graficos/v0.6.0_06_errores_a_un_dia.png,gráfico PNG,0.6.0,135,TRUE
+resultados/graficos/v0.6.0_07_validacion_frente_a_prueba.png,gráfico PNG,0.6.0,78.7,TRUE
+resultados/graficos/v0.7.0_01_pronostico_modelo_principal.png,gráfico PNG,0.7.0,105.9,TRUE
+resultados/graficos/v0.7.0_02_principal_frente_a_alternativa.png,gráfico PNG,0.7.0,99.3,TRUE
+resultados/graficos/v0.7.0_03_nueve_modelos_horizontes_clave.png,gráfico PNG,0.7.0,118.4,TRUE
+resultados/graficos/v0.7.0_04_pronostico_en_contexto_serie_completa.png,gráfico PNG,0.7.0,125.1,TRUE
+resultados/graficos/v0.7.0_05_incertidumbre_ancho_y_cobertura.png,gráfico PNG,0.7.0,113,TRUE
+resultados/modelos/v0.5.0_modelos_entrenamiento.rds,modelos (RDS),0.5.0,69.4,TRUE
+resultados/pronosticos/v0.7.0_pronostico_alternativa.csv,tabla / datos CSV,0.7.0,2.7,TRUE
+resultados/pronosticos/v0.7.0_pronostico_principal.csv,tabla / datos CSV,0.7.0,2.3,TRUE
+resultados/pronosticos/v0.7.0_pronostico_todos_los_modelos.csv,tabla / datos CSV,0.7.0,25.4,TRUE
+resultados/tablas/v0.1.0_00_resumen_general.csv,tabla / datos CSV,0.1.0,0.3,TRUE
+resultados/tablas/v0.1.0_01_estructura_variables.csv,tabla / datos CSV,0.1.0,0.4,TRUE
+resultados/tablas/v0.1.0_02_duplicados_y_fechas.csv,tabla / datos CSV,0.1.0,0.3,TRUE
+resultados/tablas/v0.1.0_03_ceros_negativos_faltantes.csv,tabla / datos CSV,0.1.0,0.1,TRUE
+resultados/tablas/v0.1.0_03b_registros_con_cero.csv,tabla / datos CSV,0.1.0,0.1,TRUE
+resultados/tablas/v0.1.0_04_estadisticos_descriptivos.csv,tabla / datos CSV,0.1.0,0.7,TRUE
+resultados/tablas/v0.1.0_05_atipicos_locales.csv,tabla / datos CSV,0.1.0,14.4,TRUE
+resultados/tablas/v0.1.0_05b_atipicos_locales_por_mes.csv,tabla / datos CSV,0.1.0,0.2,TRUE
+resultados/tablas/v0.1.0_06_intervalos_resumen.csv,tabla / datos CSV,0.1.0,0.1,TRUE
+resultados/tablas/v0.1.0_06b_intervalos_categorias.csv,tabla / datos CSV,0.1.0,0.2,TRUE
+resultados/tablas/v0.1.0_06c_cadencia_por_mes.csv,tabla / datos CSV,0.1.0,0.7,TRUE
+resultados/tablas/v0.1.0_07_huecos_temporales.csv,tabla / datos CSV,0.1.0,21.6,TRUE
+resultados/tablas/v0.1.0_07b_registros_por_dia.csv,tabla / datos CSV,0.1.0,19.1,TRUE
+resultados/tablas/v0.1.0_07c_periodos_con_ritmo_anomalo.csv,tabla / datos CSV,0.1.0,0.2,TRUE
+resultados/tablas/v0.1.0_08_saltos_bruscos.csv,tabla / datos CSV,0.1.0,6.9,TRUE
+resultados/tablas/v0.1.0_08b_resumen_saltos.csv,tabla / datos CSV,0.1.0,0.8,TRUE
+resultados/tablas/v0.1.0_09_oficial_regimen.csv,tabla / datos CSV,0.1.0,0.4,TRUE
+resultados/tablas/v0.1.0_10_paralelo_orden_compra_venta_por_mes.csv,tabla / datos CSV,0.1.0,0.9,TRUE
+resultados/tablas/v0.1.0_10b_cambio_de_orden_compra_venta.csv,tabla / datos CSV,0.1.0,0.2,TRUE
+resultados/tablas/v0.1.0_10c_paralelo_divergencias_compra_venta.csv,tabla / datos CSV,0.1.0,8.9,TRUE
+resultados/tablas/v0.1.0_11_brecha_paralelo_oficial_por_mes.csv,tabla / datos CSV,0.1.0,0.8,TRUE
+resultados/tablas/v0.1.0_12_hallazgos_auditoria.csv,tabla / datos CSV,0.1.0,3.7,TRUE
+resultados/tablas/v0.1.0_13_paquetes_y_versiones.csv,tabla / datos CSV,0.1.0,0.3,TRUE
+resultados/tablas/v0.2.0_01_registro_de_modificaciones.csv,tabla / datos CSV,0.2.0,4.3,TRUE
+resultados/tablas/v0.2.0_02_comparacion_frecuencias.csv,tabla / datos CSV,0.2.0,0.6,TRUE
+resultados/tablas/v0.2.0_03_comparacion_agregaciones.csv,tabla / datos CSV,0.2.0,0.5,TRUE
+resultados/tablas/v0.2.0_04_resumen_serie_diaria.csv,tabla / datos CSV,0.2.0,0.4,TRUE
+resultados/tablas/v0.2.0_05_eventos_estructurales.csv,tabla / datos CSV,0.2.0,0.3,TRUE
+resultados/tablas/v0.2.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.2.0,0.1,TRUE
+resultados/tablas/v0.2.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.2.0,1.2,TRUE
+resultados/tablas/v0.3.0_01_hitos_y_tendencia.csv,tabla / datos CSV,0.3.0,1,TRUE
+resultados/tablas/v0.3.0_02_resumen_trimestral.csv,tabla / datos CSV,0.3.0,1,TRUE
+resultados/tablas/v0.3.0_03_promedios_mensuales.csv,tabla / datos CSV,0.3.0,1.7,TRUE
+resultados/tablas/v0.3.0_04_promedios_semanales.csv,tabla / datos CSV,0.3.0,5.1,TRUE
+resultados/tablas/v0.3.0_05_estadisticos_variaciones.csv,tabla / datos CSV,0.3.0,1.9,TRUE
+resultados/tablas/v0.3.0_06_mayores_cambios.csv,tabla / datos CSV,0.3.0,1.2,TRUE
+resultados/tablas/v0.3.0_07_diferencia_compra_venta.csv,tabla / datos CSV,0.3.0,0.5,TRUE
+resultados/tablas/v0.3.0_08_brecha_por_regimen.csv,tabla / datos CSV,0.3.0,0.7,TRUE
+resultados/tablas/v0.3.0_09_correlaciones.csv,tabla / datos CSV,0.3.0,5.6,TRUE
+resultados/tablas/v0.3.0_10_correlacion_cruzada.csv,tabla / datos CSV,0.3.0,0.4,TRUE
+resultados/tablas/v0.3.0_11_episodios_volatilidad.csv,tabla / datos CSV,0.3.0,0.7,TRUE
+resultados/tablas/v0.3.0_12_volatilidad_mensual.csv,tabla / datos CSV,0.3.0,1.1,TRUE
+resultados/tablas/v0.3.0_13_cambio_por_dia_de_semana.csv,tabla / datos CSV,0.3.0,0.4,TRUE
+resultados/tablas/v0.3.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.3.0,0.1,TRUE
+resultados/tablas/v0.3.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.3.0,1.7,TRUE
+resultados/tablas/v0.4.0_01_particiones.csv,tabla / datos CSV,0.4.0,0.4,TRUE
+resultados/tablas/v0.4.0_02_estacionariedad.csv,tabla / datos CSV,0.4.0,2.3,TRUE
+resultados/tablas/v0.4.0_02b_veredicto_estacionariedad.csv,tabla / datos CSV,0.4.0,0.4,TRUE
+resultados/tablas/v0.4.0_03_diferenciacion_sugerida.csv,tabla / datos CSV,0.4.0,0.1,TRUE
+resultados/tablas/v0.4.0_04_acf_pacf.csv,tabla / datos CSV,0.4.0,8.2,TRUE
+resultados/tablas/v0.4.0_05_ljung_box.csv,tabla / datos CSV,0.4.0,0.7,TRUE
+resultados/tablas/v0.4.0_06_fuerza_estacional_stl.csv,tabla / datos CSV,0.4.0,0.4,TRUE
+resultados/tablas/v0.4.0_07_efecto_dia_semana.csv,tabla / datos CSV,0.4.0,0.4,TRUE
+resultados/tablas/v0.4.0_07b_efecto_dia_semana_descriptivo.csv,tabla / datos CSV,0.4.0,0.3,TRUE
+resultados/tablas/v0.4.0_08_puntos_de_quiebre.csv,tabla / datos CSV,0.4.0,0.5,TRUE
+resultados/tablas/v0.4.0_09_variabilidad_por_nivel.csv,tabla / datos CSV,0.4.0,0.3,TRUE
+resultados/tablas/v0.4.0_10_normalidad_cambios.csv,tabla / datos CSV,0.4.0,0.3,TRUE
+resultados/tablas/v0.4.0_11_oficial_variable_estacionariedad.csv,tabla / datos CSV,0.4.0,1.3,TRUE
+resultados/tablas/v0.4.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.4.0,0.2,TRUE
+resultados/tablas/v0.4.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.4.0,1.8,TRUE
+resultados/tablas/v0.5.0_01_candidatos_ets.csv,tabla / datos CSV,0.5.0,0.7,TRUE
+resultados/tablas/v0.5.0_02_candidatos_arima.csv,tabla / datos CSV,0.5.0,6.3,TRUE
+resultados/tablas/v0.5.0_03_contraste_sarima.csv,tabla / datos CSV,0.5.0,0.4,TRUE
+resultados/tablas/v0.5.0_04_modelos_ajustados.csv,tabla / datos CSV,0.5.0,1.4,TRUE
+resultados/tablas/v0.5.0_05_parametros.csv,tabla / datos CSV,0.5.0,0.7,TRUE
+resultados/tablas/v0.5.0_06_ajuste_dentro_de_muestra.csv,tabla / datos CSV,0.5.0,1.4,TRUE
+resultados/tablas/v0.5.0_07_diagnostico_residuos.csv,tabla / datos CSV,0.5.0,3.8,TRUE
+resultados/tablas/v0.5.0_08_normalidad_residuos.csv,tabla / datos CSV,0.5.0,0.9,TRUE
+resultados/tablas/v0.5.0_09_prueba_de_humo_pronostico.csv,tabla / datos CSV,0.5.0,1.7,TRUE
+resultados/tablas/v0.5.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.5.0,0.1,TRUE
+resultados/tablas/v0.5.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.5.0,2.4,TRUE
+resultados/tablas/v0.6.0_01_esquema_evaluacion.csv,tabla / datos CSV,0.6.0,1.7,TRUE
+resultados/tablas/v0.6.0_02_metricas_validacion.csv,tabla / datos CSV,0.6.0,24.9,TRUE
+resultados/tablas/v0.6.0_03_diebold_mariano_validacion.csv,tabla / datos CSV,0.6.0,2.9,TRUE
+resultados/tablas/v0.6.0_04_cobertura_intervalos_validacion.csv,tabla / datos CSV,0.6.0,17.2,TRUE
+resultados/tablas/v0.6.0_05_seleccion_modelo_validacion.csv,tabla / datos CSV,0.6.0,0.5,TRUE
+resultados/tablas/v0.6.0_06_metricas_prueba.csv,tabla / datos CSV,0.6.0,25,TRUE
+resultados/tablas/v0.6.0_07_diebold_mariano_prueba.csv,tabla / datos CSV,0.6.0,3,TRUE
+resultados/tablas/v0.6.0_08_cobertura_intervalos_prueba.csv,tabla / datos CSV,0.6.0,17.8,TRUE
+resultados/tablas/v0.6.0_09_comparacion_validacion_prueba.csv,tabla / datos CSV,0.6.0,0.8,TRUE
+resultados/tablas/v0.6.0_10_pronosticos_evaluados.csv,tabla / datos CSV,0.6.0,776.3,TRUE
+resultados/tablas/v0.6.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.6.0,0.1,TRUE
+resultados/tablas/v0.6.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.6.0,2.7,TRUE
+resultados/tablas/v0.7.0_01_decision_modelo.csv,tabla / datos CSV,0.7.0,1,TRUE
+resultados/tablas/v0.7.0_02_especificacion_modelos_finales.csv,tabla / datos CSV,0.7.0,1.4,TRUE
+resultados/tablas/v0.7.0_03_resumen_horizontes_clave.csv,tabla / datos CSV,0.7.0,1,TRUE
+resultados/tablas/v0.7.0_04_ultimos_datos_observados.csv,tabla / datos CSV,0.7.0,0.4,TRUE
+resultados/tablas/v0.7.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.7.0,0.1,TRUE
+resultados/tablas/v0.7.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.7.0,2.9,TRUE
+resultados/tablas/v0.8.0_01_inventario_tablero.csv,tabla / datos CSV,0.8.0,0.8,TRUE
+resultados/tablas/v0.8.0_98_paquetes_y_versiones.csv,tabla / datos CSV,0.8.0,0.1,TRUE
+resultados/tablas/v0.8.0_99_pruebas_de_funcionamiento.csv,tabla / datos CSV,0.8.0,2.7,TRUE
+scripts/funciones/funciones_informes.R,script R,,3.5,TRUE
+scripts/versiones/v0.1.0_auditoria.R,script R,0.1.0,45.8,TRUE
+scripts/versiones/v0.2.0_limpieza.R,script R,0.2.0,37.3,TRUE
+scripts/versiones/v0.3.0_exploracion.R,script R,0.3.0,42.8,TRUE
+scripts/versiones/v0.4.0_analisis_temporal.R,script R,0.4.0,40.9,TRUE
+scripts/versiones/v0.5.0_modelado.R,script R,0.5.0,48.9,TRUE
+scripts/versiones/v0.6.0_evaluacion.R,script R,0.6.0,44.9,TRUE
+scripts/versiones/v0.7.0_pronostico.R,script R,0.7.0,37.7,TRUE
+scripts/versiones/v0.8.0_dashboard.R,script R,0.8.0,52.5,TRUE
+scripts/versiones/v1.0.0_proyecto_final.R,script R,1.0.0,23.2,TRUE

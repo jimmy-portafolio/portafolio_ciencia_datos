@@ -1,0 +1,8 @@
+criterio,n_filas,pct_filas
+univariado,364,7.2
+Mahalanobis,252,5
+GMM,252,5
+LOF,250,5
+contextual,37,0.7
+coherencia,354,7
+colectiva,249,4.9

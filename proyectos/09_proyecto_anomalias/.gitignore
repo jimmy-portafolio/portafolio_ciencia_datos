@@ -1,0 +1,11 @@
+# Archivos que no se suben a GitHub
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+__pycache__/
+*.pyc
+*.zip
+base_pandoc.docx
+.DS_Store
+Rplots.pdf

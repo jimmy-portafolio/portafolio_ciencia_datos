@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Renviron
+data/*.sqlite*
+data/*.rds
+data/*.lock
+data/*.log
+data/respaldos/*.sqlite

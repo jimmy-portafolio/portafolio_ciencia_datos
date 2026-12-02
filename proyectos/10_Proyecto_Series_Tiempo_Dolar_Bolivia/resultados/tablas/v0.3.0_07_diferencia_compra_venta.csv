@@ -1,0 +1,7 @@
+mercado,agrupado_por,grupo,n_dias,media,mediana,desv_estandar,minimo,maximo
+paralelo (venta - compra),periodo_orden_paralelo,antes_del_cambio,646,-0.0492,-0.05,0.0505,-0.34,1.07
+paralelo (venta - compra),periodo_orden_paralelo,despues_del_cambio,211,0.0547,0.05,0.0169,0.03,0.15
+paralelo (venta - compra),periodo_orden_paralelo,mixto,1,-0.02,-0.02,,-0.02,-0.02
+oficial (venta - compra),regimen_oficial,fijo,705,0.1,0.1,0,0.1,0.1
+oficial (venta - compra),regimen_oficial,mixto,1,0,0,,0,0
+oficial (venta - compra),regimen_oficial,variable,152,0,0,0,0,0

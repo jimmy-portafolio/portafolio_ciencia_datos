@@ -1,0 +1,6 @@
+metodo,version_origen,diferencia_maxima,spearman
+mv,v04,4.99e-6,1
+gmm,v05,4.99e-6,1
+lof,v06,4.99e-6,1
+ctx,v07,4.99e-6,1
+col,v07,4.9099999999999996e-06,1

@@ -1,0 +1,280 @@
+alcance,modelo,etiqueta,h,n,cobertura,cobertura_nominal,ancho_medio_bs,puntaje_intervalo_medio
+por horizonte,naive,Naive,1,129,0.9457,0.95,0.6502,0.9599
+por horizonte,naive,Naive,2,128,0.9141,0.95,0.9196,1.6304
+por horizonte,naive,Naive,3,127,0.9291,0.95,1.1264,2.0735
+por horizonte,naive,Naive,4,126,0.9127,0.95,1.3008,2.1064
+por horizonte,naive,Naive,5,125,0.936,0.95,1.4545,2.2461
+por horizonte,naive,Naive,6,124,0.9355,0.95,1.5936,2.4602
+por horizonte,naive,Naive,7,123,0.9431,0.95,1.7214,2.7674
+por horizonte,naive,Naive,8,122,0.9426,0.95,1.8405,2.8474
+por horizonte,naive,Naive,9,121,0.9421,0.95,1.9523,2.7567
+por horizonte,naive,Naive,10,120,0.9417,0.95,2.0582,2.7029
+por horizonte,naive,Naive,11,119,0.9496,0.95,2.1588,2.7857
+por horizonte,naive,Naive,12,118,0.9661,0.95,2.2551,2.7685
+por horizonte,naive,Naive,13,117,0.9658,0.95,2.3474,2.7558
+por horizonte,naive,Naive,14,116,0.9655,0.95,2.4362,2.7456
+por horizonte,naive,Naive,15,115,0.9739,0.95,2.5219,2.6669
+por horizonte,naive,Naive,16,114,0.9825,0.95,2.6049,2.6297
+por horizonte,naive,Naive,17,113,1,0.95,2.6852,2.6852
+por horizonte,naive,Naive,18,112,1,0.95,2.7633,2.7633
+por horizonte,naive,Naive,19,111,1,0.95,2.8392,2.8392
+por horizonte,naive,Naive,20,110,1,0.95,2.9132,2.9132
+por horizonte,naive,Naive,21,109,1,0.95,2.9853,2.9853
+por horizonte,naive,Naive,22,108,1,0.95,3.0558,3.0558
+por horizonte,naive,Naive,23,107,1,0.95,3.1246,3.1246
+por horizonte,naive,Naive,24,106,1,0.95,3.192,3.192
+por horizonte,naive,Naive,25,105,1,0.95,3.258,3.258
+por horizonte,naive,Naive,26,104,1,0.95,3.3227,3.3227
+por horizonte,naive,Naive,27,103,1,0.95,3.3861,3.3861
+por horizonte,naive,Naive,28,102,1,0.95,3.4484,3.4484
+por horizonte,naive,Naive,29,101,1,0.95,3.5095,3.5095
+por horizonte,naive,Naive,30,100,1,0.95,3.5696,3.5696
+por horizonte,naive_estacional,Naive estacional (7),1,129,0.9612,0.95,2.0935,2.7399
+por horizonte,naive_estacional,Naive estacional (7),2,128,0.9609,0.95,2.0938,2.7503
+por horizonte,naive_estacional,Naive estacional (7),3,127,0.9606,0.95,2.0941,2.7572
+por horizonte,naive_estacional,Naive estacional (7),4,126,0.9603,0.95,2.0944,2.7633
+por horizonte,naive_estacional,Naive estacional (7),5,125,0.96,0.95,2.0947,2.7696
+por horizonte,naive_estacional,Naive estacional (7),6,124,0.9597,0.95,2.095,2.7757
+por horizonte,naive_estacional,Naive estacional (7),7,123,0.9593,0.95,2.0953,2.7821
+por horizonte,naive_estacional,Naive estacional (7),8,122,0.9836,0.95,2.9636,3.0409
+por horizonte,naive_estacional,Naive estacional (7),9,121,0.9835,0.95,2.964,3.0416
+por horizonte,naive_estacional,Naive estacional (7),10,120,0.9833,0.95,2.9644,3.0425
+por horizonte,naive_estacional,Naive estacional (7),11,119,0.9832,0.95,2.9648,3.0434
+por horizonte,naive_estacional,Naive estacional (7),12,118,0.9831,0.95,2.9651,3.0443
+por horizonte,naive_estacional,Naive estacional (7),13,117,0.9829,0.95,2.9655,3.0451
+por horizonte,naive_estacional,Naive estacional (7),14,116,0.9828,0.95,2.9659,3.0458
+por horizonte,naive_estacional,Naive estacional (7),15,115,1,0.95,3.6328,3.6328
+por horizonte,naive_estacional,Naive estacional (7),16,114,1,0.95,3.6333,3.6333
+por horizonte,naive_estacional,Naive estacional (7),17,113,1,0.95,3.6337,3.6337
+por horizonte,naive_estacional,Naive estacional (7),18,112,1,0.95,3.6341,3.6341
+por horizonte,naive_estacional,Naive estacional (7),19,111,1,0.95,3.6344,3.6344
+por horizonte,naive_estacional,Naive estacional (7),20,110,1,0.95,3.6348,3.6348
+por horizonte,naive_estacional,Naive estacional (7),21,109,1,0.95,3.6352,3.6352
+por horizonte,naive_estacional,Naive estacional (7),22,108,1,0.95,4.1979,4.1979
+por horizonte,naive_estacional,Naive estacional (7),23,107,1,0.95,4.1983,4.1983
+por horizonte,naive_estacional,Naive estacional (7),24,106,1,0.95,4.1987,4.1987
+por horizonte,naive_estacional,Naive estacional (7),25,105,1,0.95,4.199,4.199
+por horizonte,naive_estacional,Naive estacional (7),26,104,1,0.95,4.1993,4.1993
+por horizonte,naive_estacional,Naive estacional (7),27,103,1,0.95,4.1996,4.1996
+por horizonte,naive_estacional,Naive estacional (7),28,102,1,0.95,4.1999,4.1999
+por horizonte,naive_estacional,Naive estacional (7),29,101,1,0.95,4.696,4.696
+por horizonte,naive_estacional,Naive estacional (7),30,100,1,0.95,4.6963,4.6963
+por horizonte,media_movil_7,Media móvil 7 d,1,129,0.9535,0.95,1.4423,1.6416
+por horizonte,media_movil_7,Media móvil 7 d,2,128,0.9531,0.95,1.7274,1.8936
+por horizonte,media_movil_7,Media móvil 7 d,3,127,0.9685,0.95,1.9407,2.1016
+por horizonte,media_movil_7,Media móvil 7 d,4,126,0.9762,0.95,2.1405,2.289
+por horizonte,media_movil_7,Media móvil 7 d,5,125,0.984,0.95,2.3342,2.501
+por horizonte,media_movil_7,Media móvil 7 d,6,124,0.9839,0.95,2.4769,2.6711
+por horizonte,media_movil_7,Media móvil 7 d,7,123,0.9837,0.95,2.7019,2.8953
+por horizonte,media_movil_7,Media móvil 7 d,8,122,0.9836,0.95,2.7903,2.9733
+por horizonte,media_movil_7,Media móvil 7 d,9,121,0.9835,0.95,2.8595,2.9851
+por horizonte,media_movil_7,Media móvil 7 d,10,120,0.9833,0.95,2.9847,3.0245
+por horizonte,media_movil_7,Media móvil 7 d,11,119,1,0.95,3.0887,3.0887
+por horizonte,media_movil_7,Media móvil 7 d,12,118,1,0.95,3.194,3.194
+por horizonte,media_movil_7,Media móvil 7 d,13,117,1,0.95,3.3121,3.3121
+por horizonte,media_movil_7,Media móvil 7 d,14,116,1,0.95,3.3911,3.3911
+por horizonte,media_movil_7,Media móvil 7 d,15,115,1,0.95,3.5214,3.5214
+por horizonte,media_movil_7,Media móvil 7 d,16,114,1,0.95,3.6378,3.6378
+por horizonte,media_movil_7,Media móvil 7 d,17,113,1,0.95,3.7333,3.7333
+por horizonte,media_movil_7,Media móvil 7 d,18,112,1,0.95,3.8212,3.8212
+por horizonte,media_movil_7,Media móvil 7 d,19,111,1,0.95,3.8638,3.8638
+por horizonte,media_movil_7,Media móvil 7 d,20,110,1,0.95,3.9042,3.9042
+por horizonte,media_movil_7,Media móvil 7 d,21,109,1,0.95,3.9668,3.9668
+por horizonte,media_movil_7,Media móvil 7 d,22,108,1,0.95,4.028,4.028
+por horizonte,media_movil_7,Media móvil 7 d,23,107,1,0.95,4.1607,4.1607
+por horizonte,media_movil_7,Media móvil 7 d,24,106,1,0.95,4.2472,4.2472
+por horizonte,media_movil_7,Media móvil 7 d,25,105,1,0.95,4.4014,4.4014
+por horizonte,media_movil_7,Media móvil 7 d,26,104,1,0.95,4.5499,4.5499
+por horizonte,media_movil_7,Media móvil 7 d,27,103,1,0.95,4.7031,4.7031
+por horizonte,media_movil_7,Media móvil 7 d,28,102,1,0.95,4.7815,4.7815
+por horizonte,media_movil_7,Media móvil 7 d,29,101,1,0.95,4.9204,4.9204
+por horizonte,media_movil_7,Media móvil 7 d,30,100,1,0.95,5.0198,5.0198
+por horizonte,media_movil_30,Media móvil 30 d,1,129,0.9922,0.95,2.6471,2.6493
+por horizonte,media_movil_30,Media móvil 30 d,2,128,1,0.95,2.7833,2.7833
+por horizonte,media_movil_30,Media móvil 30 d,3,127,1,0.95,2.9158,2.9158
+por horizonte,media_movil_30,Media móvil 30 d,4,126,1,0.95,3.0457,3.0457
+por horizonte,media_movil_30,Media móvil 30 d,5,125,1,0.95,3.18,3.18
+por horizonte,media_movil_30,Media móvil 30 d,6,124,1,0.95,3.3181,3.3181
+por horizonte,media_movil_30,Media móvil 30 d,7,123,1,0.95,3.4794,3.4794
+por horizonte,media_movil_30,Media móvil 30 d,8,122,1,0.95,3.6398,3.6398
+por horizonte,media_movil_30,Media móvil 30 d,9,121,1,0.95,3.7879,3.7879
+por horizonte,media_movil_30,Media móvil 30 d,10,120,1,0.95,3.9072,3.9072
+por horizonte,media_movil_30,Media móvil 30 d,11,119,1,0.95,4.021,4.021
+por horizonte,media_movil_30,Media móvil 30 d,12,118,1,0.95,4.131,4.131
+por horizonte,media_movil_30,Media móvil 30 d,13,117,1,0.95,4.2289,4.2289
+por horizonte,media_movil_30,Media móvil 30 d,14,116,1,0.95,4.3135,4.3135
+por horizonte,media_movil_30,Media móvil 30 d,15,115,1,0.95,4.3776,4.3776
+por horizonte,media_movil_30,Media móvil 30 d,16,114,1,0.95,4.4571,4.4571
+por horizonte,media_movil_30,Media móvil 30 d,17,113,1,0.95,4.5472,4.5472
+por horizonte,media_movil_30,Media móvil 30 d,18,112,1,0.95,4.6445,4.6445
+por horizonte,media_movil_30,Media móvil 30 d,19,111,1,0.95,4.7299,4.7299
+por horizonte,media_movil_30,Media móvil 30 d,20,110,1,0.95,4.7983,4.7983
+por horizonte,media_movil_30,Media móvil 30 d,21,109,1,0.95,4.8816,4.8816
+por horizonte,media_movil_30,Media móvil 30 d,22,108,1,0.95,4.9667,4.9667
+por horizonte,media_movil_30,Media móvil 30 d,23,107,1,0.95,5.0637,5.0637
+por horizonte,media_movil_30,Media móvil 30 d,24,106,1,0.95,5.1632,5.1632
+por horizonte,media_movil_30,Media móvil 30 d,25,105,1,0.95,5.3018,5.3018
+por horizonte,media_movil_30,Media móvil 30 d,26,104,1,0.95,5.399,5.399
+por horizonte,media_movil_30,Media móvil 30 d,27,103,1,0.95,5.505,5.505
+por horizonte,media_movil_30,Media móvil 30 d,28,102,1,0.95,5.6407,5.6407
+por horizonte,media_movil_30,Media móvil 30 d,29,101,1,0.95,5.7605,5.7605
+por horizonte,media_movil_30,Media móvil 30 d,30,100,1,0.95,5.8729,5.8729
+por horizonte,ets,ETS,1,129,0.9457,0.95,0.6354,0.9885
+por horizonte,ets,ETS,2,128,0.9141,0.95,0.9121,1.7165
+por horizonte,ets,ETS,3,127,0.9213,0.95,1.1329,2.1654
+por horizonte,ets,ETS,4,126,0.9127,0.95,1.3255,2.2482
+por horizonte,ets,ETS,5,125,0.944,0.95,1.5004,2.3937
+por horizonte,ets,ETS,6,124,0.9355,0.95,1.6627,2.6054
+por horizonte,ets,ETS,7,123,0.935,0.95,1.8157,3.0048
+por horizonte,ets,ETS,8,122,0.9344,0.95,1.9611,3.1183
+por horizonte,ets,ETS,9,121,0.9421,0.95,2.1003,3.0463
+por horizonte,ets,ETS,10,120,0.95,0.95,2.2342,2.9705
+por horizonte,ets,ETS,11,119,0.958,0.95,2.3636,3.1011
+por horizonte,ets,ETS,12,118,0.9661,0.95,2.4888,3.1468
+por horizonte,ets,ETS,13,117,0.9658,0.95,2.6104,3.1672
+por horizonte,ets,ETS,14,116,0.9655,0.95,2.7286,3.1837
+por horizonte,ets,ETS,15,115,0.9739,0.95,2.8437,3.1135
+por horizonte,ets,ETS,16,114,0.9825,0.95,2.9562,3.1323
+por horizonte,ets,ETS,17,113,0.9823,0.95,3.0658,3.2069
+por horizonte,ets,ETS,18,112,0.9821,0.95,3.1729,3.2947
+por horizonte,ets,ETS,19,111,0.991,0.95,3.2777,3.3641
+por horizonte,ets,ETS,20,110,0.9909,0.95,3.3803,3.4368
+por horizonte,ets,ETS,21,109,0.9908,0.95,3.4807,3.4996
+por horizonte,ets,ETS,22,108,0.9907,0.95,3.5791,3.5847
+por horizonte,ets,ETS,23,107,1,0.95,3.6755,3.6755
+por horizonte,ets,ETS,24,106,1,0.95,3.7701,3.7701
+por horizonte,ets,ETS,25,105,1,0.95,3.863,3.863
+por horizonte,ets,ETS,26,104,1,0.95,3.9544,3.9544
+por horizonte,ets,ETS,27,103,1,0.95,4.0442,4.0442
+por horizonte,ets,ETS,28,102,1,0.95,4.1323,4.1323
+por horizonte,ets,ETS,29,101,1,0.95,4.2183,4.2183
+por horizonte,ets,ETS,30,100,1,0.95,4.3028,4.3028
+por horizonte,ets_log,ETS (log),1,129,0.938,0.95,0.6249,0.9833
+por horizonte,ets_log,ETS (log),2,128,0.9141,0.95,0.9063,1.7222
+por horizonte,ets_log,ETS (log),3,127,0.937,0.95,1.1354,2.1759
+por horizonte,ets_log,ETS (log),4,126,0.9127,0.95,1.3381,2.2512
+por horizonte,ets_log,ETS (log),5,125,0.936,0.95,1.5238,2.395
+por horizonte,ets_log,ETS (log),6,124,0.9274,0.95,1.6972,2.6189
+por horizonte,ets_log,ETS (log),7,123,0.935,0.95,1.861,3.0468
+por horizonte,ets_log,ETS (log),8,122,0.9344,0.95,2.017,3.1725
+por horizonte,ets_log,ETS (log),9,121,0.9421,0.95,2.1662,3.0734
+por horizonte,ets_log,ETS (log),10,120,0.9583,0.95,2.3095,3.0289
+por horizonte,ets_log,ETS (log),11,119,0.9664,0.95,2.4476,3.137
+por horizonte,ets_log,ETS (log),12,118,0.9661,0.95,2.5809,3.2138
+por horizonte,ets_log,ETS (log),13,117,0.9658,0.95,2.71,3.2392
+por horizonte,ets_log,ETS (log),14,116,0.9655,0.95,2.8349,3.2575
+por horizonte,ets_log,ETS (log),15,115,0.9652,0.95,2.9562,3.1748
+por horizonte,ets_log,ETS (log),16,114,0.9825,0.95,3.0742,3.1763
+por horizonte,ets_log,ETS (log),17,113,0.9912,0.95,3.1888,3.259
+por horizonte,ets_log,ETS (log),18,112,0.9911,0.95,3.3003,3.3589
+por horizonte,ets_log,ETS (log),19,111,0.991,0.95,3.409,3.4523
+por horizonte,ets_log,ETS (log),20,110,0.9909,0.95,3.5151,3.5239
+por horizonte,ets_log,ETS (log),21,109,1,0.95,3.6185,3.6185
+por horizonte,ets_log,ETS (log),22,108,1,0.95,3.7195,3.7195
+por horizonte,ets_log,ETS (log),23,107,1,0.95,3.8181,3.8181
+por horizonte,ets_log,ETS (log),24,106,1,0.95,3.9147,3.9147
+por horizonte,ets_log,ETS (log),25,105,1,0.95,4.0092,4.0092
+por horizonte,ets_log,ETS (log),26,104,1,0.95,4.1019,4.1019
+por horizonte,ets_log,ETS (log),27,103,1,0.95,4.193,4.193
+por horizonte,ets_log,ETS (log),28,102,1,0.95,4.282,4.282
+por horizonte,ets_log,ETS (log),29,101,1,0.95,4.3686,4.3686
+por horizonte,ets_log,ETS (log),30,100,1,0.95,4.4535,4.4535
+por horizonte,arima,ARIMA,1,129,0.9457,0.95,0.6077,0.796
+por horizonte,arima,ARIMA,2,128,0.9531,0.95,1.0338,1.5336
+por horizonte,arima,ARIMA,3,127,0.9449,0.95,1.3039,2.0218
+por horizonte,arima,ARIMA,4,126,0.9603,0.95,1.527,2.073
+por horizonte,arima,ARIMA,5,125,0.96,0.95,1.7214,2.1978
+por horizonte,arima,ARIMA,6,124,0.9677,0.95,1.896,2.4174
+por horizonte,arima,ARIMA,7,123,0.9593,0.95,2.0558,2.7395
+por horizonte,arima,ARIMA,8,122,0.9508,0.95,2.204,2.8535
+por horizonte,arima,ARIMA,9,121,0.9752,0.95,2.3429,2.8742
+por horizonte,arima,ARIMA,10,120,0.975,0.95,2.474,2.8317
+por horizonte,arima,ARIMA,11,119,0.9748,0.95,2.5985,2.9095
+por horizonte,arima,ARIMA,12,118,0.9746,0.95,2.7173,3.0056
+por horizonte,arima,ARIMA,13,117,0.9744,0.95,2.8311,3.0222
+por horizonte,arima,ARIMA,14,116,0.9828,0.95,2.9406,3.0449
+por horizonte,arima,ARIMA,15,115,0.9913,0.95,3.0461,3.0505
+por horizonte,arima,ARIMA,16,114,1,0.95,3.148,3.148
+por horizonte,arima,ARIMA,17,113,1,0.95,3.2468,3.2468
+por horizonte,arima,ARIMA,18,112,1,0.95,3.3426,3.3426
+por horizonte,arima,ARIMA,19,111,1,0.95,3.4358,3.4358
+por horizonte,arima,ARIMA,20,110,1,0.95,3.5265,3.5265
+por horizonte,arima,ARIMA,21,109,1,0.95,3.6149,3.6149
+por horizonte,arima,ARIMA,22,108,1,0.95,3.7012,3.7012
+por horizonte,arima,ARIMA,23,107,1,0.95,3.7856,3.7856
+por horizonte,arima,ARIMA,24,106,1,0.95,3.8681,3.8681
+por horizonte,arima,ARIMA,25,105,1,0.95,3.9489,3.9489
+por horizonte,arima,ARIMA,26,104,1,0.95,4.028,4.028
+por horizonte,arima,ARIMA,27,103,1,0.95,4.1057,4.1057
+por horizonte,arima,ARIMA,28,102,1,0.95,4.1819,4.1819
+por horizonte,arima,ARIMA,29,101,1,0.95,4.2567,4.2567
+por horizonte,arima,ARIMA,30,100,1,0.95,4.3303,4.3303
+por horizonte,arima_log,ARIMA (log),1,129,0.938,0.95,0.5926,0.8416
+por horizonte,arima_log,ARIMA (log),2,128,0.9531,0.95,1.0079,1.5836
+por horizonte,arima_log,ARIMA (log),3,127,0.9449,0.95,1.2964,2.0988
+por horizonte,arima_log,ARIMA (log),4,126,0.9444,0.95,1.5316,2.1616
+por horizonte,arima_log,ARIMA (log),5,125,0.96,0.95,1.7353,2.2735
+por horizonte,arima_log,ARIMA (log),6,124,0.9758,0.95,1.9175,2.4828
+por horizonte,arima_log,ARIMA (log),7,123,0.9512,0.95,2.084,2.8064
+por horizonte,arima_log,ARIMA (log),8,122,0.9508,0.95,2.2382,2.9271
+por horizonte,arima_log,ARIMA (log),9,121,0.9752,0.95,2.3825,2.9384
+por horizonte,arima_log,ARIMA (log),10,120,0.975,0.95,2.5186,2.9033
+por horizonte,arima_log,ARIMA (log),11,119,0.9748,0.95,2.6479,2.9886
+por horizonte,arima_log,ARIMA (log),12,118,0.9746,0.95,2.7711,3.0899
+por horizonte,arima_log,ARIMA (log),13,117,0.9744,0.95,2.8893,3.1179
+por horizonte,arima_log,ARIMA (log),14,116,0.9741,0.95,3.0027,3.1517
+por horizonte,arima_log,ARIMA (log),15,115,0.9826,0.95,3.112,3.1559
+por horizonte,arima_log,ARIMA (log),16,114,0.9912,0.95,3.2178,3.2215
+por horizonte,arima_log,ARIMA (log),17,113,1,0.95,3.3202,3.3202
+por horizonte,arima_log,ARIMA (log),18,112,1,0.95,3.4195,3.4195
+por horizonte,arima_log,ARIMA (log),19,111,1,0.95,3.5159,3.5159
+por horizonte,arima_log,ARIMA (log),20,110,1,0.95,3.6099,3.6099
+por horizonte,arima_log,ARIMA (log),21,109,1,0.95,3.7013,3.7013
+por horizonte,arima_log,ARIMA (log),22,108,1,0.95,3.7907,3.7907
+por horizonte,arima_log,ARIMA (log),23,107,1,0.95,3.8777,3.8777
+por horizonte,arima_log,ARIMA (log),24,106,1,0.95,3.963,3.963
+por horizonte,arima_log,ARIMA (log),25,105,1,0.95,4.0464,4.0464
+por horizonte,arima_log,ARIMA (log),26,104,1,0.95,4.1283,4.1283
+por horizonte,arima_log,ARIMA (log),27,103,1,0.95,4.2087,4.2087
+por horizonte,arima_log,ARIMA (log),28,102,1,0.95,4.2875,4.2875
+por horizonte,arima_log,ARIMA (log),29,101,1,0.95,4.3643,4.3643
+por horizonte,arima_log,ARIMA (log),30,100,1,0.95,4.4396,4.4396
+por horizonte,sarima,SARIMA,1,129,0.9457,0.95,0.6081,0.7959
+por horizonte,sarima,SARIMA,2,128,0.9531,0.95,1.0345,1.5334
+por horizonte,sarima,SARIMA,3,127,0.9449,0.95,1.3048,2.0214
+por horizonte,sarima,SARIMA,4,126,0.9603,0.95,1.528,2.0729
+por horizonte,sarima,SARIMA,5,125,0.96,0.95,1.7225,2.1976
+por horizonte,sarima,SARIMA,6,124,0.9677,0.95,1.8972,2.4171
+por horizonte,sarima,SARIMA,7,123,0.9593,0.95,2.0571,2.7388
+por horizonte,sarima,SARIMA,8,122,0.9508,0.95,2.2052,2.852
+por horizonte,sarima,SARIMA,9,121,0.9752,0.95,2.3439,2.8739
+por horizonte,sarima,SARIMA,10,120,0.975,0.95,2.4749,2.8313
+por horizonte,sarima,SARIMA,11,119,0.9748,0.95,2.5993,2.909
+por horizonte,sarima,SARIMA,12,118,0.9746,0.95,2.718,3.0051
+por horizonte,sarima,SARIMA,13,117,0.9744,0.95,2.8317,3.0217
+por horizonte,sarima,SARIMA,14,116,0.9828,0.95,2.941,3.0449
+por horizonte,sarima,SARIMA,15,115,0.9913,0.95,3.0464,3.0507
+por horizonte,sarima,SARIMA,16,114,1,0.95,3.1483,3.1483
+por horizonte,sarima,SARIMA,17,113,1,0.95,3.247,3.247
+por horizonte,sarima,SARIMA,18,112,1,0.95,3.3428,3.3428
+por horizonte,sarima,SARIMA,19,111,1,0.95,3.4359,3.4359
+por horizonte,sarima,SARIMA,20,110,1,0.95,3.5265,3.5265
+por horizonte,sarima,SARIMA,21,109,1,0.95,3.6149,3.6149
+por horizonte,sarima,SARIMA,22,108,1,0.95,3.7012,3.7012
+por horizonte,sarima,SARIMA,23,107,1,0.95,3.7855,3.7855
+por horizonte,sarima,SARIMA,24,106,1,0.95,3.868,3.868
+por horizonte,sarima,SARIMA,25,105,1,0.95,3.9487,3.9487
+por horizonte,sarima,SARIMA,26,104,1,0.95,4.0278,4.0278
+por horizonte,sarima,SARIMA,27,103,1,0.95,4.1054,4.1054
+por horizonte,sarima,SARIMA,28,102,1,0.95,4.1816,4.1816
+por horizonte,sarima,SARIMA,29,101,1,0.95,4.2564,4.2564
+por horizonte,sarima,SARIMA,30,100,1,0.95,4.3299,4.3299
+todos los horizontes,naive,Naive,,3435,0.9694,0.95,2.3729,2.7291
+todos los horizontes,naive_estacional,Naive estacional (7),,3435,0.9857,0.95,3.2594,3.45
+todos los horizontes,media_movil_7,Media móvil 7 d,,3435,0.991,0.95,3.3833,3.4407
+todos los horizontes,media_movil_30,Media móvil 30 d,,3435,0.9997,0.95,4.2814,4.2815
+todos los horizontes,ets,ETS,,3435,0.9671,0.95,2.6948,3.1307
+todos los horizontes,ets_log,ETS (log),,3435,0.9683,0.95,2.7872,3.2031
+todos los horizontes,arima,ARIMA,,3435,0.9817,0.95,2.8524,3.0704
+todos los horizontes,arima_log,ARIMA (log),,3435,0.9799,0.95,2.9095,3.1535
+todos los horizontes,sarima,SARIMA,,3435,0.9817,0.95,2.8528,3.0702

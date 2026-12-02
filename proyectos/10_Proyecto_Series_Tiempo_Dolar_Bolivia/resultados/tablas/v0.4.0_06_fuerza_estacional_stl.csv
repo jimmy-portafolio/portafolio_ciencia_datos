@@ -1,0 +1,5 @@
+serie,muestra,periodo_dias,fuerza_tendencia,fuerza_estacional,lectura_estacional
+nivel,entrenamiento (n = 601),7,0.9917,0.0154,Estacionalidad prácticamente nula
+primera diferencia,entrenamiento (n = 601),7,,0.0207,Estacionalidad prácticamente nula
+nivel,entrenamiento (n = 601),30,0.9573,0.013,Estacionalidad prácticamente nula
+primera diferencia,entrenamiento (n = 601),30,,0,Estacionalidad prácticamente nula

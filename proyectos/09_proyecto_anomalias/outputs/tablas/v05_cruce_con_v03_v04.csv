@@ -1,0 +1,6 @@
+grupo,n_filas,pct_de_marcadas_gmm
+"Marcadas por GMM (E1, 5 % de menor densidad)",252,100
+  ... y atípicas univariadas (v03),92,36.5
+  ... y marcadas por Mahalanobis (v04),119,47.2
+  ... marcadas solo por GMM (ni v03 ni v04),123,48.8
+Marcadas por v03 o v04 que GMM no marca,339,NA

@@ -1,0 +1,33 @@
+modelo,etiqueta,h,n,ECM_modelo,ECM_naive,estadistico_dm,p_valor,mejor_que_naive,resultado
+naive_estacional,Naive estacional (7),1,128,0.031,0.0035,-4.5382,0,FALSE,Peor que el Naive (significativo)
+naive_estacional,Naive estacional (7),7,122,0.0321,0.0321,,,FALSE,Idéntico al Naive (mismo pronóstico)
+naive_estacional,Naive estacional (7),14,115,0.0875,0.0875,,,FALSE,Idéntico al Naive (mismo pronóstico)
+naive_estacional,Naive estacional (7),30,99,0.2071,0.1865,-0.9599,0.3395,FALSE,Sin diferencia significativa
+media_movil_7,Media móvil 7 d,1,128,0.0121,0.0035,-3.3169,0.0012,FALSE,Peor que el Naive (significativo)
+media_movil_7,Media móvil 7 d,7,122,0.0505,0.0321,-1.5313,0.1283,FALSE,Sin diferencia significativa
+media_movil_7,Media móvil 7 d,14,115,0.0997,0.0875,-1.2312,0.2208,FALSE,Sin diferencia significativa
+media_movil_7,Media móvil 7 d,30,99,0.196,0.1865,-0.8865,0.3775,FALSE,Sin diferencia significativa
+media_movil_30,Media móvil 30 d,1,128,0.0628,0.0035,-6.2331,0,FALSE,Peor que el Naive (significativo)
+media_movil_30,Media móvil 30 d,7,122,0.0995,0.0321,-2.069,0.0407,FALSE,Peor que el Naive (significativo)
+media_movil_30,Media móvil 30 d,14,115,0.1383,0.0875,-1.2689,0.207,FALSE,Sin diferencia significativa
+media_movil_30,Media móvil 30 d,30,99,0.23,0.1865,-0.9584,0.3402,FALSE,Sin diferencia significativa
+ets,ETS,1,128,0.0034,0.0035,0.7166,0.4749,TRUE,Sin diferencia significativa
+ets,ETS,7,122,0.0295,0.0321,1.3837,0.169,TRUE,Sin diferencia significativa
+ets,ETS,14,115,0.0846,0.0875,1.0287,0.3058,TRUE,Sin diferencia significativa
+ets,ETS,30,99,0.1855,0.1865,0.1971,0.8442,TRUE,Sin diferencia significativa
+ets_log,ETS (log),1,128,0.0034,0.0035,0.3884,0.6984,TRUE,Sin diferencia significativa
+ets_log,ETS (log),7,122,0.0293,0.0321,1.1525,0.2514,TRUE,Sin diferencia significativa
+ets_log,ETS (log),14,115,0.0848,0.0875,1.0074,0.3159,TRUE,Sin diferencia significativa
+ets_log,ETS (log),30,99,0.1853,0.1865,0.4379,0.6624,TRUE,Sin diferencia significativa
+arima,ARIMA,1,128,0.0031,0.0035,0.864,0.3892,TRUE,Sin diferencia significativa
+arima,ARIMA,7,122,0.0314,0.0321,1.0439,0.2986,TRUE,Sin diferencia significativa
+arima,ARIMA,14,115,0.0869,0.0875,0.8775,0.382,TRUE,Sin diferencia significativa
+arima,ARIMA,30,99,0.1858,0.1865,1.1389,0.2575,TRUE,Sin diferencia significativa
+arima_log,ARIMA (log),1,128,0.0032,0.0035,0.7146,0.4761,TRUE,Sin diferencia significativa
+arima_log,ARIMA (log),7,122,0.0313,0.0321,0.8495,0.3973,TRUE,Sin diferencia significativa
+arima_log,ARIMA (log),14,115,0.0868,0.0875,0.7316,0.4659,TRUE,Sin diferencia significativa
+arima_log,ARIMA (log),30,99,0.1858,0.1865,1.0907,0.2781,TRUE,Sin diferencia significativa
+sarima,SARIMA,1,128,0.0031,0.0035,0.8552,0.3941,TRUE,Sin diferencia significativa
+sarima,SARIMA,7,122,0.0315,0.0321,0.9963,0.3211,TRUE,Sin diferencia significativa
+sarima,SARIMA,14,115,0.087,0.0875,0.8154,0.4165,TRUE,Sin diferencia significativa
+sarima,SARIMA,30,99,0.1859,0.1865,1.0466,0.2979,TRUE,Sin diferencia significativa

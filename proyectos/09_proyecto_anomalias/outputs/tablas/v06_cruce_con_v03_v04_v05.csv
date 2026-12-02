@@ -1,0 +1,7 @@
+grupo,n_filas,pct_de_marcadas_lof
+"Marcadas por LOF (E3, minPts = 30, 5 % superior)",250,100
+  ... y atípicas univariadas (v03),26,10.4
+  ... y marcadas por Mahalanobis (v04),10,4
+  ... y marcadas por GMM (v05),9,3.6
+"  ... marcadas solo por LOF (ninguno de v03, v04, v05)",221,88.4
+"Marcadas por v03, v04 o v05 que LOF no marca",562,NA

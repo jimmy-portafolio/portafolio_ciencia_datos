@@ -1,0 +1,29 @@
+prueba,estado
+Los archivos de etapas anteriores NO fueron modificados por el tablero (MD5 igual al inicial),CORRECTO
+"Existen los 21 archivos de entrada (serie, pronósticos, tablas v0.3.0 a v0.7.0 y bitácora)",CORRECTO
+"La serie es diaria, consecutiva y sin valores ausentes en el punto medio",CORRECTO
+"La partición reproduce las de la v0.4.0 (entrenamiento, validación y prueba)",CORRECTO
+"El pronóstico del principal tiene H filas, empieza el día siguiente al último dato y su nivel es el de config.R",CORRECTO
+El archivo con todos los modelos tiene 9 × H filas y un solo principal y una sola alternativa,CORRECTO
+El principal del pronóstico coincide con el recomendado de la evaluación (v0.6.0) y la alternativa con el mejor numérico,CORRECTO
+Los intervalos están ordenados (inferior <= pronóstico <= superior) y no hay valores ausentes,CORRECTO
+"Los indicadores del resumen coinciden con los datos (último valor, cambio en 7 días, pronóstico)",CORRECTO
+La media móvil y la desviación móvil coinciden con un cálculo manual,CORRECTO
+"La autocorrelación del tablero (entrenamiento) coincide con la tabla de la v0.4.0 y usa la banda ±1,96/√n",CORRECTO
+Las métricas de validación del tablero coinciden con la evaluación (RMSE del Naive a 1 día),CORRECTO
+La interfaz se construye y es una página con las 6 pestañas,CORRECTO
+El objeto de la aplicación Shiny se crea,CORRECTO
+"Los gráficos puros se construyen (serie, brecha, cambios, ACF, día de la semana, pronóstico, métrica y cobertura)",CORRECTO
+Servidor: el filtro de fechas de la serie devuelve exactamente las filas del rango,CORRECTO
+Servidor: el horizonte elegido recorta el pronóstico y el cambio de modelo cambia los valores,CORRECTO
+Servidor: la autocorrelación responde a la base y a los rezagos elegidos,CORRECTO
+"Servidor: la evaluación filtra por partición, modelos y horizontes",CORRECTO
+Servidor: todas las salidas (gráficos y tablas) se generan sin errores con las opciones por defecto,CORRECTO
+Servidor: la descarga genera un CSV con encabezados en español y las filas del horizonte,CORRECTO
+Servidor: los 'KPI' del resumen se generan con el modelo principal y la alternativa correctos,CORRECTO
+Las etiquetas del tablero y de los datos están en español (sin encabezados en inglés),CORRECTO
+"Los 9 modelos tienen color y etiqueta, y el Naive se dibuja distinto (línea discontinua gruesa)",CORRECTO
+"La bitácora que se muestra es acumulativa: IDs únicos y consecutivos, con las 12 columnas",CORRECTO
+El tablero no escribe fuera de resultados/tablas (solo las tablas v0.8.0),CORRECTO
+Los enlaces directos a pestañas existen para las 6 pestañas,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

@@ -1,0 +1,10 @@
+modelo,etiqueta,n_evaluado,ME_bs,MAE_bs,RMSE_bs,MAPE_pct,RMSE_relativo_a_naive,dentro_de_muestra
+naive,Naive,571,-0.0029,0.073,0.1531,0.5993,1,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+naive_estacional,Naive estacional (7),571,-0.0201,0.3054,0.4931,2.4627,3.2212,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+media_movil_7,Media móvil 7 d,571,-0.0119,0.1806,0.3114,1.4608,2.0344,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+media_movil_30,Media móvil 30 d,571,-0.0606,0.4345,0.6668,3.4953,4.3559,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+ets,ETS,571,-0.0022,0.0722,0.1521,0.5924,0.9933,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+ets_log,ETS (log),571,-0.0025,0.072,0.1511,0.5905,0.987,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+arima,ARIMA,571,-0.0022,0.0702,0.1445,0.5733,0.9439,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+arima_log,ARIMA (log),571,-0.0024,0.0699,0.1447,0.5709,0.9455,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico
+sarima,SARIMA,571,-0.0022,0.0703,0.1445,0.5736,0.9441,Sí: errores un paso adelante sobre datos ya vistos; no es evaluación de pronóstico

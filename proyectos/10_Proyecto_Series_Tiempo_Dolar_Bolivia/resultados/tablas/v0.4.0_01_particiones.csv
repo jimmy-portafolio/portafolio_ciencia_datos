@@ -1,0 +1,4 @@
+particion,fecha_inicio,fecha_fin,n_dias,nivel_medio,nivel_desv,nivel_min,nivel_max,cambio_medio_bs,cambio_desv_bs,cambio_abs_medio_bs,dias_oficial_variable,dias_a_revisar
+entrenamiento,2024-07-22,2026-03-14,601,11.8277,2.0551,8.985,17.8325,-0.0014,0.1807,0.0817,0,15
+validacion,2026-03-15,2026-07-20,128,9.8236,0.3869,9.265,10.79,0.0113,0.0583,0.0345,23,1
+prueba,2026-07-21,2026-11-26,129,11.8471,0.3059,10.67,12.5225,0.0097,0.1476,0.0869,129,0

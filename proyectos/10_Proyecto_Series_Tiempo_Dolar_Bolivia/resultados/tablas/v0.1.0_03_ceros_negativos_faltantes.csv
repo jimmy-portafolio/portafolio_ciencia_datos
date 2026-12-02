@@ -1,0 +1,5 @@
+variable,n_ceros,n_negativos,n_faltantes
+oficial_compra,0,0,0
+oficial_venta,0,0,0
+paralelo_compra,1,0,0
+paralelo_venta,1,0,0

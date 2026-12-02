@@ -1,0 +1,24 @@
+prueba,estado
+serie_temporal.csv NO fue modificada por este script (MD5 igual al inicial),CORRECTO
+La serie usable es continua: todos los días consecutivos,CORRECTO
+Hay datos usables suficientes (al menos 100 días),CORRECTO
+Primer cambio % es NA y no hay NA en los demás cambios del paralelo,CORRECTO
+Cambio % del punto medio coincide con un cálculo independiente (diff/anterior),CORRECTO
+Los cuatro encabezados de cotización están en español y presentes,CORRECTO
+Hitos: máximo y mínimo del paralelo coinciden con los datos,CORRECTO
+Promedios mensuales: la suma de días coincide con el total de días usables,CORRECTO
+Promedios semanales: la suma de días coincide con el total de días usables,CORRECTO
+Resumen trimestral: la suma de días coincide con el total de días usables,CORRECTO
+Estadísticos de variaciones: n del régimen variable = días con oficial variable (menos NA),CORRECTO
+Matrices de correlación simétricas,CORRECTO
+Matrices de correlación con diagonal igual a 1,CORRECTO
+Todas las correlaciones están entre -1 y 1,CORRECTO
+Correlación cruzada con rezago 0 = correlación del alcance C (oficial vs paralelo),CORRECTO
+Correlación cruzada con el número esperado de rezagos,CORRECTO
+Umbral de alta volatilidad es mayor o igual al de estabilidad,CORRECTO
+Episodios de volatilidad: duran al menos el mínimo configurado,CORRECTO
+Episodios de volatilidad: no se solapan,CORRECTO
+Episodios de volatilidad: duración coincide con fechas de inicio y fin,CORRECTO
+Cambio por día de semana: suma de n = cambios disponibles,CORRECTO
+Se generaron los 14 gráficos y existen en disco,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

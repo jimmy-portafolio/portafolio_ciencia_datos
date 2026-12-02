@@ -1,0 +1,11 @@
+variable,lectura_preliminar,n_saltos
+oficial_compra,posible cambio de nivel real (ambas columnas),4
+oficial_venta,posible cambio de nivel real (ambas columnas),4
+paralelo_compra,cambio persistente en una sola columna (posible cambio en la fuente),9
+paralelo_compra,posible dato aislado o error de registro (revisar),8
+paralelo_compra,movimiento brusco conjunto que se revierte (podría ser variación real),6
+paralelo_compra,posible cambio de nivel real (ambas columnas),5
+paralelo_venta,posible cambio de nivel real (ambas columnas),6
+paralelo_venta,movimiento brusco conjunto que se revierte (podría ser variación real),4
+paralelo_venta,posible dato aislado o error de registro (revisar),4
+paralelo_venta,cambio persistente en una sola columna (posible cambio en la fuente),3

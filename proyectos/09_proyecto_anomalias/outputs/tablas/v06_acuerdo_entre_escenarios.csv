@@ -1,0 +1,5 @@
+comparacion,valor
+Spearman E1 vs E3,0.397
+Spearman E2 vs E3,0.712
+Jaccard 5 % superior E1 vs E3,0.033
+Jaccard 5 % superior E2 vs E3,0.181

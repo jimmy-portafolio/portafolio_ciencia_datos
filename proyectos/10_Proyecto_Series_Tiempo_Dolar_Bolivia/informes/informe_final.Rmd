@@ -1,0 +1,232 @@
+---
+title: "Análisis, modelado y pronóstico de series de tiempo del dólar oficial y paralelo en Bolivia"
+subtitle: "Informe final · versión 1.0.0"
+author: "Jimmy Callisaya Canaza · Informática, UMSA · La Paz"
+date: "`r format(Sys.Date(), '%d/%m/%Y')`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+    number_sections: true
+    theme: flatly
+    self_contained: true
+    df_print: paged
+lang: es
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.align = "center")
+options(knitr.kable.NA = "")
+source("configuracion/config.R", encoding = "UTF-8")
+source("configuracion/parametros_modelos.R", encoding = "UTF-8")
+source("scripts/funciones/funciones_informes.R", encoding = "UTF-8")
+suppressPackageStartupMessages({ library(dplyr); library(readr); library(tidyr) })
+
+serie <- readr::read_csv(file.path(DIR_DATOS_PROCESADOS, "serie_temporal.csv"), progress = FALSE, show_col_types = FALSE) |>
+  filter(usar_en_modelo) |> arrange(fecha)
+n <- nrow(serie); x <- serie$paralelo_punto_medio
+general <- leer_tabla("v0.1.0_00_resumen_general"); g <- function(i) general$valor[general$indicador == i]
+part <- leer_tabla("v0.4.0_01_particiones")
+sel <- leer_tabla("v0.6.0_05_seleccion_modelo_validacion")
+comp <- leer_tabla("v0.6.0_09_comparacion_validacion_prueba")
+met_pru <- leer_tabla("v0.6.0_06_metricas_prueba"); dm_pru <- leer_tabla("v0.6.0_07_diebold_mariano_prueba")
+claves <- leer_tabla("v0.7.0_03_resumen_horizontes_clave")
+pp <- leer_pronostico("v0.7.0_pronostico_principal"); pa <- leer_pronostico("v0.7.0_pronostico_alternativa")
+H <- nrow(pp)
+recomendado <- sel$etiqueta[sel$recomendado]; mejor_num <- sel$etiqueta[sel$seleccionado]
+arima_h1_dm <- dm_pru |> filter(modelo == "arima", h == 1)
+rm_naive_1 <- met_pru$RMSE[met_pru$modelo == "naive" & met_pru$h == 1]; rm_arima_1 <- met_pru$RMSE[met_pru$modelo == "arima" & met_pru$h == 1]
+n_comparaciones <- nrow(dm_pru) + 0   # comparaciones en la partición de prueba
+n_oficial_variable <- sum(serie$regimen_oficial == "variable")
+```
+
+# Resumen ejecutivo
+
+**Qué se hizo.** Se analizó la cotización del dólar oficial y paralelo en Bolivia a partir de **`r num(as.numeric(g("n_filas")), 0)` registros** (cada ~15 minutos, del `r fecha_es(substr(g("fecha_hora_inicial"), 1, 10))` al `r fecha_es(substr(g("fecha_hora_final"), 1, 10))`), resumidos en **`r n` días completos continuos** (`r fecha_es(min(serie$fecha))` a `r fecha_es(max(serie$fecha))`). La variable objetivo es el **punto medio del paralelo** = (compra + venta) / 2. Todo el trabajo está en R/RStudio: auditoría, limpieza sin eliminar datos, exploración, análisis temporal, nueve modelos, evaluación con una regla declarada antes de ver resultados, pronóstico con intervalos y un tablero Shiny.
+
+**Qué se encontró.**
+
+- El último dato es **`r num(tail(x, 1), 3)` Bs por USD** (`r fecha_es(max(serie$fecha))`). El paralelo pasó por una ola alta (máximo `r num(max(x), 2)` Bs el `r fecha_es(serie$fecha[which.max(x)])`) y una baja (mínimo `r num(min(x), 3)` Bs el `r fecha_es(serie$fecha[which.min(x)])`) y hoy está casi plano.
+- El dólar oficial estuvo **fijo en 6,96 Bs durante `r sum(serie$regimen_oficial == "fijo")` días** y es variable solo desde el 28/06/2026 (`r n_oficial_variable` días), de modo que casi no hay información para pronosticarlo.
+- **Ningún modelo superó de forma respaldada al Naive** (repetir el último valor) en la validación. Por la regla fijada de antemano, el modelo principal es **`r recomendado`**. El mejor puntaje numérico fue de **`r mejor_num`** (alternativa documentada), con una ventaja pequeña.
+- **Pronóstico a `r H` días (`r fecha_es(pp$fecha[H])`):** `r num(pp$punto[H], 3)` Bs con un intervalo del 95 % de **`r num(pp$inferior[H], 2)` a `r num(pp$superior[H], 2)` Bs**. La alternativa (`r mejor_num`) da `r num(pa$punto[H], 3)` Bs, de `r num(pa$inferior[H], 2)` a `r num(pa$superior[H], 2)` Bs.
+
+> **Cómo usar el pronóstico.** Es un rango estadístico plausible, con incertidumbre, **no** una cifra segura, una explicación de causas ni una recomendación para comprar o vender divisas.
+
+# Datos y auditoría (v0.1.0)
+
+El CSV se auditó **sin modificarlo** (huella MD5 `r g("huella_md5_archivo")`). Estructura: `r num(as.numeric(g("n_filas")), 0)` filas y `r g("n_columnas")` columnas, sin celdas vacías ni fechas duplicadas, con **`r g("n_dias_calendario_con_registros")` días de calendario seguidos**. La auditoría encontró cuatro particularidades que condicionan el análisis:
+
+1. El **dólar oficial no se movió durante casi dos años** (6,86 compra / 6,96 venta) y desde el 27/06/2026 cambia día a día, con compra igual a venta.
+2. En el **paralelo, "compra" y "venta" se invierten de forma permanente** hacia el 29/04/2026. Las etiquetas **no se cambiaron** (decisión confirmada); por eso se usa el punto medio, que no depende del orden.
+3. La **frecuencia no es regular** (mayo de 2025 con el doble de registros y abril de 2026 con la mitad).
+4. Hay **un registro de cotización paralela igual a cero** (02/06/2026), que no es una cotización posible.
+
+```{r hallazgos}
+leer_tabla("v0.1.0_12_hallazgos_auditoria") |>
+  transmute(ID = id, Categoría = categoria, Severidad = severidad, Hallazgo = hallazgo) |> tabla()
+```
+
+Supuestos heredados que el CSV no documenta y que **deben confirmarse con la fuente**: la unidad (**Bs por USD**) y la zona horaria (**UTC**).
+
+```{r g01, results='asis'}
+imagen("v0.1.0_01_serie_cuatro_variables.png")
+```
+
+*Qué muestra:* las cuatro cotizaciones crudas. Compra y venta de cada mercado casi se superponen.
+
+# Limpieza y preparación (v0.2.0)
+
+Salieron tantos registros como entraron: **ninguno se eliminó**. La única intervención sobre valores fue convertir el cero a dato ausente (en la copia procesada, marcando la fila). El resto fueron **marcas** (huecos, divergencias, atípicos locales) y variables derivadas (punto medio, diferencia, brecha, régimen del oficial). Se comparó numéricamente la frecuencia (15 min, hora, día) y la agregación (media, mediana, último) y se eligió la **mediana diaria**; las otras dos quedan en `serie_temporal.csv` para sensibilidad. Se obtuvo una serie diaria de 860 días sin faltantes, de los cuales **`r n` son completos** y se usan para modelar (el último día, parcial, se excluye).
+
+```{r modif}
+leer_tabla("v0.2.0_01_registro_de_modificaciones") |>
+  transmute(ID = id, `Problema encontrado` = problema_encontrado, `Decisión tomada` = decision_tomada, `Registros afectados` = registros_afectados) |> tabla(digitos = 0)
+```
+
+```{r g02, results='asis'}
+imagen("v0.2.0_04_serie_diaria_procesada.png")
+```
+
+# Exploración (v0.3.0)
+
+```{r hitos}
+h <- leer_tabla("v0.3.0_01_hitos_y_tendencia") |> filter(variable == "paralelo_punto_medio")
+br <- leer_tabla("v0.3.0_08_brecha_por_regimen") |> filter(medida == "brecha_pct")
+```
+
+- **El paralelo sube y baja en olas:** empezó en `r num(h$valor_inicio, 2)` Bs, llegó a `r num(h$maximo, 2)` y bajó a `r num(h$minimo, 3)` Bs. Una recta no lo resume: la pendiente es `r num(h$pendiente_lineal_bs_por_dia, 4)` Bs por día y explica solo el `r pct(h$r2_lineal)` de la variación.
+- **Brecha paralelo-oficial:** con el oficial fijo promedió `r num(br$media[br$grupo == "fijo"], 1)` % (máximo `r num(br$maximo[br$grupo == "fijo"], 0)` %); con el oficial variable, `r num(br$media[br$grupo == "variable"], 1)` %.
+- **Cambios diarios casi siempre pequeños, con saltos ocasionales grandes** (curtosis en exceso de 30,4): la campana normal los describe mal.
+- **La volatilidad cambia con el tiempo:** 3 episodios de alta volatilidad y 6 de estabilidad.
+- **Correlaciones:** entre los cambios diarios del oficial y del paralelo (con el oficial variable) es 0,66, una asociación temporal que **no prueba causa**.
+
+```{r g03, results='asis'}
+imagen("v0.3.0_01_serie_historica.png"); imagen("v0.3.0_02_brecha_paralelo_oficial.png"); imagen("v0.3.0_12_volatilidad_movil_y_episodios.png")
+```
+
+*Qué muestran:* la serie histórica con los dos regímenes del oficial; la brecha, que cae de golpe cuando el oficial pasa a ser variable; y la volatilidad móvil con sus episodios. La interpretación detallada de los 14 gráficos está en `informes/informe_exploratorio.html`.
+
+# Análisis temporal (v0.4.0)
+
+La serie se dividió **cronológicamente, sin mezclar fechas** (70 % / 15 % / 15 %). Las pruebas formales usan **solo el entrenamiento** para no filtrar información de validación y prueba.
+
+```{r part}
+part |> transmute(Partición = c(entrenamiento = "Entrenamiento", validacion = "Validación", prueba = "Prueba")[particion], Desde = fecha_inicio, Hasta = fecha_fin, Días = n_dias, `Nivel medio (Bs)` = nivel_medio, `Desv. del nivel` = nivel_desv, `Desv. del cambio diario (Bs)` = cambio_desv_bs) |> tabla()
+```
+
+**Las tres partes no se parecen:** el entrenamiento contiene las grandes olas, la validación es una etapa baja y tranquila y la prueba es estable en nivel pero con cambios diarios mayores que la validación. Es una limitación de los datos, no del procedimiento.
+
+```{r est}
+leer_tabla("v0.4.0_02b_veredicto_estacionariedad") |> transmute(Serie = serie, Muestra = muestra, Veredicto = veredicto) |> tabla()
+```
+
+- **El nivel no es estacionario; su primera diferencia sí** (por eso los modelos diferencian una vez).
+- **No hay estacionalidad relevante en el nivel** (fuerza estacional STL cercana a 0,02), aunque el *tamaño* de los cambios difiere según el día de la semana (menores el domingo y el lunes).
+- Los **cambios diarios** tienen autocorrelación (rezago 1 ≈ 0,31), colas pesadas y varianza no constante.
+
+```{r g04, results='asis'}
+imagen("v0.4.0_01_particion_cronologica.png"); imagen("v0.4.0_04_acf_pacf_diferencia.png")
+```
+
+# Modelado (v0.5.0)
+
+Se ajustaron **nueve modelos** con el entrenamiento: Naive, Naive estacional (7 días), media móvil de 7 y 30 días, ETS y ARIMA (cada uno en Bs y en logaritmo cuando corresponde) y SARIMA como contraste.
+
+```{r mod}
+leer_tabla("v0.5.0_04_modelos_ajustados") |> transmute(Modelo = etiqueta, Familia = familia, Escala = escala, Especificación = especificacion) |> tabla()
+```
+
+- **ARIMA elegido: (0,1,2)**, casi una media móvil de orden 1 sobre los cambios diarios. Se aplicó una **regla de parsimonia** frente al ARIMA(2,1,3), que gana solo por 1,8 unidades de AICc.
+- **La deriva no ayuda y SARIMA no mejora al ARIMA** (coherente con la ausencia de estacionalidad).
+- Dentro de la muestra el ARIMA tiene un error típico menor que el Naive, pero **eso se mide sobre datos ya vistos y no es evidencia de pronóstico**.
+- Los residuos del ARIMA ya no tienen autocorrelación detectable, pero su varianza no es constante y las colas son pesadas: los intervalos basados en la normal pueden estar mal calibrados, y se midió su cobertura real.
+
+```{r g05, results='asis'}
+imagen("v0.5.0_07_ajuste_rmse_todos_los_modelos.png")
+```
+
+# Evaluación (v0.6.0)
+
+**Método:** *origen móvil*: cada día de la partición se toma como "hoy"; cada modelo pronostica hasta 30 días y se compara con lo que ocurrió. **Regla fijada antes de ver los resultados:** puntaje = media geométrica del RMSE relativo al Naive en 1, 7, 14 y 30 días; un modelo "gana" solo si, además de tener el menor puntaje, supera al Naive de forma significativa (Diebold-Mariano, p < 0,05) en al menos `r UMBRAL_HORIZONTES_SIGNIFICATIVOS` de los 4 horizontes. Si no, **se recomienda el Naive**.
+
+```{r sel}
+sel |> transmute(Posición = posicion, Modelo = etiqueta, `Puntaje en validación` = puntaje, `Horizontes con mejora significativa` = horizontes_significativos, `Mejor numéricamente` = ifelse(seleccionado, "Sí", ""), Recomendado = ifelse(recomendado, "Sí", "")) |> tabla(digitos = 4)
+```
+
+**En validación** ningún modelo fue significativamente mejor que el Naive en ningún horizonte; el modelo recomendado es **`r recomendado`**. Cinco modelos (la familia ARIMA y ETS) quedaron prácticamente empatados entre sí y con el Naive; las medias móviles y el Naive estacional fueron claramente peores.
+
+**En prueba (evaluada una sola vez, con los modelos reajustados)** la familia ARIMA mejoró al Naive solo a 1 día: RMSE `r num(rm_arima_1, 3)` frente a `r num(rm_naive_1, 3)` Bs (p = `r num(arima_h1_dm$p_valor, 3)`). A 7, 14 y 30 días no hay diferencia. Es una ganancia pequeña, en un solo horizonte, con un p cercano a 0,05 entre muchas comparaciones (`r n_comparaciones` en la partición de prueba), y **no cambia la recomendación**: la regla se declaró antes y la prueba solo confirma.
+
+```{r comp}
+comp |> transmute(Modelo = etiqueta, `Puntaje validación` = puntaje_validacion, `Puntaje prueba` = puntaje_prueba, `Horizontes significativos (validación)` = horizontes_significativos_validacion, `Horizontes significativos (prueba)` = horizontes_significativos_prueba, `Puntaje < 1 en validación` = ifelse(supera_naive_validacion, "Sí", "No"), `Puntaje < 1 en prueba` = ifelse(supera_naive_prueba, "Sí", "No")) |> tabla(digitos = 4)
+```
+
+*Cómo leerla:* "Puntaje < 1" significa que el modelo tuvo, en promedio, menos error que el Naive; **no** significa que la diferencia sea estadísticamente significativa (eso lo mide la columna de horizontes significativos).
+
+```{r g06, results='asis'}
+imagen("v0.6.0_02_rmse_relativo_al_naive.png"); imagen("v0.6.0_03_cobertura_de_intervalos.png"); imagen("v0.6.0_07_validacion_frente_a_prueba.png")
+```
+
+*Cobertura:* los intervalos del 95 % cubrieron de más en validación y cerca de lo prometido en prueba a horizontes cortos; a 30 días cubren casi todo (son anchos y poco informativos). **Los dos períodos son muy distintos**: un modelo no se puede juzgar con una sola ventana.
+
+# Pronóstico (v0.7.0)
+
+Cada modelo se **reajustó con los `r n` días** (misma especificación) y se pronosticó desde el último dato. **No se volvió a elegir modelo**: el principal es el recomendado por la evaluación y la alternativa, el mejor numérico.
+
+```{r pron}
+claves |> filter(horizonte %in% c(1, 7, 14, 30)) |>
+  transmute(Rol = rol, Modelo = etiqueta, `Día` = horizonte, Fecha = fecha, `Pronóstico (Bs)` = punto, `Inferior 95 %` = inferior, `Superior 95 %` = superior, `RMSE en prueba` = rmse_prueba, `Cobertura en prueba` = cobertura_observada_prueba) |> tabla()
+```
+
+- El principal pronostica **`r num(pp$punto[1], 3)` Bs en todo el horizonte** (línea horizontal); lo que cambia con los días es la incertidumbre. El intervalo a 30 días mide casi **`r num(pp$ancho_intervalo[H], 1)` Bs de ancho**.
+- Principal y alternativa coinciden en el pronóstico central en menos de 0,01 Bs; la diferencia está en el ancho del intervalo.
+- Los últimos 60 días fueron muy tranquilos (cambio diario típico de 0,04 Bs frente a 0,16 Bs en toda la serie); como los intervalos usan toda la historia, serán **más anchos de lo necesario si la calma continúa** y razonables si vuelve la volatilidad. El modelo no puede anticipar cuál ocurrirá.
+- **El dólar oficial no se pronostica:** tiene solo `r n_oficial_variable` días variables.
+
+```{r g07, results='asis'}
+imagen("v0.7.0_01_pronostico_modelo_principal.png"); imagen("v0.7.0_02_principal_frente_a_alternativa.png"); imagen("v0.7.0_05_incertidumbre_ancho_y_cobertura.png")
+```
+
+# Tablero interactivo (v0.8.0)
+
+El *Dashboard de Análisis y Pronóstico del Dólar en Bolivia* (Shiny, bslib, plotly y DT) reúne en seis pestañas la serie histórica, el análisis temporal, la evaluación de modelos y el pronóstico, con descarga del pronóstico en CSV. **No recalcula modelos**: lee los resultados de las versiones anteriores y ejecuta 28 pruebas automáticas antes de abrirse. Se abre con `scripts/versiones/v0.8.0_dashboard.R` (ver `documentacion/guia_dashboard.md`).
+
+# Decisiones metodológicas y limitaciones
+
+1. **Supuestos no confirmados:** unidad (Bs por USD) y zona horaria (UTC) del CSV.
+2. **Compra/venta del paralelo** conservan las etiquetas originales aunque se invierten el 29/04/2026; se trabaja con el punto medio.
+3. **Días "a revisar" no se eliminaron:** se señalan y se conservan las variantes (media y último valor) para sensibilidad.
+4. **Regla de parsimonia del ARIMA (v0.5.0):** se adoptó **después** de ver la tabla de candidatos; está declarada como decisión posterior. En cambio, **la regla de selección de la v0.6.0 se fijó antes de evaluar** y se aplicó sin reelegir.
+5. **La prueba se evaluó una sola vez**, con los modelos reajustados con entrenamiento más validación.
+6. **Particiones muy distintas entre sí:** la validación (nivel bajo y tranquilo) y la prueba tienen comportamientos diferentes; las conclusiones sobre cuál modelo es mejor son orientativas.
+7. **Los p-valores de Diebold-Mariano** usan la corrección de Harvey, pero los orígenes consecutivos comparten información y con ~100 a 130 orígenes siguen siendo orientativos.
+8. **Intervalos:** usan la variabilidad de toda la historia; son anchos a largo plazo y no anticipan cambios de régimen.
+9. **No se atribuyen causas** económicas ni políticas: los datos no las contienen.
+10. **Oficial:** `r n_oficial_variable` días variables no permiten modelarlo con evidencia suficiente.
+
+# Reproducibilidad
+
+```{r repro}
+paq <- leer_tabla("v0.8.0_98_paquetes_y_versiones")
+scripts <- sort(list.files(file.path(DIR_PROYECTO, "scripts", "versiones"), pattern = "^v[0-9.]+_.*\\.R$"))
+```
+
+- **Entorno:** `r R.version.string`; paquetes: `r paste0(paq$componente[-1], " ", paq$version[-1], collapse = ", ")`.
+- **Un script independiente por versión** (`scripts/versiones/`), nunca sobrescritos: `r paste(scripts, collapse = ", ")`.
+- **Orden de ejecución:** v0.1.0 → v0.2.0 → … → v0.7.0 → v0.8.0 (tablero) → v1.0.0. El script `v1.0.0_proyecto_final.R` puede ejecutar todo el pipeline (`FINAL_EJECUTAR_PIPELINE`), genera estos informes y corre las pruebas finales.
+- **Trazabilidad:** `bitacora/bitacora_proyecto.csv` y `.md` (acumulativas, no se borra nada) e `bitacora/historial_versiones.md`.
+- **Parámetros** en `configuracion/config.R` y `configuracion/parametros_modelos.R`; se declaran allí la partición (70/15/15), el horizonte (`r HORIZONTE_PRONOSTICO` días), el nivel de confianza (`r pct(NIVEL_CONFIANZA, 0)`) y la regla de selección.
+
+# Conclusiones
+
+1. La cotización paralela se comportó como una serie **no estacionaria, con olas largas, volatilidad cambiante y saltos ocasionales**; hoy está en una etapa tranquila alrededor de `r num(tail(x, 1), 2)` Bs.
+2. **Con los datos disponibles, repetir el último valor es una referencia difícil de superar** a 7 días o más; la familia ARIMA aporta, como mucho, una mejora pequeña a 1 día.
+3. El pronóstico útil es el **rango**: a 30 días, de `r num(pp$inferior[H], 1)` a `r num(pp$superior[H], 1)` Bs con el 95 % de confianza estadística.
+4. El proyecto es **reproducible, documentado y trazable**: un script por versión, pruebas automáticas en cada una, bitácora acumulativa y un tablero para explorar los resultados.
+5. Para mejorar: confirmar unidad y zona horaria con la fuente, esperar más días con el oficial variable y reevaluar los modelos periódicamente con datos nuevos.
+
+---
+
+*Informe generado automáticamente a partir de los resultados del proyecto (`resultados/tablas`, `resultados/pronosticos`, `resultados/graficos`). No es una recomendación financiera.*

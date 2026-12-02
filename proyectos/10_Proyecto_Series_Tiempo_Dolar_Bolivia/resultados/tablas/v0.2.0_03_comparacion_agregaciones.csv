@@ -1,0 +1,7 @@
+unidad,metodo,ruido_sd_de_cambios,dif_tipica_vs_mediana,dif_max_vs_mediana,n_unidades_con_pocos_marcados,rmse_sensibilidad_pocos_marcados,n_unidades_con_muchos_marcados,rmse_sensibilidad_muchos_marcados
+diaria,media,0.1519,0.0046,0.3574,7,0.0176,6,0.2792
+diaria,mediana,0.163,0,0,7,0.0061,6,0.4433
+diaria,ultimo,0.1768,0.02,1.1625,7,0.1644,6,0
+horaria,media,0.0366,0.0012,0.265,48,0.172,4,0.0571
+horaria,mediana,0.038,0,0,48,0.179,4,0.0467
+horaria,ultimo,0.0436,0.0025,0.735,48,0.2547,4,0.0693

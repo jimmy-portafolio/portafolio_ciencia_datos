@@ -1,0 +1,15 @@
+variable,marcadas,resto
+pago (media),69.6,73
+megas (mediana),55,55
+dias_int (media),5.2,5.1
+dias_redes (media),4.9,4.9
+tram_info = Si (%),10.8,21.6
+tram_comp = Si (%),11.2,10
+curso = Si (%),19.6,4
+compra = Si (%),12.8,10.5
+venta = Si (%),22.4,6
+banco_saldo = Si (%),10.8,15.9
+banco_transf = Si (%),11.6,8.9
+banco_pagos = Si (%),19.6,7.8
+redes = Si (%),96,94.2
+correo = Si (%),42.4,52.2

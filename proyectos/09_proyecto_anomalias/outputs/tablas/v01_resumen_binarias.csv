@@ -1,0 +1,11 @@
+alias,variable,valores,n_si,pct_si,solo_si_no
+tram_info,q050_recabar_informacion_requisitos_formularios_tramites,No/Si,1059,21,TRUE
+tram_comp,q054_realizar_tramites_completamente_traves_internet,No/Si,505,10,TRUE
+curso,q069_realizado_curso_diplomado_maestria_internet,No/Si,242,4.8,TRUE
+compra,q077_realizado_compra_traves_internet,No/Si,536,10.7,TRUE
+venta,q086_vez_vendido_algo_ofertandolo_internet,No/Si,342,6.8,TRUE
+banco_saldo,q095_consulta_movimientos_saldos_cuenta_banco,No/Si,786,15.6,TRUE
+banco_transf,q096_transferencia_cuentas_bancarias,No/Si,456,9.1,TRUE
+banco_pagos,q097_pagos_servicios_productos_traves_cuenta,No/Si,423,8.4,TRUE
+redes,q099_utiliza_redes_sociales_internet,No/Si,4745,94.3,TRUE
+correo,q125_utiliza_correo_electronico,No/Si,2602,51.7,TRUE

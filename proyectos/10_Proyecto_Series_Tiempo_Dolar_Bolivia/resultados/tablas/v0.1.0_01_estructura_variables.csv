@@ -1,0 +1,6 @@
+variable_original,variable_espanol,tipo_en_archivo,tipo_en_R,n_vacios_en_archivo,n_no_convertibles,primer_valor
+datetime,fecha_hora,texto (CSV),POSIXct,0,0,2024-07-21 17:36:42
+official_buy,oficial_compra,texto (CSV),numeric,0,0,6.86
+official_sell,oficial_venta,texto (CSV),numeric,0,0,6.96
+blue_buy,paralelo_compra,texto (CSV),numeric,0,0,10.17
+blue_sell,paralelo_venta,texto (CSV),numeric,0,0,10.13

@@ -1,0 +1,11 @@
+pago,megas,dias_int,dias_redes,tram_info,tram_comp,curso,compra,venta,banco_saldo,banco_transf,banco_pagos,redes,correo,frecuencia
+50,55,7,7,No,No,No,No,No,No,No,No,Si,Si,69
+60,55,1,0,No,No,No,No,No,No,No,No,No,No,49
+100,55,7,7,No,No,No,No,No,No,No,No,Si,Si,48
+100,55,7,7,No,No,No,No,No,No,No,No,Si,No,40
+50,55,7,7,No,No,No,No,No,No,No,No,Si,No,37
+60,55,7,7,No,No,No,No,No,No,No,No,Si,No,34
+60,55,7,7,No,No,No,No,No,No,No,No,Si,Si,32
+30,55,7,7,No,No,No,No,No,No,No,No,Si,Si,31
+30,55,7,7,No,No,No,No,No,No,No,No,Si,No,30
+60,60,7,7,No,No,No,No,No,No,No,No,Si,No,30

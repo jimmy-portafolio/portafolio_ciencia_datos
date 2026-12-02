@@ -1,0 +1,6 @@
+tipo,n_filas,tambien_v03,tambien_v04,tambien_v05,tambien_v06,solo_este_tipo,pct_solo_este_tipo
+Contextual (residuo robusto |r| > 3),37,24,22,22,9,5,13.5
+Coherencia: alguna regla fuerte,354,38,67,62,21,246,69.5
+Coherencia: R1 (cualquier brecha),946,72,77,76,28,786,83.1
+Colectiva: perfil Si/No raro,168,22,20,10,16,121,72
+Colectiva: DBSCAN ruido o grupo pequeño,183,36,26,18,10,128,69.9

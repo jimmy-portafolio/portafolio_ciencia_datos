@@ -1,0 +1,21 @@
+n_actividades_si,frecuencia,actividades_con_si
+9,1,tram_info + tram_comp + curso + compra + venta + banco_saldo + banco_transf + redes + correo
+9,2,tram_info + tram_comp + curso + venta + banco_saldo + banco_transf + banco_pagos + redes + correo
+9,1,tram_info + tram_comp + curso + compra + venta + banco_transf + banco_pagos + redes + correo
+8,2,tram_info + tram_comp + curso + compra + banco_saldo + banco_pagos + redes + correo
+8,1,tram_info + curso + compra + venta + banco_saldo + banco_transf + banco_pagos + redes
+8,1,tram_comp + curso + compra + banco_saldo + banco_transf + banco_pagos + redes + correo
+8,2,curso + compra + venta + banco_saldo + banco_transf + banco_pagos + redes + correo
+8,1,tram_info + curso + compra + venta + banco_saldo + banco_transf + redes + correo
+8,2,tram_info + tram_comp + venta + banco_saldo + banco_transf + banco_pagos + redes + correo
+8,1,tram_comp + compra + venta + banco_saldo + banco_transf + banco_pagos + redes + correo
+8,2,tram_info + tram_comp + curso + compra + banco_saldo + banco_transf + banco_pagos + redes
+8,2,tram_info + tram_comp + compra + venta + banco_saldo + banco_pagos + redes + correo
+7,2,tram_info + tram_comp + compra + banco_saldo + banco_transf + banco_pagos + redes
+7,2,tram_comp + curso + banco_saldo + banco_transf + banco_pagos + redes + correo
+7,2,tram_info + tram_comp + compra + banco_saldo + banco_transf + redes + correo
+7,2,tram_info + tram_comp + compra + banco_saldo + banco_pagos + redes + correo
+7,2,tram_info + tram_comp + venta + banco_transf + banco_pagos + redes + correo
+7,2,tram_info + tram_comp + curso + banco_saldo + banco_pagos + redes + correo
+7,2,tram_info + tram_comp + compra + venta + banco_pagos + redes + correo
+7,1,curso + compra + banco_saldo + banco_transf + banco_pagos + redes + correo

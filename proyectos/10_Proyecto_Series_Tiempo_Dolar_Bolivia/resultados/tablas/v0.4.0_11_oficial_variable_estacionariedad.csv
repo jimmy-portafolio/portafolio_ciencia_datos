@@ -1,0 +1,7 @@
+serie,muestra,n,prueba,hipotesis_nula,estadistico,rezagos,p_valor,aviso_p,decision
+"oficial venta, nivel",oficial variable (n = 152; muestra corta),152,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-4.1356,5,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la raíz unitaria
+"oficial venta, nivel",oficial variable (n = 152; muestra corta),152,KPSS (nivel),estacionaria alrededor de un nivel,1.1731,4,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+"oficial venta, nivel",oficial variable (n = 152; muestra corta),152,KPSS (tendencia),estacionaria alrededor de una tendencia,0.3399,4,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+"oficial venta, primera diferencia",oficial variable (n = 151; muestra corta),151,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-5.0356,5,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la raíz unitaria
+"oficial venta, primera diferencia",oficial variable (n = 151; muestra corta),151,KPSS (nivel),estacionaria alrededor de un nivel,0.1263,4,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad
+"oficial venta, primera diferencia",oficial variable (n = 151; muestra corta),151,KPSS (tendencia),estacionaria alrededor de una tendencia,0.037,4,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad

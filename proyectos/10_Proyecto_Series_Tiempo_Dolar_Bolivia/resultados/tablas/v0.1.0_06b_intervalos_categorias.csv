@@ -1,0 +1,7 @@
+categoria,n_intervalos,porcentaje
+menos de 14 min (más frecuente de lo esperado),5560,6.6
+regular (15 ± 1 min),77656,92.25
+15 a 30 min,515,0.61
+30 a 60 min,388,0.46
+60 a 180 min,60,0.07
+más de 180 min,1,0

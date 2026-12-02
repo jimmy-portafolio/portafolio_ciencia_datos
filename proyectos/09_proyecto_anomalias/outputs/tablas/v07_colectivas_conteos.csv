@@ -1,0 +1,6 @@
+criterio,filas,pct_filas
+Perfil Si/No que aparece 2 vez/veces o menos,168,3.3
+Perfil Si/No que aparece 5 veces o menos,349,6.9
+"DBSCAN (Gower, eps = 0.08, minPts = 5): ruido",168,3.3
+DBSCAN: grupos con menos del 1 % de las filas,15,0.3
+DBSCAN: ruido o grupo pequeño,183,3.6

@@ -1,0 +1,10 @@
+posicion,modelo,etiqueta,puntaje,horizontes_significativos,seleccionado,supera_al_naive_numericamente,recomendado
+1,arima,ARIMA,0.9805,0,TRUE,TRUE,FALSE
+2,sarima,SARIMA,0.9814,0,FALSE,TRUE,FALSE
+3,ets_log,ETS (log),0.9818,0,FALSE,TRUE,FALSE
+4,ets,ETS,0.9823,0,FALSE,TRUE,FALSE
+5,arima_log,ARIMA (log),0.9824,0,FALSE,TRUE,FALSE
+6,naive,Naive,1,,FALSE,FALSE,TRUE
+7,media_movil_7,Media móvil 7 d,1.2644,0,FALSE,FALSE,FALSE
+8,naive_estacional,Naive estacional (7),1.3308,0,FALSE,FALSE,FALSE
+9,media_movil_30,Media móvil 30 d,1.7967,0,FALSE,FALSE,FALSE

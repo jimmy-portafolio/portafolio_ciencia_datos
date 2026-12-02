@@ -1,0 +1,10 @@
+serie,rezago,estadistico,p_valor,decision
+diferencia,7,61.045693,0,Hay autocorrelación (no es ruido blanco)
+diferencia,14,74.551446,0,Hay autocorrelación (no es ruido blanco)
+diferencia,30,83.694141,1e-6,Hay autocorrelación (no es ruido blanco)
+tamaño de la diferencia |d|,7,162.68404,0,Hay autocorrelación (no es ruido blanco)
+tamaño de la diferencia |d|,14,197.173903,0,Hay autocorrelación (no es ruido blanco)
+tamaño de la diferencia |d|,30,202.995919,0,Hay autocorrelación (no es ruido blanco)
+diferencia al cuadrado d²,7,63.871246,0,Hay autocorrelación (no es ruido blanco)
+diferencia al cuadrado d²,14,98.062324,0,Hay autocorrelación (no es ruido blanco)
+diferencia al cuadrado d²,30,99.813075,0,Hay autocorrelación (no es ruido blanco)

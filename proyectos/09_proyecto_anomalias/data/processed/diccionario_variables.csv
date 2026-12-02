@@ -1,0 +1,45 @@
+nombre,tipo,origen,transformacion,descripcion
+id_boleta,entero,id_boleta,ninguna,Identificador de la boleta (no se usa en los modelos)
+pago,numérica,q038_paga_mes_promedio_servicio_internet,ninguna (valor original),Pago mensual promedio por el servicio de internet
+megas,numérica,q039_megas_consume_promedio_cantidad,ninguna (valor original),Megas que consume en promedio
+dias_int,numérica,q043_promedio_dias_semana_utiliza_internet,ninguna (valor original),Días por semana que usa internet
+dias_redes,numérica,q102_promedio_dias_semana_utiliza_redes,ninguna (valor original),Días por semana que usa redes sociales
+pago_log,numérica,q038_paga_mes_promedio_servicio_internet,log1p(pago),Pago mensual en escala logarítmica
+megas_log,numérica,q039_megas_consume_promedio_cantidad,log1p(megas),Megas en escala logarítmica
+tram_info,"factor (No, Si)",q050_recabar_informacion_requisitos_formularios_tramites,texto a factor,Busca información de trámites en internet
+tram_comp,"factor (No, Si)",q054_realizar_tramites_completamente_traves_internet,texto a factor,Completa trámites totalmente por internet
+curso,"factor (No, Si)",q069_realizado_curso_diplomado_maestria_internet,texto a factor,"Ha hecho cursos, diplomados o maestrías por internet"
+compra,"factor (No, Si)",q077_realizado_compra_traves_internet,texto a factor,Ha comprado por internet
+venta,"factor (No, Si)",q086_vez_vendido_algo_ofertandolo_internet,texto a factor,Ha vendido ofreciendo por internet
+banco_saldo,"factor (No, Si)",q095_consulta_movimientos_saldos_cuenta_banco,texto a factor,Consulta saldos o movimientos del banco
+banco_transf,"factor (No, Si)",q096_transferencia_cuentas_bancarias,texto a factor,Hace transferencias bancarias
+banco_pagos,"factor (No, Si)",q097_pagos_servicios_productos_traves_cuenta,texto a factor,Paga servicios o productos desde su cuenta
+redes,"factor (No, Si)",q099_utiliza_redes_sociales_internet,texto a factor,Usa redes sociales
+correo,"factor (No, Si)",q125_utiliza_correo_electronico,texto a factor,Usa correo electrónico
+tram_info_01,entero 0/1,q050_recabar_informacion_requisitos_formularios_tramites,"Si = 1, No = 0",Busca información de trámites en internet (0/1)
+tram_comp_01,entero 0/1,q054_realizar_tramites_completamente_traves_internet,"Si = 1, No = 0",Completa trámites totalmente por internet (0/1)
+curso_01,entero 0/1,q069_realizado_curso_diplomado_maestria_internet,"Si = 1, No = 0","Ha hecho cursos, diplomados o maestrías por internet (0/1)"
+compra_01,entero 0/1,q077_realizado_compra_traves_internet,"Si = 1, No = 0",Ha comprado por internet (0/1)
+venta_01,entero 0/1,q086_vez_vendido_algo_ofertandolo_internet,"Si = 1, No = 0",Ha vendido ofreciendo por internet (0/1)
+banco_saldo_01,entero 0/1,q095_consulta_movimientos_saldos_cuenta_banco,"Si = 1, No = 0",Consulta saldos o movimientos del banco (0/1)
+banco_transf_01,entero 0/1,q096_transferencia_cuentas_bancarias,"Si = 1, No = 0",Hace transferencias bancarias (0/1)
+banco_pagos_01,entero 0/1,q097_pagos_servicios_productos_traves_cuenta,"Si = 1, No = 0",Paga servicios o productos desde su cuenta (0/1)
+redes_01,entero 0/1,q099_utiliza_redes_sociales_internet,"Si = 1, No = 0",Usa redes sociales (0/1)
+correo_01,entero 0/1,q125_utiliza_correo_electronico,"Si = 1, No = 0",Usa correo electrónico (0/1)
+megas_es_55,lógico,q039_megas_consume_promedio_cantidad,megas == 55,"Marca las filas con 55 megas (posible valor por defecto). Se marca, no se elimina"
+id_perfil_E1,entero,4 numéricas,agrupar filas idénticas,Número del perfil único de la fila en E1
+frec_perfil_E1,entero,4 numéricas,conteo,Cuántas filas comparten el perfil en E1
+id_perfil_E2,entero,14 variables,agrupar filas idénticas,Número del perfil único de la fila en E2 y E3
+frec_perfil_E2,entero,14 variables,conteo,Cuántas filas comparten el perfil en E2 y E3
+E1/E2: pago_log,numérica estandarizada,"ver pago, megas, dias_int, dias_redes",(log1p si aplica) y (x - media) / desv. est.,Columna de la matriz E1 (también primeras 4 de E2)
+E1/E2: megas_log,numérica estandarizada,"ver pago, megas, dias_int, dias_redes",(log1p si aplica) y (x - media) / desv. est.,Columna de la matriz E1 (también primeras 4 de E2)
+E1/E2: dias_int,numérica estandarizada,"ver pago, megas, dias_int, dias_redes",(log1p si aplica) y (x - media) / desv. est.,Columna de la matriz E1 (también primeras 4 de E2)
+E1/E2: dias_redes,numérica estandarizada,"ver pago, megas, dias_int, dias_redes",(log1p si aplica) y (x - media) / desv. est.,Columna de la matriz E1 (también primeras 4 de E2)
+E2: PC1,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 1 de las binarias (29.0 % de su varianza)
+E2: PC2,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 2 de las binarias (12.0 % de su varianza)
+E2: PC3,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 3 de las binarias (10.9 % de su varianza)
+E2: PC4,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 4 de las binarias (10.5 % de su varianza)
+E2: PC5,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 5 de las binarias (9.2 % de su varianza)
+E2: PC6,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 6 de las binarias (8.3 % de su varianza)
+E2: PC7,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 7 de las binarias (6.6 % de su varianza)
+E2: PC8,puntuación PCA,10 binarias 0/1,PCA con variables estandarizadas,Componente 8 de las binarias (5.5 % de su varianza)

@@ -1,0 +1,5 @@
+alias,variable,n,minimo,q1,mediana,q3,maximo,media,desv_est,iqr,mad_bruto,moda,pct_moda
+pago,q038_paga_mes_promedio_servicio_internet,5032,2,40,60,100,350,72.81597774244833,42.93767722525058,60,30,60,16.65
+megas,q039_megas_consume_promedio_cantidad,5032,20,55,55,60,5000,211.77702702702703,455.85722931750735,5,0,55,54.27
+dias_int,q043_promedio_dias_semana_utiliza_internet,5032,1,3,6,7,7,5.116653418124006,2.071209178824071,4,1,7,44.75
+dias_redes,q102_promedio_dias_semana_utiliza_redes,5032,0,3,5,7,7,4.857114467408585,2.2806587542686296,4,2,7,41.24

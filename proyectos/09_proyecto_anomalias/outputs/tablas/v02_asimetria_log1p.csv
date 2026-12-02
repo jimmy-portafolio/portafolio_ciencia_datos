@@ -1,0 +1,5 @@
+variable,asimetria_original,asimetria_log1p,se_aplica_log1p
+pago,1.168,-0.431,TRUE
+megas,3.702,2.123,TRUE
+dias_int,-0.631,NA,FALSE
+dias_redes,-0.675,NA,FALSE

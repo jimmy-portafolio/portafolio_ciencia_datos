@@ -1,0 +1,7 @@
+regla,descripcion,filas,pct_filas
+R1,Más días de redes sociales que de internet (dias_redes > dias_int),946,18.8
+R1 fuerte,R1 con una brecha de 3 días o más,292,5.8
+R2,"Contradicción entre redes (Si/No) y dias_redes (Si con 0 días, o No con más de 0 días)",0,0
+R3,"Banca en línea (saldo, transferencias o pagos) con 2 o menos días de internet",88,1.7
+R4,Precio por mega extremo: log10(pago / megas) fuera de Tukey 3 (-1.68 a 1.45),3,0.1
+"Alguna (R1 fuerte, R2, R3 o R4)",Unión de las reglas fuertes,354,7

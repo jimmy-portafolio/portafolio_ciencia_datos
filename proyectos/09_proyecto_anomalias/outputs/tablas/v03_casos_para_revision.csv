@@ -1,0 +1,60 @@
+id_boleta,pago,megas,dias_int,dias_redes,motivo
+408,250,3500,7,5,megas >= 3000
+2071,150,3000,7,7,megas >= 3000
+3503,200,3000,7,7,megas >= 3000
+3550,130,3000,7,7,megas >= 3000
+4008,120,4000,3,7,megas >= 3000
+5010,120,5000,7,7,megas >= 3000
+5068,99,3000,7,3,megas >= 3000
+5857,100,3000,7,3,megas >= 3000
+8653,120,3000,7,7,megas >= 3000
+8661,120,3500,7,7,megas >= 3000
+9038,140,3000,7,1,megas >= 3000
+9131,140,3000,6,7,megas >= 3000
+10771,200,3000,7,7,megas >= 3000
+11009,180,3700,7,1,megas >= 3000
+11783,130,3200,7,6,megas >= 3000
+5654,250,55,6,5,pago > 200 con solo 55 megas
+9116,300,55,6,5,pago > 200 con solo 55 megas
+9122,300,55,7,7,pago > 200 con solo 55 megas
+10364,215,55,7,7,pago > 200 con solo 55 megas
+11014,260,55,6,5,pago > 200 con solo 55 megas
+17466,280,55,7,5,pago > 200 con solo 55 megas
+17469,280,55,6,7,pago > 200 con solo 55 megas
+56,300,100,7,7,pago >= 250
+114,350,1000,7,7,pago >= 250
+408,250,3500,7,5,pago >= 250
+5072,250,2000,7,7,pago >= 250
+5654,250,55,6,5,pago >= 250
+9096,250,30,7,7,pago >= 250
+9116,300,55,6,5,pago >= 250
+9122,300,55,7,7,pago >= 250
+9401,300,50,7,7,pago >= 250
+10007,300,1000,4,6,pago >= 250
+10034,300,2000,7,7,pago >= 250
+10123,280,220,7,7,pago >= 250
+10999,250,1700,7,0,pago >= 250
+11014,260,55,6,5,pago >= 250
+11445,250,360,3,2,pago >= 250
+17466,280,55,7,5,pago >= 250
+17469,280,55,6,7,pago >= 250
+143,2,55,1,1,"pago muy bajo (Tukey 1,5 en log1p)"
+1413,6,55,7,5,"pago muy bajo (Tukey 1,5 en log1p)"
+1445,2,60,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+1491,2,55,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+1636,9,55,4,4,"pago muy bajo (Tukey 1,5 en log1p)"
+1639,9,60,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+8406,2,60,7,5,"pago muy bajo (Tukey 1,5 en log1p)"
+9013,4,55,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+10026,2,55,1,1,"pago muy bajo (Tukey 1,5 en log1p)"
+11323,2,60,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+11356,2,55,7,5,"pago muy bajo (Tukey 1,5 en log1p)"
+11411,6,55,7,5,"pago muy bajo (Tukey 1,5 en log1p)"
+11457,5,160,3,4,"pago muy bajo (Tukey 1,5 en log1p)"
+11497,5,55,5,0,"pago muy bajo (Tukey 1,5 en log1p)"
+11518,2,55,3,5,"pago muy bajo (Tukey 1,5 en log1p)"
+11684,9,55,4,4,"pago muy bajo (Tukey 1,5 en log1p)"
+11687,9,55,7,7,"pago muy bajo (Tukey 1,5 en log1p)"
+17219,5,400,2,2,"pago muy bajo (Tukey 1,5 en log1p)"
+17417,4,55,6,7,"pago muy bajo (Tukey 1,5 en log1p)"
+17484,5,400,3,2,"pago muy bajo (Tukey 1,5 en log1p)"

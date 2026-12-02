@@ -1,0 +1,10 @@
+modelo,etiqueta,posicion_validacion,puntaje_validacion,horizontes_significativos_validacion,puntaje_prueba,horizontes_significativos_prueba,posicion_prueba,supera_naive_validacion,supera_naive_prueba,se_confirma,recomendado
+arima,ARIMA,1,0.9805,0,0.9706,1,2,TRUE,TRUE,TRUE,FALSE
+sarima,SARIMA,2,0.9814,0,0.9703,1,1,TRUE,TRUE,TRUE,FALSE
+ets_log,ETS (log),3,0.9818,0,1.0809,0,6,TRUE,FALSE,FALSE,FALSE
+ets,ETS,4,0.9823,0,1.0748,0,5,TRUE,FALSE,FALSE,FALSE
+arima_log,ARIMA (log),5,0.9824,0,0.9759,1,3,TRUE,TRUE,TRUE,FALSE
+naive,Naive,6,1,,1,,4,FALSE,FALSE,,TRUE
+media_movil_7,Media móvil 7 d,7,1.2644,0,1.1369,0,7,FALSE,FALSE,TRUE,FALSE
+naive_estacional,Naive estacional (7),8,1.3308,0,1.3399,0,8,FALSE,FALSE,TRUE,FALSE
+media_movil_30,Media móvil 30 d,9,1.7967,0,1.5088,0,9,FALSE,FALSE,TRUE,FALSE

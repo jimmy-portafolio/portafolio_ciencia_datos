@@ -1,0 +1,6 @@
+variable,n_dias,n_na,minimo,p25,mediana,media,p75,maximo,desvio_estandar
+oficial_compra,858,0,6.86,6.86,6.86,7.6914,6.86,12.64,1.8113
+oficial_venta,858,0,6.96,6.96,6.96,7.7736,6.96,12.64,1.7735
+paralelo_compra,858,0,9.01,10.04,11.2,11.5434,12.38,17.9,1.8787
+paralelo_punto_medio,858,0,8.985,10.0581,11.185,11.5316,12.3788,17.8325,1.8722
+paralelo_venta,858,0,8.96,10.07,11.18,11.5198,12.36,17.74,1.8658

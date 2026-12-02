@@ -1,0 +1,5 @@
+P,Q,modelo,aicc,bic,log_verosimilitud,es_base_sin_estacional,delta_aicc_vs_base,elegido_como_sarima
+0,0,"SARIMA(0,1,2)(0,0,0)[7]",-427.3894,-414.2389,216.7148,TRUE,0,FALSE
+0,1,"SARIMA(0,1,2)(0,0,1)[7]",-425.3768,-407.8563,216.722,FALSE,2.0126,FALSE
+1,0,"SARIMA(0,1,2)(1,0,0)[7]",-425.3773,-407.8568,216.7222,FALSE,2.0121,TRUE
+1,1,"SARIMA(0,1,2)(1,0,1)[7]",-423.3433,-401.4596,216.7221,FALSE,4.0461,FALSE

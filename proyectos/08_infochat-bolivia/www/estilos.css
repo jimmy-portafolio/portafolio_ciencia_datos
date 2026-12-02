@@ -1,0 +1,161 @@
+/* InfoChat Bolivia - estilos del portal. Usa variables de Bootstrap (--bs-*) para que el
+   modo claro y el oscuro funcionen solos; los colores propios definen ambos modos. */
+:root {
+  --ic-card: #FBFAF7; --ic-borde: #E2DED4; --ic-suave: #ECE9E1; --ic-sombra: 0 1px 2px rgba(30,36,48,.06), 0 4px 14px rgba(30,36,48,.05);
+  --ic-sec-bolivia: #0B6E4F; --ic-sec-economia: #B7791F; --ic-sec-deportes: #1D6FB8;
+  --ic-sec-santa-cruz: #B83B4B; --ic-sec-mundo: #6B4FA3; --ic-sec-otras: #5B6573;
+  --ic-chat-w: 400px;
+}
+[data-bs-theme="dark"] {
+  --ic-card: #1C2027; --ic-borde: #2C323C; --ic-suave: #232933; --ic-sombra: 0 1px 2px rgba(0,0,0,.4);
+  --ic-sec-bolivia: #3DBE92; --ic-sec-economia: #E0A93E; --ic-sec-deportes: #5AA6E8;
+  --ic-sec-santa-cruz: #EA7886; --ic-sec-mundo: #A58BDB; --ic-sec-otras: #98A2B0;
+}
+body { background: var(--bs-body-bg); }
+.navbar-brand { font-weight: 700; letter-spacing: .2px; }
+h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; }
+
+/* ---- barra de herramientas del portal ---- */
+.portal { max-width: 1240px; margin: 0 auto; }
+.portal-barra { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; justify-content: space-between; margin-bottom: .5rem; }
+.portal-herramientas { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.portal-herramientas .form-group, .portal-herramientas .shiny-input-container { margin: 0 !important; width: auto; }
+.portal-herramientas input[type=text] { min-width: 230px; border-radius: 999px; padding-left: 1rem; background: var(--ic-card); border-color: var(--ic-borde); }
+.estado-act { font-size: .82rem; color: var(--bs-secondary-color); margin-bottom: 1rem; display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+
+/* ---- selector de sección como "pastillas" ---- */
+.pastillas .shiny-options-group { display: flex; flex-wrap: wrap; gap: .4rem; }
+.pastillas .radio-inline, .pastillas .radio { margin: 0; padding: 0; }
+.pastillas label { cursor: pointer; margin: 0; }
+.pastillas input[type=radio] { position: absolute; opacity: 0; pointer-events: none; }
+.pastillas label span { display: inline-block; padding: .35rem .95rem; border-radius: 999px; border: 1px solid var(--ic-borde);
+  background: var(--ic-card); color: var(--bs-body-color); font-size: .9rem; transition: all .15s; }
+.pastillas label:hover span { border-color: var(--bs-primary); }
+.pastillas input:checked + span { background: var(--bs-primary); border-color: var(--bs-primary); color: #fff; font-weight: 600; }
+.pastillas input:focus-visible + span { outline: 2px solid var(--bs-primary); outline-offset: 2px; }
+
+/* ---- portada: héroe + "lo último" ---- */
+.portada-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 1.25rem; margin-bottom: 1.75rem; }
+@media (max-width: 900px) { .portada-grid { grid-template-columns: 1fr; } }
+.hero { background: var(--ic-card); border: 1px solid var(--ic-borde); border-radius: 14px; overflow: hidden; box-shadow: var(--ic-sombra); display: flex; flex-direction: column; }
+.hero-img, .nt-img, .lector-img { position: relative; background: linear-gradient(135deg, var(--c1, var(--ic-sec-otras)), var(--c2, #1E2430)); }
+.hero-img { aspect-ratio: 16 / 7; } .nt-img { aspect-ratio: 16 / 9; } .lector-img { aspect-ratio: 16 / 7; border-radius: 10px; overflow: hidden; margin-bottom: 1rem; }
+.hero-img img, .nt-img img, .lector-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sec-bolivia { --c1: #0B6E4F; --c2: #0E3B2E; } .sec-economia { --c1: #B7791F; --c2: #5A3C0F; } .sec-deportes { --c1: #1D6FB8; --c2: #10365C; }
+.sec-santa-cruz { --c1: #B83B4B; --c2: #5E1D26; } .sec-mundo { --c1: #6B4FA3; --c2: #342752; }
+.hero-texto { padding: 1.1rem 1.3rem 1.3rem; }
+.hero-titulo { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.2; margin: .5rem 0; }
+.hero-titulo a, .nt-titulo a { color: var(--bs-emphasis-color); text-decoration: none; }
+.hero-titulo a:hover, .nt-titulo a:hover { text-decoration: underline; }
+.hero-resumen { color: var(--bs-secondary-color); font-size: 1.02rem; margin-bottom: .9rem; }
+.ultimas { background: var(--ic-card); border: 1px solid var(--ic-borde); border-radius: 14px; padding: 1rem 1.1rem; box-shadow: var(--ic-sombra); align-self: start; }
+.ultimas h3 { font-size: 1.05rem; margin-bottom: .6rem; } .ultimas h3 .fa, .ultimas h3 svg { margin-right: .4rem; color: var(--bs-primary); }
+.ultimas ol { list-style: none; margin: 0; padding: 0; }
+.ultimas li { padding: .55rem 0; border-top: 1px solid var(--ic-borde); display: flex; flex-direction: column; gap: .1rem; }
+.ultimas li:first-child { border-top: 0; }
+.ultimas a { color: var(--bs-body-color); text-decoration: none; font-size: .95rem; line-height: 1.3; } .ultimas a:hover { text-decoration: underline; }
+.ul-hora { font-size: .75rem; color: var(--bs-secondary-color); }
+
+/* ---- tarjetas ---- */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.1rem; }
+.nt-card { background: var(--ic-card); border: 1px solid var(--ic-borde); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--ic-sombra); transition: transform .15s, border-color .15s; }
+.nt-card:hover { transform: translateY(-2px); border-color: var(--bs-primary); }
+.nt-body { padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .45rem; flex: 1; }
+.nt-etiquetas { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.insignia-sec { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; padding: .15rem .55rem; border-radius: 6px; color: #fff; background: var(--ic-sec-otras); }
+.insignia-sec.sec-bolivia { background: var(--ic-sec-bolivia); } .insignia-sec.sec-economia { background: var(--ic-sec-economia); }
+.insignia-sec.sec-deportes { background: var(--ic-sec-deportes); } .insignia-sec.sec-santa-cruz { background: var(--ic-sec-santa-cruz); }
+.insignia-sec.sec-mundo { background: var(--ic-sec-mundo); }
+[data-bs-theme="dark"] .insignia-sec { color: #10151B; }
+.nt-tema { font-size: .75rem; color: var(--bs-secondary-color); }
+.nt-titulo { font-size: 1.08rem; line-height: 1.28; margin: 0; }
+.nt-resumen { font-size: .9rem; color: var(--bs-secondary-color); margin: 0; flex: 1; }
+.nt-meta { font-size: .78rem; color: var(--bs-secondary-color); display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; }
+.nt-acciones { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .25rem; }
+.mas { text-align: center; margin: 1.5rem 0 .5rem; }
+.vacio { text-align: center; padding: 3rem 1rem; color: var(--bs-secondary-color); background: var(--ic-card); border: 1px dashed var(--ic-borde); border-radius: 14px; }
+.vacio .btn { margin-top: .75rem; }
+
+/* ---- tendencias y chips ---- */
+.tendencias { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: 0 0 1rem; }
+.tendencias-t { font-size: .85rem; font-weight: 600; margin-right: .25rem; color: var(--bs-secondary-color); }
+.chip { border: 1px solid var(--ic-borde); background: var(--ic-card); color: var(--bs-body-color); border-radius: 999px; padding: .25rem .8rem; font-size: .82rem; cursor: pointer; white-space: nowrap; }
+.chip:hover { border-color: var(--bs-primary); color: var(--bs-primary); }
+.pie-portal { margin: 2rem 0 5rem; font-size: .8rem; color: var(--bs-secondary-color); text-align: center; }
+
+/* ---- lector (ventana modal) ---- */
+.lector-resumen { font-size: 1.1rem; font-weight: 500; } .lector-extracto { font-family: Georgia, serif; line-height: 1.65; }
+
+/* ---- tablas DT y gráficos en modo oscuro ---- */
+.dataTables_wrapper, .dataTables_wrapper .dataTables_info, .dataTables_wrapper label { color: var(--bs-body-color) !important; }
+table.dataTable { background: transparent; } table.dataTable tbody tr { background: transparent !important; color: var(--bs-body-color); }
+table.dataTable.stripe tbody tr.odd, table.dataTable tbody tr:hover { background: var(--ic-suave) !important; }
+table.dataTable a { color: var(--bs-link-color); }
+.dataTables_wrapper .dataTables_paginate .paginate_button { color: var(--bs-body-color) !important; }
+.dataTables_wrapper select, .dataTables_wrapper input { background: var(--ic-card); color: var(--bs-body-color); border: 1px solid var(--ic-borde); border-radius: 6px; }
+
+/* ================= CHAT FLOTANTE ================= */
+.chat-fab { position: fixed; right: 20px; bottom: 20px; z-index: 1050; display: flex; align-items: center; gap: .6rem; border: 0; cursor: pointer;
+  background: var(--bs-primary); color: #fff; padding: .8rem 1.15rem .8rem .95rem; border-radius: 999px; font-weight: 600; font-size: .98rem;
+  box-shadow: 0 6px 22px rgba(0,0,0,.28); transition: transform .15s, opacity .15s; }
+[data-bs-theme="dark"] .chat-fab { color: #0E1318; }
+.chat-fab:hover { transform: translateY(-2px); } .chat-fab:focus-visible { outline: 3px solid var(--bs-primary-border-subtle, #9fd); outline-offset: 3px; }
+.chat-fab .fab-icono { font-size: 1.25rem; line-height: 1; }
+.chat-fab.pulso::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 0 var(--bs-primary); animation: pulso 2.4s ease-out 3; }
+@keyframes pulso { 0% { box-shadow: 0 0 0 0 rgba(11,110,79,.55); } 80%,100% { box-shadow: 0 0 0 16px rgba(11,110,79,0); } }
+.chat-widget.abierto .chat-fab { opacity: 0; pointer-events: none; transform: scale(.9); }
+.chat-burbuja { position: fixed; right: 24px; bottom: 82px; z-index: 1049; max-width: 270px; background: var(--ic-card); color: var(--bs-body-color);
+  border: 1px solid var(--ic-borde); border-radius: 14px 14px 4px 14px; padding: .7rem .9rem; font-size: .9rem; box-shadow: 0 8px 26px rgba(0,0,0,.25);
+  cursor: pointer; display: none; } .chat-burbuja.visible { display: block; animation: sube .3s ease-out; }
+@keyframes sube { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.chat-panel { position: fixed; right: 20px; bottom: 20px; z-index: 1060; width: var(--ic-chat-w); max-width: calc(100vw - 24px);
+  height: min(680px, calc(100vh - 40px)); display: none; flex-direction: column; background: var(--ic-card); color: var(--bs-body-color);
+  border: 1px solid var(--ic-borde); border-radius: 18px; overflow: hidden; box-shadow: 0 16px 50px rgba(0,0,0,.35); }
+.chat-widget.abierto .chat-panel { display: flex; animation: sube .2s ease-out; }
+.chat-cabecera { display: flex; align-items: center; gap: .7rem; padding: .75rem .9rem; background: var(--bs-primary); color: #fff; }
+[data-bs-theme="dark"] .chat-cabecera { color: #0E1318; }
+.chat-avatar { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.2); display: grid; place-items: center; font-size: 1.15rem; flex: none; }
+.chat-titulo { flex: 1; line-height: 1.15; min-width: 0; } .chat-titulo strong { display: block; } .chat-titulo small { opacity: .85; font-size: .74rem; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chat-cabecera .btn-cab { background: transparent; border: 0; color: inherit; width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; cursor: pointer; opacity: .9; }
+.chat-cabecera .btn-cab:hover { background: rgba(255,255,255,.2); }
+.chat-sugerencias { display: flex; gap: .4rem; overflow-x: auto; padding: .55rem .7rem; border-bottom: 1px solid var(--ic-borde); scrollbar-width: thin; flex: none; }
+.chat-sugerencias .chip { flex: none; }
+.chat-cuerpo { position: relative; flex: 1 1 0; min-height: 0; }
+.chat-cuerpo > * { position: absolute !important; inset: 0; width: 100% !important; max-width: none !important; height: 100% !important; }
+.chat-aviso { font-size: .68rem; color: var(--bs-secondary-color); text-align: center; padding: .3rem .6rem .45rem; border-top: 1px solid var(--ic-borde); flex: none; }
+@media (max-width: 576px) {
+  .chat-panel { inset: 0; right: 0; bottom: 0; width: 100vw; max-width: 100vw; height: 100dvh; border-radius: 0; }
+  .chat-fab .fab-texto { display: none; } .chat-fab { padding: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* ---- ajustes finos (v1.2) ---- */
+.pastillas .form-group, .pastillas .shiny-input-container { margin: 0 !important; width: auto; }
+.pastillas .radio-inline, .pastillas .shiny-options-group > * { padding-left: 0 !important; margin-left: 0 !important; }
+.hero-img:not(:has(img)) { aspect-ratio: 16 / 3; }          /* sin foto: franja de color, no un bloque enorme */
+[data-bs-theme="dark"] .btn-outline-primary { --bs-btn-color: #6FD3B0; --bs-btn-border-color: #3DBE92; --bs-btn-hover-bg: #3DBE92; --bs-btn-hover-border-color: #3DBE92; --bs-btn-hover-color: #0E1318; --bs-btn-active-bg: #3DBE92; --bs-btn-active-color: #0E1318; }
+[data-bs-theme="dark"] .btn-outline-secondary { --bs-btn-color: var(--bs-body-color); --bs-btn-border-color: #4A5361; --bs-btn-hover-bg: #2C323C; --bs-btn-hover-color: var(--bs-body-color); }
+[data-bs-theme="dark"] .btn-primary { --bs-btn-bg: #1F8F6B; --bs-btn-border-color: #1F8F6B; --bs-btn-hover-bg: #28A67E; --bs-btn-hover-border-color: #28A67E; }
+.portal-herramientas .btn { height: 38px; display: inline-flex; align-items: center; gap: .4rem; }
+.estado-act strong { font-weight: 600; }
+.portada-grid { align-items: start; }
+
+/* ---- barra de desplazamiento vertical del chat (v1.4): siempre visible y con buen contraste ---- */
+.chat-cuerpo shiny-chat-messages, .chat-cuerpo .chat-messages { overflow-y: auto !important; overscroll-behavior: contain; }
+.chat-cuerpo, .chat-cuerpo * { scrollbar-width: auto !important; scrollbar-color: var(--ic-scroll-thumb, #7a8794) var(--ic-scroll-track, transparent) !important; }
+.chat-cuerpo ::-webkit-scrollbar { display: block !important; width: 12px; height: 12px; }
+.chat-cuerpo ::-webkit-scrollbar-track { background: var(--ic-scroll-track, transparent); border-radius: 8px; }
+.chat-cuerpo ::-webkit-scrollbar-thumb { background: var(--ic-scroll-thumb, #7a8794); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+.chat-cuerpo ::-webkit-scrollbar-thumb:hover { background: var(--bs-primary); background-clip: content-box; }
+:root { --ic-scroll-thumb: #9aa5b1; --ic-scroll-track: rgba(128,128,128,.12); }
+[data-bs-theme="dark"] { --ic-scroll-thumb: #5f6b79; --ic-scroll-track: rgba(255,255,255,.06); }
+/* en la tabla de sugerencias (horizontal) también se ve bien */
+.chat-sugerencias { scrollbar-color: var(--ic-scroll-thumb) var(--ic-scroll-track); }
+
+/* ---- indicador "Pensando…" dentro del chat (v1.4) ---- */
+.chat-pensando { flex: none; display: flex; align-items: center; gap: .55rem; padding: .35rem .8rem; font-size: .76rem; color: var(--bs-secondary-color); border-top: 1px solid var(--ic-borde); }
+.chat-pensando[hidden] { display: none; }
+.chat-pensando .puntos { display: inline-flex; gap: 3px; }
+.chat-pensando .puntos span { width: 6px; height: 6px; border-radius: 50%; background: var(--bs-primary); animation: salto 1s infinite ease-in-out; }
+.chat-pensando .puntos span:nth-child(2) { animation-delay: .15s; } .chat-pensando .puntos span:nth-child(3) { animation-delay: .3s; }
+@keyframes salto { 0%, 80%, 100% { transform: translateY(0); opacity: .5; } 40% { transform: translateY(-4px); opacity: 1; } }

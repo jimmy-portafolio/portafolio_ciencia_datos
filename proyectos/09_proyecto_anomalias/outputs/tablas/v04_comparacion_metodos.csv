@@ -1,0 +1,8 @@
+comparacion,valor
+"Clásica vs robusta con megas (E1), correlación de Spearman",0.79
+"Clásica vs robusta (E2), correlación de Spearman",0.965
+"Clásica E1 vs robusta sin megas, correlación de Spearman",0.782
+"Top 5 %: clásica E1 vs robusta con megas (E1), Jaccard",0.34
+"Top 5 %: clásica E1 vs robusta sin megas, Jaccard",0.349
+"Top 5 %: clásica E1 vs clásica E2, Jaccard",0.14
+"Top 1 %: clásica E1 vs robusta sin megas, Jaccard",0.124

@@ -1,0 +1,5 @@
+variable,n_validos,n_ceros_excluidos,media,desvio_estandar,minimo,p01,p05,p25,mediana,p75,p95,p99,maximo,asimetria,curtosis_exceso,n_valores_distintos,limite_inferior_iqr,limite_superior_iqr,n_atipicos_globales_iqr
+oficial_compra,84181,0,7.6749,1.796,6.86,6.86,6.86,6.86,6.86,6.86,11.9,12.26,12.64,1.8068,1.3819,71,6.86,6.86,14714
+oficial_venta,84181,0,7.7575,1.7585,6.96,6.96,6.96,6.96,6.96,6.96,11.9,12.26,12.64,1.8105,1.3985,71,6.96,6.96,14714
+paralelo_compra,84180,1,11.72,2.0445,8.9,9.07,9.27,10.2,11.26,12.57,16.33,17.5,19.25,1.0922,0.6645,911,6.645,16.125,5378
+paralelo_venta,84180,1,11.6889,2.0248,8.84,9.03,9.23,10.18,11.22,12.51,16.27,17.41,18.9,1.0718,0.6294,891,6.685,16.005,5394

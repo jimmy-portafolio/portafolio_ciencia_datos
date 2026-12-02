@@ -1,0 +1,550 @@
+---
+pagetitle: "Detección de anomalías en el uso de internet"
+lang: es-BO
+params:
+  autor: "Jimmy Callisaya Canaza"
+  carrera: "Carrera de Informática"
+  facultad: "Facultad de Ciencias Puras y Naturales"
+  materia: "[Completar: materia]"
+  docente: "[Completar: docente]"
+  fecha: "Noviembre de 2026"
+output:
+  word_document:
+    reference_docx: plantilla_apa.docx
+    pandoc_args: ["--columns=20"]
+  html_document:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+    theme: flatly
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+# =============================================================================
+# informe/informe.Rmd  —  Informe del proyecto (v10)
+# Todas las cifras del texto se leen de outputs/tablas/ y de bitacora/: si se
+# vuelve a ejecutar el proyecto, el informe se actualiza solo.
+# Se genera con scripts/v10_informe.R (Word y HTML) o con "Knit" en RStudio.
+# =============================================================================
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+options(knitr.kable.NA = "—")
+library(here)
+es_word <- isTRUE(knitr::pandoc_to("docx"))
+
+# ---- Formato de números a la manera boliviana: 5.032 y 0,25 ----
+fmt <- function(x, d = 0) formatC(x, format = "f", digits = d, big.mark = ".", decimal.mark = ",")
+pct <- function(x, d = 1) paste0(fmt(x, d), " %")
+leer <- function(nombre) as.data.frame(readr::read_csv(here("outputs", "tablas", paste0(nombre, ".csv")), show_col_types = FALSE))
+
+# ---- Contadores de tablas y figuras (estilo APA 7) ----
+cont <- new.env(); cont$tab <- 0; cont$fig <- 0
+estilo <- function(nombre, ...) {
+  if (es_word) cat('\n::: {custom-style="', nombre, '"}\n', ..., '\n:::\n\n', sep = "")
+  else cat('\n', ..., '\n\n', sep = "")
+}
+# Pandoc reparte el ancho de las columnas según los guiones de la fila separadora.
+# Aquí se fijan para que cada columna tenga al menos el ancho de su encabezado.
+ajustar_anchos <- function(lineas) {
+  lineas <- as.character(lineas)
+  celdas <- lapply(lineas[-2], function(l) trimws(strsplit(sub("^\\|", "", sub("\\|$", "", l)), "|", fixed = TRUE)[[1]]))
+  nc <- length(celdas[[1]])
+  ancho <- vapply(seq_len(nc), function(j) {
+    cuerpo <- vapply(celdas[-1], function(r) nchar(r[j]), numeric(1))
+    max(nchar(celdas[[1]][j]) + 4, min(max(cuerpo, 1), 45) + 2)
+  }, numeric(1))
+  sep <- trimws(strsplit(sub("^\\|", "", sub("\\|$", "", lineas[2])), "|", fixed = TRUE)[[1]])
+  nuevo <- vapply(seq_len(nc), function(j) {
+    g <- strrep("-", ancho[j])
+    if (grepl("^:", sep[j])) g <- paste0(":", g)
+    if (grepl(":$", sep[j])) g <- paste0(g, ":")
+    g
+  }, character(1))
+  lineas[2] <- paste0("|", paste(nuevo, collapse = "|"), "|")
+  lineas
+}
+tabla_apa <- function(df, titulo, nota = NULL, digits = 2, alinear = NULL) {
+  cont$tab <- cont$tab + 1
+  if (es_word) { estilo("TituloTabla", "Tabla ", cont$tab); estilo("SubtituloTabla", titulo) }
+  else cat('\n**Tabla ', cont$tab, '**\n\n*', titulo, '*\n\n', sep = "")
+  cat(ajustar_anchos(knitr::kable(df, format = "pipe", digits = digits, row.names = FALSE, align = alinear,
+                                  format.args = list(big.mark = ".", decimal.mark = ",", scientific = FALSE))), sep = "\n")
+  cat("\n\n")
+  if (!is.null(nota)) estilo("NotaAPA", "*Nota.* ", nota) else cat("\n")
+}
+figura_apa <- function(archivo, titulo, nota = NULL, ancho = "90%") {
+  cont$fig <- cont$fig + 1
+  ruta <- here("outputs", "figuras", archivo)
+  stopifnot(file.exists(ruta))
+  if (es_word) { estilo("TituloTabla", "Figura ", cont$fig); estilo("SubtituloTabla", titulo) }
+  else cat('\n**Figura ', cont$fig, '**\n\n*', titulo, '*\n\n', sep = "")
+  cat('![](', ruta, '){width=', ancho, '}\n\n', sep = "")
+  if (!is.null(nota)) estilo("NotaAPA", "*Nota.* ", nota)
+}
+salto_pagina <- function() if (es_word) cat('\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n\n')
+
+# ---- Datos usados en el texto ----
+niv  <- leer("v08_niveles_de_confianza")
+nn   <- function(k) niv$n_filas[niv$nivel == k]
+cons <- as.data.frame(readr::read_csv(here("outputs", "anomalias_consenso.csv"), show_col_types = FALSE))
+bit  <- as.data.frame(readr::read_csv(here("bitacora", "bitacora.csv"), show_col_types = FALSE))
+dup  <- leer("v01_diagnostico_duplicados")
+esc  <- leer("v02_escenarios_resumen")
+asim <- leer("v02_asimetria_log1p")
+pca  <- leer("v02_pca_binarias_varianza")
+rep55 <- leer("v01_valores_repetidos"); rep55 <- rep55[rep55$alias == "megas" & rep55$valor == 55, ]
+conteo3 <- leer("v03_conteos_por_metodo")
+c3 <- function(v, m, e = "original") conteo3$n_marcadas[conteo3$variable == v & conteo3$metodo == m & conteo3$escala == e]
+efecto <- leer("v03_efecto_en_media")
+recom3 <- leer("v03_metodo_recomendado")
+r4  <- leer("v04_resumen_conteos")
+cr4 <- leer("v04_cruce_con_univariado")
+vp4 <- leer("v04_variable_principal")
+g5  <- leer("v05_resumen_gmm")
+cr5 <- leer("v05_cruce_con_v03_v04")
+bic <- leer("v05_curva_bic"); bic1 <- bic[bic$escenario == "E1", ]
+l6  <- leer("v06_resumen_conteos")
+cr6 <- leer("v06_cruce_con_v03_v04_v05")
+uj6 <- leer("v06_unicos_vs_jitter_E1"); uj <- function(txt) uj6$valor[grepl(txt, uj6$comparacion, fixed = TRUE)][1]
+st6 <- leer("v06_minpts_mas_estable"); st6e3 <- st6[st6$escenario == "E3", ]
+res7 <- leer("v07_conteo_residuos"); r7 <- res7[res7$umbral == 3, ]
+col7 <- leer("v07_colectivas_conteos")
+coh7 <- leer("v07_reglas_coherencia")
+cr7  <- leer("v07_cruce_con_v03_a_v06")
+res8 <- leer("v08_validacion_resumen")
+pr   <- function(m, t = 0.02) res8$pr_auc[res8$metodo == m & abs(res8$tasa - t) < 1e-9]
+f1   <- function(m, t = 0.02) res8$f1_5pct[res8$metodo == m & abs(res8$tasa - t) < 1e-9]
+tip8 <- leer("v08_validacion_por_tipo")
+rec  <- function(m, tp, t = 0.02) tip8$exhaustividad[tip8$metodo == m & tip8$tipo == tp & abs(tip8$tasa - t) < 1e-9]
+jac  <- leer("v08_acuerdo_jaccard"); jac_medio <- mean(jac$jaccard[jac$criterio_a != jac$criterio_b])
+glm8 <- leer("v08_regresion_pseudoetiquetas")
+conf <- leer("v08_matriz_confusion_media")
+n_filas <- nrow(cons)
+NOMBRE_MET <- c(uni = "Univariado (máx. |z|)", mv = "Mahalanobis", gmm = "GMM", lof = "LOF (Gower)", ctx = "Contextual (residuo)",
+                col = "Colectiva (perfil Si/No)", consenso = "Consenso (promedio)", consenso_2_votos = "Consenso (2 votos)")
+```
+
+```{r portada, results='asis'}
+if (es_word) {
+  estilo("PortadaInstitucion", "UNIVERSIDAD MAYOR DE SAN ANDRÉS")
+  estilo("PortadaInstitucion", toupper(params$facultad))
+  estilo("PortadaInstitucion", toupper(params$carrera))
+  estilo("PortadaTitulo", "Detección de anomalías en el uso de internet: un proyecto en R con consenso entre métodos, validación sintética y dashboard")
+  estilo("Portada", "**Autor:** ", params$autor)
+  estilo("Portada", "**Materia:** ", params$materia)
+  estilo("Portada", "**Docente:** ", params$docente)
+  estilo("Portada", "La Paz, Bolivia")
+  estilo("Portada", params$fecha)
+  salto_pagina()
+} else {
+  cat("# Detección de anomalías en el uso de internet\n\n",
+      "Universidad Mayor de San Andrés · ", params$facultad, " · ", params$carrera, "\n\n",
+      "**Autor:** ", params$autor, " · **Materia:** ", params$materia, " · **Docente:** ", params$docente, " · ", params$fecha, "\n\n", sep = "")
+}
+```
+
+```{r indice, results='asis'}
+if (es_word) {
+  estilo("TituloTabla", "Índice")
+  cat('\n```{=openxml}\n<w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\o "1-2" \\h \\z \\u </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>Haga clic derecho aquí y elija «Actualizar campo» para generar el índice.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>\n```\n\n')
+  salto_pagina()
+}
+```
+
+# 1. Resumen ejecutivo
+
+Este informe documenta un proyecto de detección de anomalías en R sobre `r fmt(n_filas)` boletas de un cuestionario de uso de internet (4 variables numéricas y 10 actividades Sí/No, sin valores perdidos). El trabajo siguió la metodología CRISP-DM y se construyó en `r nrow(bit)` versiones registradas, cada una con su script guardado e inalterable en la bitácora.
+
+Se aplicaron seis familias de métodos: reglas univariadas, distancia de Mahalanobis, mezclas gaussianas, factor de atipicidad local (LOF), un modelo contextual con reglas de coherencia y detección colectiva de perfiles Sí/No raros. Como cada método encuentra filas distintas (el acuerdo medio entre criterios, medido con el índice de Jaccard, fue de `r fmt(jac_medio, 3)`), se combinaron en un consenso: una fila se marca con confianza alta si la señalan 3 o más de 7 criterios.
+
+**Resultados principales.**
+
+- `r fmt(nn("alta"))` filas (`r pct(100 * nn("alta") / n_filas)`) quedaron con confianza alta, `r fmt(nn("media"))` con media, `r fmt(nn("baja"))` con baja y `r fmt(nn("ninguna"))` sin ningún voto. Ninguna fila se eliminó: el resultado es una lista priorizada para revisar.
+- No existen etiquetas reales de anomalías. Por eso se validó con anomalías sintéticas de tres tipos (globales, contextuales y colectivas). Con 2 % de anomalías inyectadas, la mejor PR-AUC fue la de Mahalanobis (`r fmt(pr("mv"), 3)`), seguida del consenso por promedio (`r fmt(pr("consenso"), 3)`).
+- Cada método se especializa: el univariado y Mahalanobis encuentran las anomalías globales, el contextual y la mezcla gaussiana las contextuales, y solo la regla colectiva encuentra parte de las colectivas (`r fmt(rec("col", "C_colectiva"), 2)` de exhaustividad). El consenso por promedio las diluye; el voto de 2 criterios conserva mejor la exhaustividad (F1 de `r fmt(f1("consenso_2_votos"), 3)` frente a `r fmt(f1("consenso"), 3)`).
+- El 54,3 % de las filas declara 55 megas. Se desconoce su significado y puede ser un código por defecto. Se marcó, pero no se borró.
+
+**Limitaciones centrales.** La validación mide qué tan bien se encuentran anomalías diseñadas por el autor, no anomalías reales; las filas reales con anomalías verdaderas cuentan como falsos positivos, así que la precisión es un mínimo; y una fila marcada no es necesariamente un error: puede ser un dato válido pero raro.
+
+```{r salto1, results='asis'}
+salto_pagina()
+```
+
+# 2. Introducción
+
+## 2.1. Contexto y problema
+
+Una anomalía es una observación que se comporta de forma distinta a la mayoría de los datos. Puede ser un error de captura, un caso poco frecuente pero válido o la señal de algo que merece atención. Detectarlas antes de modelar evita que unos pocos valores extremos distorsionen promedios y modelos, y permite decidir con criterio qué hacer con ellos (Chandola et al., 2009).
+
+El dataset de este proyecto (`dataset_limpio.csv`) tiene `r fmt(n_filas)` filas, una por boleta. El origen exacto de los datos no está documentado en el proyecto; los nombres de las columnas (q038, q039, ..., q125) indican que provienen de un cuestionario sobre servicios y uso de internet.
+
+## 2.2. Objetivos
+
+**Objetivo general.** Identificar y priorizar filas atípicas del dataset con varios métodos de detección, combinarlos en un consenso y validar el procedimiento con anomalías sintéticas, dejando el trabajo reproducible y documentado.
+
+**Objetivos específicos.**
+
+1. Diagnosticar la calidad de los datos y preparar tres escenarios de análisis (E1, E2 y E3).
+2. Aplicar métodos univariados, multivariados, basados en mezclas, en densidad local, contextuales y colectivos.
+3. Combinar los métodos en una puntuación de consenso y un nivel de confianza por votos.
+4. Validar el consenso con anomalías sintéticas y medir qué tipo de anomalía encuentra cada método.
+5. Construir un dashboard interactivo y una bitácora con el script de cada versión.
+
+## 2.3. Alcance
+
+El proyecto no pretende decidir qué filas son errores. Entrega una lista priorizada, con la explicación de qué criterio marcó cada fila, para que una persona que conozca el cuestionario decida.
+
+# 3. Marco teórico
+
+## 3.1. Tipos de anomalías
+
+Chandola et al. (2009) distinguen tres tipos. Una anomalía **puntual** es un valor aislado que se aparta del resto, como un pago mensual extremadamente alto. Una anomalía **contextual** es normal en general pero rara en su contexto: un pago bajo es habitual, pero no para una conexión con muchos megas. Una anomalía **colectiva** es un conjunto de observaciones que, juntas, forman un patrón raro aunque cada valor por separado parezca normal, por ejemplo, un perfil con casi todas las actividades en «Sí».
+
+## 3.2. Métodos usados
+
+**Reglas univariadas.** La regla de Tukey (1977) marca valores fuera de los límites formados por los cuartiles más 1,5 (o 3) veces el rango intercuartílico (IQR). La puntuación z mide cuántas desviaciones estándar se aleja un valor de la media; su versión robusta usa la mediana y la MAD. La prueba de Grubbs (1969) contrasta si el valor más extremo es atípico bajo normalidad.
+
+**Distancia de Mahalanobis.** Mide la distancia de una fila al centro de los datos teniendo en cuenta la correlación entre variables (Mahalanobis, 1936). Bajo normalidad multivariada, su cuadrado sigue una distribución χ². La versión robusta estima el centro y la covarianza con el determinante de covarianza mínimo (MCD) para que las anomalías no contaminen la estimación (Rousseeuw & Van Driessen, 1999).
+
+**Mezclas gaussianas (GMM).** Modelan los datos como una combinación de grupos gaussianos. El número de grupos se elige con el criterio de información bayesiano (BIC), y las filas con menor densidad bajo el modelo son las más raras (Scrucca et al., 2016).
+
+**Factor de atipicidad local (LOF).** Compara la densidad local de una fila con la de sus vecinas más cercanas; valores cercanos a 1 indican densidad similar y valores altos, aislamiento (Breunig et al., 2000). Con variables numéricas y categóricas a la vez se usa la distancia de Gower (Gower, 1971).
+
+**DBSCAN.** Agrupa por densidad y deja como ruido a las filas que no pertenecen a ningún grupo denso (Ester et al., 1996; Hahsler et al., 2019).
+
+## 3.3. Evaluación sin etiquetas
+
+Cuando no se conocen las anomalías reales, una forma de evaluar es inyectar anomalías sintéticas y medir cuántas encuentra cada método. Como las anomalías son pocas, la curva de precisión-exhaustividad (PR-AUC) es más informativa que la ROC-AUC (Saito & Rehmsmeier, 2015).
+
+## 3.4. Metodología CRISP-DM
+
+CRISP-DM organiza un proyecto de minería de datos en fases: comprensión del negocio, comprensión de los datos, preparación, modelado, evaluación y despliegue (Wirth & Hipp, 2000). Este informe sigue esa estructura (sección 5.2).
+
+# 4. Datos utilizados
+
+## 4.1. Descripción
+
+El dataset contiene `r fmt(n_filas)` filas y 15 columnas: un identificador (`id_boleta`), 4 variables numéricas y 10 variables Sí/No. No hay valores perdidos.
+
+```{r tab-variables, results='asis'}
+num <- leer("v01_resumen_numericas")
+etq <- c(pago = "Pago mensual por internet (Bs)", megas = "Megas consumidos", dias_int = "Días de internet por semana", dias_redes = "Días de redes sociales por semana")
+t1 <- data.frame(Variable = unname(etq[num$alias]), Mínimo = num$minimo, Mediana = num$mediana, Media = num$media, `Desv. est.` = num$desv_est, Máximo = num$maximo, check.names = FALSE)
+tabla_apa(t1, "Variables numéricas del dataset", "Bs = bolivianos. Las columnas originales son q038, q039, q043 y q102.", digits = 1)
+```
+
+```{r tab-binarias, results='asis'}
+bin <- leer("v01_resumen_binarias")
+t2 <- data.frame(Actividad = bin$alias, `Respondió Sí (n)` = bin$n_si, `Respondió Sí (%)` = bin$pct_si, check.names = FALSE)
+tabla_apa(t2, "Actividades Sí/No: frecuencia de respuestas «Sí»", "Redes sociales (94,3 %) y correo electrónico (51,7 %) son las actividades más frecuentes; las demás van del 4,8 % al 21 %.", digits = 1)
+```
+
+## 4.2. Calidad de los datos
+
+El diagnóstico de la versión v01 encontró tres características que condicionan todo el análisis:
+
+- **Filas repetidas.** `r fmt(dup$filas_duplicadas)` filas (`r pct(dup$pct_duplicadas)`) son copias exactas de otra; hay `r fmt(dup$perfiles_unicos)` perfiles distintos y el más repetido aparece `r dup$max_repeticion` veces. Esto afecta a los métodos basados en vecinos (sección 7.4).
+- **El valor 55 en megas.** `r fmt(rep55$n)` filas (`r pct(rep55$pct)`) declaran 55 megas. El resto de valores más frecuentes son 60 (19,2 %) y 50 (5,4 %). El significado de 55 no se pudo confirmar.
+- **Variables discretas.** Los días por semana solo toman valores de 0 a 7 (o 1 a 7), por lo que las reglas univariadas casi no marcan nada en ellas.
+
+```{r fig-megas, results='asis'}
+figura_apa("v01_megas_valores_repetidos.png", "Valores más repetidos de megas consumidos", "El valor 55 concentra más de la mitad de las filas.", "85%")
+```
+
+## 4.3. Preparación y escenarios
+
+Para que los métodos sean comparables se prepararon tres escenarios (versión v02). Pago y megas tienen asimetría positiva (`r fmt(asim$asimetria_original[1], 2)` y `r fmt(asim$asimetria_original[2], 2)`), por lo que se transformaron con log(1 + x); la asimetría bajó a `r fmt(asim$asimetria_log1p[1], 2)` y `r fmt(asim$asimetria_log1p[2], 2)`.
+
+```{r tab-escenarios, results='asis'}
+t3 <- data.frame(Escenario = esc$escenario, Descripción = esc$descripcion, `Perfiles únicos` = esc$n_perfiles_unicos, Dimensiones = esc$n_dimensiones, check.names = FALSE)
+tabla_apa(t3, "Escenarios de análisis", "E1: 4 variables numéricas. E2: E1 más 8 componentes principales de las binarias. E3: 14 variables con distancia de Gower, solo para LOF.", digits = 0)
+```
+
+# 5. Metodología
+
+## 5.1. Principios de trabajo
+
+- **Reproducibilidad:** una sola semilla (123), rutas relativas con el paquete `here` y todos los parámetros en `R/00_config.R`.
+- **Versionado:** cada fase es una versión (v01, v02, ...) con su script. La bitácora guarda una copia inmutable, su huella md5, los cambios, las decisiones, los resultados y los problemas encontrados. Las correcciones no sobrescriben: se registran como versión nueva (v07.1).
+- **Honestidad de los resultados:** las cifras reportadas salen de las tablas generadas por el código; cuando algo falló o tiene un límite, se anota en la bitácora.
+- **Nada se elimina:** los métodos marcan filas; no las borran.
+
+## 5.2. Fases CRISP-DM y versiones
+
+```{r tab-fases, results='asis'}
+fase <- c(v01 = "Comprensión de los datos", v02 = "Preparación de los datos", v03 = "Modelado", v04 = "Modelado", v05 = "Modelado",
+          v06 = "Modelado", v07 = "Modelado", v07.1 = "Modelado (corrección)", v08 = "Evaluación", v09 = "Despliegue", v10 = "Despliegue")
+t4 <- data.frame(Versión = bit$version, `Fase CRISP-DM` = unname(fase[bit$version]), Contenido = bit$titulo, `Líneas de código` = bit$n_lineas, check.names = FALSE)
+tabla_apa(t4, "Versiones del proyecto y su fase CRISP-DM", "La fase de comprensión del negocio corresponde a los objetivos de la sección 2.2 y se definió antes de la v01.", digits = 0)
+```
+
+## 5.3. Criterios de marca
+
+Cada método marca las filas con un criterio fijado de antemano. Los umbrales por defecto siguen el apunte de clase del tema Anomalías y se ajustaron cuando los datos lo exigieron (por ejemplo, Tukey en megas, sección 7.1). Los criterios de cada método y el criterio de consenso se resumen en la Tabla 5.
+
+```{r tab-criterios, results='asis'}
+t5 <- data.frame(
+  Método = c("Univariado", "Mahalanobis", "GMM", "LOF", "Contextual", "Coherencia", "Colectiva", "Consenso"),
+  `Criterio de marca` = c("Tukey 1,5·IQR (pago con ambas escalas; megas sin el 55); días no aplican",
+                          "Distancia clásica (E1) en el 5 % superior",
+                          "G = 3 grupos (E1); 5 % de menor densidad",
+                          "LOF con Gower (E3), minPts = 30; 5 % superior",
+                          "Residuo robusto de log(pago) con |r| > 3",
+                          "Reglas lógicas fuertes (R1 con brecha ≥ 3 días, R2, R3, R4)",
+                          "Perfil Si/No raro, o ruido y grupos pequeños de DBSCAN",
+                          "3 o más votos de 7 criterios = confianza alta"),
+  check.names = FALSE)
+tabla_apa(t5, "Criterio de marca de cada método", "El detalle de cada criterio está en la bitácora (versiones v03 a v08).")
+```
+
+## 5.4. Validación con anomalías sintéticas
+
+En la versión v08 se agregaron al dataset filas sintéticas, sin modificar las reales, de tres tipos repartidos por igual: **A (global)**, con pago y megas muy altos; **B (contextual)**, con pago bajo y megas altos; y **C (colectiva)**, con 8 a 10 actividades en «Sí». Se probaron tasas de 1, 2 y 5 % con 5 repeticiones cada una, y cada método marca su 5 % superior. Las métricas son PR-AUC, ROC-AUC, precisión, exhaustividad y F1.
+
+# 6. Desarrollo del proyecto
+
+## 6.1. Versiones v01 y v02: datos
+
+La v01 cargó el dataset, verificó que todos los hallazgos del apunte coincidieran con los datos (`r fmt(sum(leer("v01_hallazgos_verificados")$coincide))` de `r fmt(nrow(leer("v01_hallazgos_verificados")))`) y diagnosticó filas repetidas y valores repetidos. La v02 exploró las distribuciones y correlaciones, transformó pago y megas, y construyó los escenarios E1, E2 y E3. Las 10 variables Sí/No se resumieron en 8 componentes principales que explican el `r pct(pca$pct_acumulado[pca$componente == "PC8"], 0)` de la varianza.
+
+## 6.2. Versión v03: métodos univariados
+
+Se aplicaron la regla de Tukey, el z y el z robusto, con la escala original y con log(1 + x). La prueba de Grubbs se hizo con su propia implementación en R base, porque el paquete `outliers` no estaba disponible.
+
+## 6.3. Versión v04: Mahalanobis
+
+Se calcularon distancias clásicas y robustas (MCD) en E1 y E2, y también sin la variable megas, para medir cuánto influye el 55.
+
+## 6.4. Versión v05: mezclas gaussianas
+
+Se ajustaron mezclas con `mclust`, usando una distribución previa para estabilizar los ajustes, y se eligió el número de grupos con la regla del codo sobre el BIC.
+
+## 6.5. Versión v06: LOF
+
+Se calculó LOF sobre perfiles únicos, para que las filas idénticas no se tomen entre sí como vecinas, en los tres escenarios y con cinco valores de minPts (5, 10, 20, 30 y 50). Se eligió minPts = 30 en E3 por ser el valor más estable entre sí (Jaccard medio de `r fmt(st6e3$jaccard_medio_con_otros[st6e3$minPts == 30], 2)`).
+
+## 6.6. Versión v07 (y v07.1): contextuales y colectivas
+
+Se ajustó una regresión robusta de log(pago) sobre megas, días y actividades; se definieron cuatro reglas de coherencia, y se buscaron perfiles Sí/No poco frecuentes y grupos pequeños con DBSCAN ponderado por la frecuencia de cada perfil. La v07.1 corrigió el tamaño del archivo de modelos, que ocupaba 33 MB porque los objetos `lm` arrastraban su entorno; se guardaron solo los coeficientes (804 bytes).
+
+## 6.7. Versión v08: consenso y validación
+
+Se combinaron los seis métodos en una puntuación de consenso (promedio de percentiles), se contaron los votos de los siete criterios y se validó con anomalías sintéticas. Antes de validar se comprobó que la función de puntuación reproduce las puntuaciones de v04 a v07 (diferencia máxima inferior a 0,0001).
+
+## 6.8. Versiones v09 y v10: despliegue
+
+La v09 construyó un dashboard Shiny con 11 pestañas que permite mover umbrales, filtrar y descargar filas, e incluye la bitácora con el script de cada versión. La v10 generó este informe, el README y el script que ejecuta todo el proyecto.
+
+# 7. Resultados
+
+## 7.1. Métodos univariados
+
+En pago, la regla de Tukey 1,5·IQR marcó `r c3("pago", "tukey_1_5")` filas (`r c3("pago", "tukey_3")` con 3·IQR), todas con pagos altos. En megas ocurre un problema: como más de la mitad de las filas vale 55, el IQR es solo 5 y Tukey marca `r fmt(c3("megas", "tukey_1_5"))` filas (el 20,8 %), y el z robusto no se puede calcular porque la MAD es 0. Se decidió calcular los cuartiles de megas sin el 55; con eso el límite superior sube a 1.160 y se marcan `r recom3$n_marcadas[recom3$variable == "megas"]` filas. Los días por semana, al ser discretos, no tienen anomalías univariadas, y las pocas filas con |z| > 2 en días de redes son personas que declaran no usar redes, que es coherente.
+
+```{r fig-v03, results='asis'}
+figura_apa("v03_megas_umbrales.png", "Límite superior de megas según cada método", "Con Tukey estándar el límite superior es 67,5 megas porque el IQR es 5; sin el 55 sube a 1.160.", "85%")
+```
+
+Las filas atípicas de megas influyen mucho en el promedio: sin ellas, la media baja un `r pct(abs(efecto$cambio_pct_media[efecto$variable == "megas"]))`, mientras que la mediana no cambia.
+
+## 7.2. Distancia de Mahalanobis
+
+La distancia clásica en E1 marcó `r r4$n_chi_0975[r4$metodo == "clasica_E1"]` filas sobre el corte χ² de 0,975, frente a las `r r4$n_esperado_0975_si_normal[r4$metodo == "clasica_E1"]` que se esperarían si los datos fueran normales: los datos no lo son, y por eso se usaron percentiles (5 % superior = `r r4$n_percentil_95[r4$metodo == "clasica_E1"]` filas) en lugar del corte teórico. La versión robusta (MCD) se degeneró: marcó `r fmt(r4$n_chi_0975[r4$metodo == "robusta_E1"])` filas sobre el mismo corte, porque más de la mitad de las filas vale 55 y la dispersión robusta de megas es casi nula, lo que dispara las distancias. Por eso se recomendó la distancia clásica.
+
+De las `r cr4$n_filas[1]` filas marcadas, `r cr4$n_filas[2]` (`r pct(cr4$pct_de_marcadas_mv[2])`) también eran atípicas univariadas y `r cr4$n_filas[3]` solo se ven en conjunto. La variable que más contribuye es megas (`r pct(vp4$pct[vp4$variable_principal == "megas_log"], 0)` de las filas marcadas).
+
+```{r fig-v04, results='asis'}
+figura_apa("v04_clasica_vs_robusta.png", "Distancia de Mahalanobis clásica frente a robusta", "La versión robusta se degenera por la concentración de valores en 55 megas.", "80%")
+```
+
+## 7.3. Mezclas gaussianas
+
+En E1 la regla del codo eligió G = `r g5$G_codo[g5$escenario == "E1"]` grupos; el BIC sigue mejorando de forma irregular hasta G = `r g5$G_mejor_bic[g5$escenario == "E1"]`, pero con una mejora relativa de solo `r pct(100 * bic1$mejora_rel_vs_anterior[bic1$G == 4], 1)` al pasar de 3 a 4 grupos. Se marcó el 5 % de menor densidad (`r g5$n_densidad_p5[g5$escenario == "E1"]` filas). De ellas, `r cr5$n_filas[2]` también son atípicas univariadas, `r cr5$n_filas[3]` fueron marcadas por Mahalanobis y `r cr5$n_filas[4]` solo por la mezcla gaussiana.
+
+```{r fig-v05, results='asis'}
+figura_apa("v05_curva_bic.png", "Curva BIC según el número de grupos", "El codo se ubica en G = 3 en el escenario E1.", "80%")
+```
+
+## 7.4. LOF
+
+Con la distancia de Gower (E3, minPts = 30), LOF marcó `r cr6$n_filas[1]` filas, y `r pct(cr6$pct_de_marcadas_lof[5])` de ellas no fueron marcadas por ningún otro método, es decir, LOF señala un tipo de rareza distinto (perfiles Sí/No poco comunes junto con valores numéricos). Un hallazgo técnico importante es el tratamiento de las filas repetidas: calcular LOF sobre perfiles únicos o sobre los datos con un pequeño ruido (*jitter*) da resultados muy distintos (correlación de Spearman de `r fmt(uj("Spearman"), 3)`), y con jitter el LOF máximo se dispara a `r fmt(uj("LOF máximo: con jitter"), 0)` frente a `r fmt(uj("LOF máximo: perfiles únicos"), 1)`. Se mantuvieron los perfiles únicos, porque el jitter inventa distancias que no existen en los datos.
+
+```{r fig-v06, results='asis'}
+figura_apa("v06_estabilidad_minpts.png", "Estabilidad de LOF según minPts", "Entre más alto el valor, más coinciden las filas marcadas entre distintos valores de minPts.", "85%")
+```
+
+## 7.5. Anomalías contextuales y colectivas
+
+**Contextuales.** Con un umbral de |r| > 3, el modelo robusto marcó `r r7$filas_rlm` filas, de las cuales `r r7$rlm_pago_menor_al_esperado` pagan menos de lo esperado para sus megas y días, y `r r7$rlm_pago_mayor_al_esperado` pagan más.
+
+**Coherencia.** `r fmt(coh7$filas[1])` filas (`r pct(coh7$pct_filas[1])`) declaran más días de redes que de internet (R1), lo que es lógicamente raro; `r fmt(coh7$filas[2])` tienen una brecha de 3 días o más. La unión de las reglas fuertes marca `r fmt(coh7$filas[6])` filas (`r pct(coh7$pct_filas[6])`).
+
+**Colectivas.** `r fmt(col7$filas[1])` filas tienen un perfil Sí/No que aparece 2 veces o menos, y DBSCAN (Gower, eps = 0,08, minPts = 5) dejó `r fmt(col7$filas[3])` filas como ruido (`r fmt(col7$filas[5])` incluyendo los grupos pequeños).
+
+```{r fig-v07, results='asis'}
+figura_apa("v07_pago_vs_megas_contextuales.png", "Anomalías contextuales: pago frente a megas", "Las filas marcadas son pagos raros para el nivel de megas consumido.", "85%")
+```
+
+## 7.6. Consenso
+
+La Tabla 6 resume los niveles de confianza. Los criterios coinciden poco entre sí (Jaccard medio de `r fmt(jac_medio, 3)`); esto es esperado, porque cada método define la rareza de otra manera, y justifica el uso del consenso.
+
+```{r tab-niveles, results='asis'}
+t6 <- data.frame(Nivel = c("Alta (3 o más votos)", "Media (2 votos)", "Baja (1 voto)", "Ninguna (0 votos)"), Filas = niv$n_filas, `% de las filas` = niv$pct_filas, check.names = FALSE)
+tabla_apa(t6, "Nivel de confianza de las filas según el número de criterios que las marcan", "Son 7 criterios: univariado, Mahalanobis, GMM, LOF, contextual, coherencia y colectiva.", digits = 1)
+```
+
+```{r fig-v08a, results='asis'}
+figura_apa("v08_distribucion_votos.png", "Cuántos criterios marcan cada fila", "Las barras rojas corresponden a la confianza alta.", "80%")
+figura_apa("v08_acuerdo_criterios.png", "Acuerdo entre criterios (índice de Jaccard)", "Valores bajos indican que cada criterio encuentra filas distintas.", "80%")
+```
+
+```{r tab-top, results='asis'}
+top <- head(cons[order(cons$rango_consenso), c("rango_consenso", "id_boleta", "pago", "megas", "dias_int", "dias_redes", "n_votos")], 10)
+top$id_boleta <- as.character(top$id_boleta)
+names(top) <- c("Rango", "id_boleta", "Pago", "Megas", "Días internet", "Días redes", "Votos")
+tabla_apa(top, "Las 10 filas más extremas según el consenso", paste0("La lista completa de ", fmt(n_filas), " filas está en outputs/anomalias_consenso.csv."), digits = 0)
+```
+
+## 7.7. Validación con anomalías sintéticas
+
+```{r tab-validacion, results='asis'}
+orden <- c("mv", "consenso", "uni", "gmm", "ctx", "lof", "col")
+t7 <- data.frame(Método = unname(NOMBRE_MET[orden]), `PR-AUC` = sapply(orden, pr), `ROC-AUC` = sapply(orden, function(m) res8$roc_auc[res8$metodo == m & abs(res8$tasa - 0.02) < 1e-9]),
+                 `F1` = sapply(orden, f1), check.names = FALSE)
+t7 <- rbind(t7, data.frame(Método = NOMBRE_MET[["consenso_2_votos"]], `PR-AUC` = NA, `ROC-AUC` = NA, F1 = f1("consenso_2_votos"), check.names = FALSE))
+tabla_apa(t7, "Desempeño de cada método con 2 % de anomalías sintéticas", "Media de 5 repeticiones. PR-AUC y ROC-AUC miden el orden completo; F1 mide el 5 % superior de cada método. Con una base de 2 % de anomalías, una PR-AUC al azar sería cercana a 0,02.", digits = 3)
+```
+
+```{r fig-v08b, results='asis'}
+figura_apa("v08_validacion_pr_auc.png", "PR-AUC por método y tasa de anomalías inyectadas", "Barras: media de 5 repeticiones; líneas: desviación estándar.", "90%")
+figura_apa("v08_exhaustividad_por_tipo.png", "Fracción de cada tipo de anomalía que encuentra cada método", "Se marca el 5 % superior de cada puntuación; inyección del 2 %.", "85%")
+```
+
+La Figura 10 muestra la especialización de los métodos. Las anomalías globales (A) las encuentran casi por completo el univariado (`r fmt(rec("uni", "A_global"), 2)`) y Mahalanobis (`r fmt(rec("mv", "A_global"), 2)`); las contextuales (B), el residuo contextual (`r fmt(rec("ctx", "B_contextual"), 2)`) y la mezcla gaussiana (`r fmt(rec("gmm", "B_contextual"), 2)`); y las colectivas (C), solo la regla colectiva encuentra una parte (`r fmt(rec("col", "C_colectiva"), 2)`). LOF con Gower rindió casi como el azar (PR-AUC de `r fmt(pr("lof"), 3)`, exhaustividad entre `r fmt(min(rec("lof", "A_global"), rec("lof", "B_contextual"), rec("lof", "C_colectiva")), 2)` y `r fmt(max(rec("lof", "A_global"), rec("lof", "B_contextual"), rec("lof", "C_colectiva")), 2)`). Se comprobó que no es un error de inyección: la distancia de Gower reparte el peso entre 14 variables, de modo que los extremos numéricos pesan poco, y las filas reales más raras ya tienen un LOF mayor que las sintéticas.
+
+## 7.8. Descripción de las filas marcadas
+
+Para describir qué caracteriza a las filas marcadas por el consenso (3 o más votos) se ajustó una regresión logística. Su AUC con validación cruzada de 5 pliegues fue de 0,871, pero la regresión es circular: la marca sale de las mismas variables, así que describe a las filas marcadas, no valida la detección. Las variables con efecto más claro fueron `megas_log` (razón de momios de `r fmt(glm8$razon_de_momios[glm8$variable == "megas_log"], 2)`, es decir, más megas aumenta mucho la probabilidad de ser marcada) y `redes` (`r fmt(glm8$razon_de_momios[glm8$variable == "redes"], 2)`: quienes usan redes sociales tienen menos probabilidad de ser marcadas).
+
+# 8. Discusión
+
+**Cada método ve algo distinto.** El acuerdo medio entre criterios es bajo (`r fmt(jac_medio, 3)`) y la validación muestra por qué: los métodos están especializados. Ningún método detecta los tres tipos de anomalía, lo que respalda usar varios.
+
+**El consenso por promedio no superó al mejor método individual.** Con 2 % de anomalías, Mahalanobis obtuvo una PR-AUC de `r fmt(pr("mv"), 3)` frente a `r fmt(pr("consenso"), 3)` del consenso. Sin embargo, el consenso es más robusto: no depende de que el método elegido sea el adecuado para el tipo de anomalía. El voto de 2 criterios mejora la exhaustividad (`r fmt(conf$VP[conf$metodo == "consenso_2_votos"] / (conf$VP[conf$metodo == "consenso_2_votos"] + conf$FN[conf$metodo == "consenso_2_votos"]), 2)` de las sintéticas encontradas) a cambio de más falsos positivos.
+
+**El valor 55 condiciona el análisis.** Hace que Tukey marque una de cada cinco filas, anula el z robusto de megas e inestabiliza la distancia robusta. Se trató con decisiones explícitas (cuartiles sin el 55, distancia clásica), pero la solución definitiva depende de saber qué significa.
+
+**Las filas repetidas importan.** El `r pct(dup$pct_duplicadas)` de las filas son copias; si no se trabaja con perfiles únicos, LOF y DBSCAN producen resultados engañosos.
+
+**Anomalía no es error.** Un plan de 5.000 megas puede ser legítimo. El dashboard permite filtrar por criterio y ver qué voto sostiene cada marca para que una persona con conocimiento del cuestionario decida.
+
+## 8.1. Limitaciones
+
+1. No hay etiquetas reales de anomalías: toda la validación es sintética y mide la capacidad de encontrar anomalías diseñadas por el autor, que son una elección propia.
+2. Las filas reales pueden contener anomalías verdaderas; en la validación cuentan como falsos positivos, por lo que la precisión medida es un mínimo.
+3. El univariado de la validación usa el máximo |z| y no la regla exacta de la v03; la validación tampoco recalcula DBSCAN ni las reglas de coherencia.
+4. Se usó una sola base de datos, un solo diseño de anomalías sintéticas, y valores fijos de G (3) y minPts (30).
+5. La regresión sobre las filas marcadas es circular y solo describe.
+6. No hubo revisión por una persona experta en el cuestionario.
+7. El origen del dataset y el significado del 55 en megas no están documentados.
+
+# 9. Conclusiones y recomendaciones
+
+## 9.1. Conclusiones
+
+1. Se construyó un proceso reproducible de detección de anomalías en R, con `r nrow(bit)` versiones registradas e inalterables y un dashboard interactivo.
+2. De las `r fmt(n_filas)` filas, `r fmt(nn("alta"))` tienen confianza alta (3 o más de 7 criterios), `r fmt(nn("media"))` media y `r fmt(nn("baja"))` baja; `r fmt(nn("ninguna"))` no fueron marcadas.
+3. Ningún método es suficiente solo: cada uno encuentra un tipo de anomalía distinto, y los criterios coinciden poco entre sí.
+4. En la validación sintética, Mahalanobis fue el mejor método individual (PR-AUC `r fmt(pr("mv"), 3)` con 2 % de anomalías), y el voto de 2 criterios obtuvo el mejor F1 (`r fmt(f1("consenso_2_votos"), 3)`).
+5. Las anomalías colectivas son las más difíciles de encontrar: ningún método superó una exhaustividad de `r fmt(rec("col", "C_colectiva"), 2)`.
+
+## 9.2. Recomendaciones
+
+1. **Confirmar el significado de 55 megas** con quien conozca el cuestionario. Si es un código por defecto, debería tratarse como dato faltante y repetirse el análisis.
+2. **Revisar manualmente las `r fmt(nn("alta"))` filas de confianza alta** y una muestra de las de confianza media, con apoyo del dashboard, antes de decidir si se corrigen o se conservan.
+3. **No eliminar filas** solo por estar marcadas: usar el nivel de confianza como prioridad de revisión.
+4. **Conseguir etiquetas reales**, aunque sean pocas (por ejemplo, las filas que la persona experta confirme como error), para validar y ajustar los pesos del consenso.
+5. **Repetir la validación con otros diseños de anomalías sintéticas** y con otros valores de G y minPts, para medir cuánto cambian las conclusiones.
+6. **Probar LOF con pesos distintos en la distancia de Gower** (más peso a las variables numéricas) antes de descartarlo.
+7. **Mantener la bitácora:** cualquier cambio debe registrarse como versión nueva.
+
+# 10. Bibliografía y anexos
+
+## 10.1. Bibliografía
+
+```{r referencias, results='asis'}
+refs <- c(
+  "Breunig, M. M., Kriegel, H.-P., Ng, R. T., & Sander, J. (2000). LOF: Identifying density-based local outliers. *ACM SIGMOD Record, 29*(2), 93–104. https://doi.org/10.1145/335191.335388",
+  "Chandola, V., Banerjee, A., & Kumar, V. (2009). Anomaly detection: A survey. *ACM Computing Surveys, 41*(3), 1–58. https://doi.org/10.1145/1541880.1541882",
+  "Ester, M., Kriegel, H.-P., Sander, J., & Xu, X. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. En *Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD-96)* (pp. 226–231). AAAI Press.",
+  "Gower, J. C. (1971). A general coefficient of similarity and some of its properties. *Biometrics, 27*(4), 857–871. https://doi.org/10.2307/2528823",
+  "Grubbs, F. E. (1969). Procedures for detecting outlying observations in samples. *Technometrics, 11*(1), 1–21. https://doi.org/10.1080/00401706.1969.10490657",
+  "Hahsler, M., Piekenbrock, M., & Doran, D. (2019). dbscan: Fast density-based clustering with R. *Journal of Statistical Software, 91*(1), 1–30. https://doi.org/10.18637/jss.v091.i01",
+  "Mahalanobis, P. C. (1936). On the generalised distance in statistics. *Proceedings of the National Institute of Sciences of India, 2*(1), 49–55.",
+  "R Core Team. (2024). *R: A language and environment for statistical computing* (Versión 4.3.3) [Software]. R Foundation for Statistical Computing. https://www.R-project.org/",
+  "Rousseeuw, P. J., & Van Driessen, K. (1999). A fast algorithm for the minimum covariance determinant estimator. *Technometrics, 41*(3), 212–223. https://doi.org/10.1080/00401706.1999.10485670",
+  "Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLOS ONE, 10*(3), Artículo e0118432. https://doi.org/10.1371/journal.pone.0118432",
+  "Scrucca, L., Fop, M., Murphy, T. B., & Raftery, A. E. (2016). mclust 5: Clustering, classification and density estimation using Gaussian finite mixture models. *The R Journal, 8*(1), 289–317. https://doi.org/10.32614/RJ-2016-021",
+  "Tukey, J. W. (1977). *Exploratory data analysis*. Addison-Wesley.",
+  "Wirth, R., & Hipp, J. (2000). CRISP-DM: Towards a standard process model for data mining. En *Proceedings of the 4th International Conference on the Practical Applications of Knowledge Discovery and Data Mining* (pp. 29–39). Practical Application Company.",
+  "[Completar: docente]. (s. f.). *Anomalías* [Apunte de clase]. Universidad Mayor de San Andrés, Carrera de Informática."
+)
+for (r in refs) estilo("Referencia", r)
+```
+
+## 10.2. Anexo A. Control de versiones (bitácora)
+
+```{r anexo-bitacora, results='asis'}
+ta <- data.frame(Versión = bit$version, Fecha = bit$fecha_hora, Título = bit$titulo, Líneas = bit$n_lineas, `+` = bit$lineas_anadidas, `-` = bit$lineas_eliminadas, check.names = FALSE)
+tabla_apa(ta, "Versiones registradas en la bitácora", "Cada versión tiene su script en bitacora/versiones/ y su huella md5 en bitacora.csv. La columna + son las líneas añadidas y - las eliminadas respecto a la versión anterior.", digits = 0)
+```
+
+## 10.3. Anexo B. Estructura del proyecto
+
+```
+proyecto_anomalias/
+├── proyecto_anomalias.Rproj    abrir siempre con este archivo
+├── README.md                   guía de uso
+├── ejecutar_dashboard.R        abre el dashboard
+├── R/                          configuración y funciones
+├── scripts/                    un script por versión + 00_ejecutar_todo.R
+├── data/raw/                   dataset original (solo lectura)
+├── data/processed/             datos preparados y escenarios
+├── outputs/tablas, figuras, modelos/
+├── outputs/anomalias_consenso.csv   resultado final por fila
+├── bitacora/                   bitácora y scripts inmutables
+├── dashboard/                  aplicación Shiny autosuficiente
+└── informe/                    este informe y su plantilla
+```
+
+## 10.4. Anexo C. Cómo reproducir
+
+1. Abrir `proyecto_anomalias.Rproj` en RStudio.
+2. Ejecutar `scripts/00_ejecutar_todo.R`: corre todas las versiones en orden, regenera el dashboard y el informe, y verifica la bitácora.
+3. Abrir el dashboard con `shiny::runApp("dashboard")`.
+
+## 10.5. Anexo D. Entorno de ejecución
+
+```{r sesion, results='asis'}
+v <- function(p) as.character(utils::packageVersion(p))
+paquetes <- c("mclust", "dbscan", "cluster", "robustbase", "rrcov", "MASS", "ggplot2", "shiny", "bslib", "plotly", "DT", "rmarkdown", "knitr")
+disp <- paquetes[vapply(paquetes, requireNamespace, logical(1), quietly = TRUE)]
+tv <- data.frame(Componente = c("R", disp), Versión = c(paste(R.version$major, R.version$minor, sep = "."), vapply(disp, v, character(1))))
+tabla_apa(tv, "Versiones de R y de los paquetes principales", "Semilla única: 123. La información completa de cada versión está en bitacora/versiones/vNN_sessioninfo.txt.", digits = 0)
+```
+
+## 10.6. Anexo E. Glosario
+
+- **Anomalía (atípico):** observación que se aparta del patrón de la mayoría.
+- **IQR:** rango intercuartílico, la distancia entre el primer y el tercer cuartil.
+- **MAD:** mediana de las desviaciones absolutas respecto a la mediana; es una medida de dispersión robusta.
+- **Mahalanobis:** distancia que considera la correlación entre variables.
+- **MCD:** estimador robusto de centro y covarianza (determinante de covarianza mínimo).
+- **BIC:** criterio para elegir el número de grupos de una mezcla gaussiana.
+- **LOF:** factor de atipicidad local; cerca de 1 es normal y alto significa aislamiento.
+- **Distancia de Gower:** distancia para variables numéricas y categóricas a la vez.
+- **PR-AUC:** área bajo la curva de precisión-exhaustividad; se prefiere a la ROC-AUC cuando las anomalías son pocas.
+- **Exhaustividad:** porcentaje de las anomalías reales que el método encuentra.
+- **Falso positivo:** fila marcada que no es una anomalía.
+- **Jaccard:** acuerdo entre dos conjuntos de filas marcadas, de 0 (ninguna en común) a 1 (idénticos).

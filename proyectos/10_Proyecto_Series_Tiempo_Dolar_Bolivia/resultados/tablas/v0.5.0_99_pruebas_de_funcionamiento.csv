@@ -1,0 +1,30 @@
+prueba,estado
+serie_temporal.csv NO fue modificada por este script (MD5 igual al inicial),CORRECTO
+La serie usable es continua y sin valores ausentes,CORRECTO
+Las tres particiones suman el total de días y están en orden cronológico,CORRECTO
+Las particiones respetan los porcentajes configurados (±1 día),CORRECTO
+Los modelos se ajustaron SOLO con el entrenamiento (todas las series guardadas miden n_ent y terminan antes de la validación),CORRECTO
+ARIMA y SARIMA usaron exactamente las observaciones del entrenamiento,CORRECTO
+Se ajustaron todos los modelos esperados y cada uno tiene etiqueta y ficha,CORRECTO
+Naive: los valores ajustados son el día anterior (comprobado a mano),CORRECTO
+Naive estacional: los valores ajustados son los de hace PERIODO_ESTACIONAL días,CORRECTO
+Medias móviles: los ajustados coinciden con un cálculo a mano (bucle),CORRECTO
+Medias móviles: el pronóstico es el promedio de los últimos k días,CORRECTO
+Naive: el pronóstico es el último valor observado,CORRECTO
+RMSE dentro de la muestra del Naive coincide con la fórmula calculada a mano,CORRECTO
+Todos los modelos se comparan sobre la misma ventana de días,CORRECTO
+ARIMA: la rejilla tiene una fila por combinación y todos los ajustes convergieron,CORRECTO
+"ARIMA y ETS: un modelo elegido por escala, dentro del umbral de AICc y el más simple de ese grupo; hay un único menor AICc",CORRECTO
+ΔAICc nunca es negativo y vale 0 para el mejor de cada escala,CORRECTO
+AICc del ARIMA elegido coincide con la fórmula calculada a mano,CORRECTO
+SARIMA: incluye parte estacional con el período configurado,CORRECTO
+Los valores ajustados de las variantes en logaritmo están en Bs (cercanos a lo observado),CORRECTO
+Ljung-Box (rezago 7) de los residuos del ARIMA coincide con la fórmula calculada a mano,CORRECTO
+Jarque-Bera de los residuos del ARIMA coincide con tseries::jarque.bera.test,CORRECTO
+Tablas de residuos sin valores ausentes y con p-valores entre 0 y 1,CORRECTO
+Prueba de humo: cada modelo pronostica el horizonte completo con intervalos coherentes,CORRECTO
+Los pronósticos de las variantes en logaritmo son positivos,CORRECTO
+El ancho del intervalo del Naive y del ARIMA no decrece con el horizonte,CORRECTO
+Los modelos se guardaron en disco y se pueden volver a leer,CORRECTO
+Se generaron los 7 gráficos y existen en disco,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

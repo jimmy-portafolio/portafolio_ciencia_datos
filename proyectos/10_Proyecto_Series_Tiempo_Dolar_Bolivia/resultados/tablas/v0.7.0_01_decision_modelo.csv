@@ -1,0 +1,10 @@
+posicion_validacion,modelo,etiqueta,puntaje_validacion,horizontes_significativos_validacion,puntaje_prueba,horizontes_significativos_prueba,rol_en_el_pronostico,motivo
+1,arima,ARIMA,0.9805,0,0.9706,1,alternativa,Mejor puntaje numérico en validación pero sin mejora respaldada; se muestra como alternativa documentada
+2,sarima,SARIMA,0.9814,0,0.9703,1,comparación,Solo comparación
+3,ets_log,ETS (log),0.9818,0,1.0809,0,comparación,Solo comparación
+4,ets,ETS,0.9823,0,1.0748,0,comparación,Solo comparación
+5,arima_log,ARIMA (log),0.9824,0,0.9759,1,comparación,Solo comparación
+6,naive,Naive,1,,1,,principal,Recomendado por la regla de la v0.6.0: ningún modelo superó al Naive de forma respaldada en validación
+7,media_movil_7,Media móvil 7 d,1.2644,0,1.1369,0,comparación,Solo comparación
+8,naive_estacional,Naive estacional (7),1.3308,0,1.3399,0,comparación,Solo comparación
+9,media_movil_30,Media móvil 30 d,1.7967,0,1.5088,0,comparación,Solo comparación

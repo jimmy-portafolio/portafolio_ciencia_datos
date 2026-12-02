@@ -1,0 +1,26 @@
+rango_consenso,id_boleta,pago,megas,dias_int,dias_redes,score_consenso,n_votos,metodos_que_marcan
+1,17219,5,400,2,2,0.98404,6,univariado + Mahalanobis + GMM + contextual + coherencia + colectiva
+2,17484,5,400,3,2,0.98291,6,univariado + Mahalanobis + GMM + contextual + coherencia + colectiva
+3,1413,6,55,7,5,0.97731,5,univariado + Mahalanobis + GMM + LOF + contextual
+3,11411,6,55,7,5,0.97731,5,univariado + Mahalanobis + GMM + LOF + contextual
+5,11497,5,55,5,0,0.9715,4,univariado + Mahalanobis + GMM + contextual
+6,17417,4,55,6,7,0.95221,4,univariado + Mahalanobis + GMM + contextual
+7,15325,150,60,7,0,0.94258,3,Mahalanobis + GMM + colectiva
+8,1829,40,2000,4,4,0.94126,5,univariado + Mahalanobis + GMM + coherencia + colectiva
+9,8406,2,60,7,5,0.93185,4,univariado + Mahalanobis + GMM + contextual
+10,11356,2,55,7,5,0.93155,4,univariado + Mahalanobis + GMM + contextual
+11,11891,201,60,1,1,0.92649,4,univariado + LOF + contextual + coherencia
+12,1231,20,300,2,7,0.91938,5,Mahalanobis + GMM + contextual + coherencia + colectiva
+13,59,200,20,7,7,0.91855,3,univariado + GMM + colectiva
+14,15332,20,60,6,0,0.91736,1,Mahalanobis
+15,1203,20,500,5,6,0.91677,3,GMM + LOF + contextual
+16,1445,2,60,7,7,0.91388,4,univariado + Mahalanobis + GMM + contextual
+16,11323,2,60,7,7,0.91388,4,univariado + Mahalanobis + GMM + contextual
+18,15001,15,99,7,7,0.912,1,GMM
+19,17431,50,260,7,0,0.91142,2,Mahalanobis + GMM
+20,17466,280,55,7,5,0.90829,2,univariado + colectiva
+21,9096,250,30,7,7,0.9082,2,univariado + GMM
+22,15176,200,2000,7,0,0.90741,5,univariado + Mahalanobis + GMM + LOF + colectiva
+23,9116,300,55,6,5,0.9062,3,univariado + contextual + colectiva
+24,10984,15,50,6,6,0.90618,0,
+25,10999,250,1700,7,0,0.90511,3,univariado + Mahalanobis + GMM

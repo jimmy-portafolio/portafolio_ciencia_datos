@@ -1,0 +1,6 @@
+variable,etiqueta,fecha_inicio,valor_inicio,fecha_fin,valor_fin,cambio_absoluto_bs,cambio_porcentual,maximo,fecha_maximo,minimo,fecha_minimo,media,mediana,desv_estandar,coef_variacion_pct,pendiente_lineal_bs_por_dia,r2_lineal
+oficial_compra,Oficial - compra,2024-07-22,6.86,2026-11-26,11.86,5,72.8863,12.64,2026-09-09,6.86,2024-07-22,7.6914,6.86,1.8113,23.5493,0.0048,0.4368
+oficial_venta,Oficial - venta,2024-07-22,6.96,2026-11-26,11.86,4.9,70.4023,12.64,2026-09-09,6.96,2024-07-22,7.7736,6.96,1.7735,22.8148,0.0047,0.4365
+paralelo_compra,Paralelo - compra,2024-07-22,10.19,2026-11-26,12.02,1.83,17.9588,17.9,2025-05-15,9.01,2026-01-29,11.5434,11.2,1.8787,16.275,-0.0015,0.0388
+paralelo_venta,Paralelo - venta,2024-07-22,10.14,2026-11-26,12.06,1.92,18.9349,17.74,2025-05-16,8.96,2026-01-29,11.5198,11.18,1.8658,16.1968,-0.0013,0.0321
+paralelo_punto_medio,Paralelo - punto medio,2024-07-22,10.175,2026-11-26,12.04,1.865,18.3292,17.8325,2025-05-15,8.985,2026-01-29,11.5316,11.185,1.8722,16.2357,-0.0014,0.0354

@@ -1,0 +1,13 @@
+serie,muestra,n,prueba,hipotesis_nula,estadistico,rezagos,p_valor,aviso_p,decision
+nivel (paralelo punto medio),entrenamiento (n = 601),601,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-1.1415,8,0.9159,"p >= 0,10 (límite de la tabla)",No rechaza la raíz unitaria
+nivel (paralelo punto medio),entrenamiento (n = 601),601,KPSS (nivel),estacionaria alrededor de un nivel,1.6454,6,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+nivel (paralelo punto medio),entrenamiento (n = 601),601,KPSS (tendencia),estacionaria alrededor de una tendencia,1.646,6,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+primera diferencia (Bs),entrenamiento (n = 601),600,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-10.1957,8,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la raíz unitaria
+primera diferencia (Bs),entrenamiento (n = 601),600,KPSS (nivel),estacionaria alrededor de un nivel,0.2888,6,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad
+primera diferencia (Bs),entrenamiento (n = 601),600,KPSS (tendencia),estacionaria alrededor de una tendencia,0.0807,6,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad
+logaritmo del nivel,entrenamiento (n = 601),601,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-1.0872,8,0.9246,"p >= 0,10 (límite de la tabla)",No rechaza la raíz unitaria
+logaritmo del nivel,entrenamiento (n = 601),601,KPSS (nivel),estacionaria alrededor de un nivel,1.7452,6,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+logaritmo del nivel,entrenamiento (n = 601),601,KPSS (tendencia),estacionaria alrededor de una tendencia,1.7165,6,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la estacionariedad
+retorno logarítmico (%),entrenamiento (n = 601),600,ADF (con constante y tendencia),raíz unitaria (no estacionaria),-10.4233,8,0.01,"p <= 0,01 (límite de la tabla)",Rechaza la raíz unitaria
+retorno logarítmico (%),entrenamiento (n = 601),600,KPSS (nivel),estacionaria alrededor de un nivel,0.3198,6,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad
+retorno logarítmico (%),entrenamiento (n = 601),600,KPSS (tendencia),estacionaria alrededor de una tendencia,0.0759,6,0.1,"p >= 0,10 (límite de la tabla)",No rechaza la estacionariedad

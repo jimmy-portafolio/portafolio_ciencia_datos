@@ -1,0 +1,5 @@
+variable,metodo_recomendado,n_marcadas,justificacion
+pago,"Tukey 1,5 (escala original o log1p)",114,Tukey en escala original marca pagos altos; en log1p marca pagos muy bajos. Son filas distintas y ambas se revisan.
+megas,"Tukey 1,5 con cuartiles sin el 55",273,"El Tukey normal tiene un IQR de 5 y marca como atípico todo lo que pase de 67,5; sin el 55 el límite superior sube a 1160."
+dias_int,Ninguno,0,Variable discreta de 1 a 7: Tukey y z no marcan ninguna fila.
+dias_redes,Ninguno,0,|z| > 2 solo marca a quienes declaran 0 días porque no usan redes (q099 = No): no es una anomalía.

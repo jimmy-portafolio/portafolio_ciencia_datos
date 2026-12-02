@@ -1,0 +1,24 @@
+prueba,estado
+serie_temporal.csv NO fue modificada por este script (MD5 igual al inicial),CORRECTO
+La serie usable es continua (todos los días consecutivos),CORRECTO
+Las tres particiones suman el total de días y están en orden cronológico,CORRECTO
+Las particiones respetan los porcentajes configurados (±1 día),CORRECTO
+La muestra de inferencia no incluye días de validación ni de prueba (si BASE_INFERENCIA = entrenamiento),CORRECTO
+La primera diferencia tiene un dato menos que el nivel,CORRECTO
+Estadístico KPSS (nivel) de la tabla coincide con la fórmula calculada a mano,CORRECTO
+Estadístico de Ljung-Box (rezago 7) coincide con la fórmula calculada a mano,CORRECTO
+ACF y PACF están entre -1 y 1,CORRECTO
+El primer valor de la PACF coincide con el primero de la ACF (de cada serie),CORRECTO
+Las tablas de pruebas tienen p-valores entre 0 y 1,CORRECTO
+Cada serie tiene un veredicto de estacionariedad,CORRECTO
+STL: tendencia + componente estacional + residuo reconstruye la serie,CORRECTO
+Fuerzas de tendencia y de estacionalidad están entre 0 y 1,CORRECTO
+Efecto del día de la semana: los 7 días tienen datos (suma de n = datos de la diferencia),CORRECTO
+Puntos de quiebre: la suma de cuadrados baja al aumentar el número de quiebres,CORRECTO
+Puntos de quiebre: ordenados y con segmentos del tamaño mínimo,CORRECTO
+Puntos de quiebre: hay un BIC por cada número de quiebres y el elegido es el de menor BIC,CORRECTO
+Variabilidad por nivel: los tres tramos suman los datos de la diferencia,CORRECTO
+Normalidad: asimetría y curtosis calculadas para ambas series,CORRECTO
+Se generaron los 11 gráficos y existen en disco,CORRECTO
+Los encabezados de la serie diaria están en español,CORRECTO
+Versión del proyecto en config.R es igual o posterior a la del script,CORRECTO

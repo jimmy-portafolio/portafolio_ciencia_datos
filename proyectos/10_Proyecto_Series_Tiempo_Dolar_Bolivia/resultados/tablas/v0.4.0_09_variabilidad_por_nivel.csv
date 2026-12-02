@@ -1,0 +1,4 @@
+muestra,tercil,n,nivel_min,nivel_medio,nivel_max,desv_diferencia_bs,media_abs_diferencia_bs,desv_retorno_log_pct
+entrenamiento (n = 601),1,200,8.985,9.9075,10.625,0.1089,0.0537,1.0924
+entrenamiento (n = 601),2,200,10.63,11.3313,12.4825,0.2151,0.0898,1.8349
+entrenamiento (n = 601),3,200,12.505,14.2568,17.8325,0.1999,0.1016,1.3654

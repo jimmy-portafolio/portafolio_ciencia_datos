@@ -1,0 +1,7 @@
+metodo,dimension,n_chi_0975,n_chi_0999,n_esperado_0975_si_normal,n_esperado_0999_si_normal,n_percentil_95,n_percentil_99,corte_percentil_95,corte_percentil_99
+clasica_E1,4,240,32,126,5,252,51,10.993,16.244
+robusta_E1,4,1261,1118,126,5,252,51,4021.574,5500.299
+clasica_E2,12,718,236,126,5,252,50,32.269,43.897
+robusta_E2,12,1568,1276,126,5,252,51,200674.73,200978.381
+clasica_E1_sin_megas,3,168,13,126,5,252,47,7.85,13.529
+robusta_E1_sin_megas,3,789,479,126,5,251,49,23.202,55.747
