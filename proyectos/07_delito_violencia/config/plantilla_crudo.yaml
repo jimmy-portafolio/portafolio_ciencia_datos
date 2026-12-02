@@ -1,0 +1,80 @@
+# =============================================================================
+# PLANTILLA YAML  ->  DATASET CRUDO  (aún sin preprocesar)
+# =============================================================================
+# CÓMO USARLA
+#   1. Copia el archivo a config/mi_dataset.yaml
+#   2. Cambia SOLO lo marcado con (CAMBIAR): la ruta y el nombre del proyecto.
+#   3. Ejecuta:  python main.py --config config/mi_dataset.yaml
+#   4. Revisa el dashboard (outputs/reports/eda_dashboard.html) y recién entonces
+#      descomenta las líneas de la sección "AJUSTES SEGÚN LO QUE VEAS" (abajo).
+#
+# Funciona con cualquier dataset sin tocar nada más: todo lo que no escribas aquí se
+# toma de config/default.yaml. Si ya tienes el dataset limpio, usa plantilla_limpio.yaml.
+#
+# QUÉ HACE DIFERENTE UN YAML CRUDO
+#   - La validación está APAGADA: no se detiene por datos sucios; los reporta.
+#   - Valores tipo "N/D" o "NS/NR" se leen como nulos.
+#   - Las columnas 100 % vacías se omiten solas (y quedan listadas en el reporte).
+#   - Las fechas se detectan solas; nada se corrige ni se borra del archivo original.
+# =============================================================================
+
+project:
+  name: "EDA dataset crudo"            # (CAMBIAR) nombre que aparece en los reportes
+  version: "1.0.0"
+
+dataset:
+  path: "data/raw/MI_ARCHIVO.csv"      # (CAMBIAR) ruta de tu archivo (csv, xlsx o parquet)
+  format: "csv"                        # (CAMBIAR si no es csv) csv | xlsx | parquet
+  csv_options:
+    separator: ","                     # si todo sale en UNA sola columna, prueba ";" o "\t"
+    encoding: "utf-8"                  # si salen símbolos raros (Ã±), prueba "latin-1"
+    decimal: "."                       # si los decimales usan coma (12,50), pon ","
+    # Textos que significan "sin dato": se leen como nulo en TODAS las columnas.
+    # Lista estándar para datos crudos; quita o agrega según lo que veas en tu archivo.
+    na_values: ["N/D", "ND", "S/D", "NS/NR", "NSNR", "N/A", "n/a", "-", "--", "?", "null", "NULL"]
+
+# --- Validación APAGADA: primero se diagnostica, después se decide qué corregir ---
+validation:
+  enabled: false
+
+analysis:
+  skip_empty_columns: true             # omite columnas 100 % vacías (no hace falta saber cuáles son)
+
+  # (opcional) Identificadores o texto libre que NO se deben analizar. Descomenta tras la 1.ª corrida.
+  # exclude_columns: [id, nombre, correo]
+
+  # (opcional) Columna(s) que deberían ser únicas: detecta ids repetidos.
+  # duplicates:
+  #   key_columns: [id]
+
+  datetime:
+    autodetect: true                   # detecta solas las columnas de fecha escritas como texto
+    # (opcional) Fuerza columnas de fecha que no se detectaron. NUNCA van en coerce_columns.
+    # date_columns: [fecha]
+    # (opcional) Evolución por: D día | W semana | M mes | Y año
+    # time_resolution: "M"
+
+  numeric:
+    outlier_method: "iqr"              # outliers por rango intercuartílico
+    iqr_factor: 1.5                    # súbelo a 3 si la serie tiene tendencia o colas largas
+    # (opcional) SOLO columnas numéricas escritas como texto sucio ("cincuenta", "Bs 120,50").
+    # Lo no convertible queda nulo en la copia y se documenta; el archivo original no cambia.
+    # coerce_columns: [edad, precio]
+
+  correlation:
+    method: "spearman"                 # más robusto que pearson cuando hay valores raros
+
+# NOTA: las líneas "(opcional)" se descomentan DESPUÉS de revisar la 1.ª corrida.
+# Los nombres deben coincidir EXACTO con la cabecera. Si pones uno que no existe, la
+# plantilla avisa en el log y sigue (solo key_columns falla con un mensaje claro).
+
+# --- Dashboard interactivo (se genera solo, se adapta a cualquier dataset) ---
+dashboard:
+  enabled: true
+  title: "EDA dataset crudo"           # (CAMBIAR) título del dashboard
+  # (opcional) Pestaña "Series de tiempo": aparece sola si hay una columna de fecha y una numérica.
+  # Descomenta SOLO si quieres cambiar algo (ver todas las opciones en default.yaml):
+  # time_series:
+  #   columns: [col_numerica_1, col_numerica_2]   # qué variables graficar (vacío = las primeras)
+  #   max_points: 1000                            # baja el número si el HTML pesa mucho
+  #   enabled: false                              # false = ocultar la pestaña

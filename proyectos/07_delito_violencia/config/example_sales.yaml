@@ -1,0 +1,97 @@
+# =============================================================================
+# Ejemplo realista: dataset de ventas (e-commerce)
+#
+# Solo se declara lo que cambia respecto a config/default.yaml; el resto se
+# hereda automáticamente. Uso:
+#   python main.py --config config/example_sales.yaml
+#
+# Columnas esperadas del dataset:
+#   order_id, customer_id, order_date, product_category, product_name,
+#   quantity, unit_price, total_amount, region, payment_method
+# =============================================================================
+
+project:
+  name: "EDA - Ventas"
+  version: "1.0.0"
+
+dataset:
+  path: "data/samples/sales_sample.csv"
+  format: "csv"
+  csv_options:
+    separator: ","
+    encoding: "utf-8"
+    decimal: "."
+
+validation:
+  enabled: true
+  required_columns:
+    - order_id
+    - customer_id
+    - order_date
+    - product_category
+    - product_name
+    - quantity
+    - unit_price
+    - total_amount
+    - region
+    - payment_method
+  forbidden_columns:
+    - password
+    - credit_card_number
+  expected_types:
+    order_id: int
+    customer_id: int
+    quantity: int
+    unit_price: numeric
+    total_amount: numeric
+    region: str
+    payment_method: str
+  # 20% por defecto; payment_method puede tener más nulos (medios de pago aún no registrados)
+  max_missing_percentage:
+    default: 20
+    payment_method: 30
+  numeric_ranges:
+    quantity: {min: 1, max: 1000}
+    unit_price: {min: 0}
+    total_amount: {min: 0}
+  allowed_categories:
+    region: [Norte, Sur, Este, Oeste, Centro]
+    payment_method: [Tarjeta de crédito, Tarjeta de débito, Efectivo, Transferencia, PayPal]
+  # key_columns: [order_id]   # descomenta para EXIGIR que order_id no se repita (el ejemplo tiene duplicados a propósito)
+  # date_columns: [order_date] # descomenta para EXIGIR que todas las fechas sean válidas
+
+analysis:
+  # Los identificadores no tienen sentido como variables numéricas
+  exclude_columns: [order_id, customer_id]
+  duplicates:
+    key_columns: [order_id]
+  numeric:
+    outlier_method: "iqr"
+    iqr_factor: 1.5
+    zscore_enabled: true
+  categorical:
+    max_categories_to_plot: 15
+    rare_category_threshold: 0.02
+  datetime:
+    date_columns: [order_date]
+    time_resolution: "M"
+  correlation:
+    method: "pearson"
+    high_correlation_threshold: 0.7
+  findings:
+    missing_warning_percentage: 2     # en ventas, incluso 2% de nulos merece atención
+    duplicate_warning_percentage: 1
+
+outputs:
+  save_csv_tables: true
+  generate_html_report: true
+  generate_markdown_report: true
+
+profiling:
+  enabled: false
+  minimal: true
+  output_file: "outputs/reports/ydata_profile.html"
+
+logging:
+  level: "INFO"
+  log_file: "outputs/eda.log"

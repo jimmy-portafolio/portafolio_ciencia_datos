@@ -1,0 +1,301 @@
+id_pedido,cliente,correo,fecha_pedido,ciudad,edad,cantidad,precio_unitario_bs,canal,total_bs
+1246,Cliente 011,cliente7@correo.com,2024-01-02,Santa Cruz,73,7,127.54,WhatsApp,892.78
+1173,Cliente 092,cliente52@correo.com,2024-01-02,Oruro,33,5,191.48,Web,957.4
+1245,Cliente 075,cliente99@correo.com,2024-01-02,Sucre,29,2,161.21,Web,322.42
+1107,Cliente 093,cliente52@correo.com,2024-01-03,La Paz,26,3,165.84,WhatsApp,497.52
+1201,Cliente 044,cliente14@correo.com,2024-01-04,Santa Cruz,33,7,197.67,Tienda,1383.69
+1239,Cliente 037,cliente65@correo.com,2024-01-05,Cochabamba,18,7,79.21,Web,554.47
+1190,Cliente 036,cliente73@correo.com,2024-01-05,Sucre,23,7,275.41,Tienda,1927.87
+1289,Cliente 065,cliente100@correo.com,2024-01-06,Santa Cruz,44,3,79.36,Web,238.08
+1221,Cliente 016,cliente43@correo.com,2024-01-08,La Paz,23,3,135.3,Tienda,405.9
+1230,Cliente 022,cliente110@correo.com,2024-01-10,Santa Cruz,23,3,120.91,Tienda,362.73
+1187,Cliente 020,cliente40@correo.com,2024-01-11,Cochabamba,42,6,85.33,Tienda,511.98
+1244,Cliente 078,cliente21@correo.com,2024-01-12,La Paz,19,6,150.09,Web,900.54
+1063,Cliente 044,cliente27@correo.com,2024-01-12,La Paz,32,6,43.31,Web,259.86
+1270,Cliente 071,cliente68@correo.com,2024-01-14,Oruro,29,3,138.24,Tienda,414.72
+1211,Cliente 032,cliente119@correo.com,2024-01-15,La Paz,37,4,32.59,WhatsApp,130.36
+1217,Cliente 010,cliente105@correo.com,2024-01-15,Cochabamba,54,3,99.32,Tienda,297.96
+1099,Cliente 076,cliente34@correo.com,2024-01-17,Cochabamba,66,6,93.89,Web,563.34
+1298,Cliente 053,cliente93@correo.com,2024-01-18,Santa Cruz,28,7,56.24,Tienda,393.68
+1248,Cliente 050,cliente71@correo.com,2024-01-18,Santa Cruz,39,4,164.59,Web,658.36
+1287,Cliente 020,cliente83@correo.com,2024-01-18,La Paz,29,6,158.1,WhatsApp,948.6
+1258,Cliente 013,cliente105@correo.com,2024-01-19,Cochabamba,52,6,83.58,Web,501.48
+1019,Cliente 100,cliente112@correo.com,2024-01-21,La Paz,46,1,118.69,WhatsApp,118.69
+1059,Cliente 089,cliente11@correo.com,2024-01-24,Santa Cruz,,4,229.99,Web,919.96
+1299,Cliente 034,cliente75@correo.com,2024-01-24,Cochabamba,45,6,91.85,Web,551.1
+1078,Cliente 028,cliente89@correo.com,2024-01-28,Oruro,63,7,52.76,Web,369.32
+1281,Cliente 033,cliente12@correo.com,2024-01-29,La Paz,20,6,94.35,Web,566.1
+1153,Cliente 110,cliente60@correo.com,2024-01-29,Sucre,20,1,100.83,Tienda,100.83
+1128,Cliente 092,cliente96@correo.com,2024-01-29,Santa Cruz,51,1,236.03,Tienda,236.03
+1095,Cliente 107,cliente86@correo.com,2024-01-30,La Paz,58,1,95.64,WhatsApp,95.64
+1226,Cliente 037,cliente37@correo.com,2024-01-30,Santa Cruz,62,4,68.9,WhatsApp,275.6
+1191,Cliente 082,cliente112@correo.com,2024-02-01,Cochabamba,62,4,119.85,Tienda,479.4
+1074,Cliente 016,cliente45@correo.com,2024-02-01,Santa Cruz,64,7,64.14,WhatsApp,448.98
+1100,Cliente 017,cliente37@correo.com,2024-02-01,Santa Cruz,58,3,68.31,Web,204.93
+1291,Cliente 097,cliente96@correo.com,2024-02-02,La Paz,51,7,66.87,WhatsApp,468.09
+1218,Cliente 012,cliente8@correo.com,2024-02-05,Oruro,39,6,161.97,Tienda,971.82
+1208,Cliente 116,cliente30@correo.com,2024-02-06,La Paz,70,2,84.8,Web,169.6
+1273,Cliente 019,cliente34@correo.com,2024-02-07,La Paz,38,3,139.57,Web,418.71
+1126,Cliente 068,cliente24@correo.com,2024-02-08,Santa Cruz,74,1,172.59,WhatsApp,172.59
+1263,Cliente 036,cliente59@correo.com,2024-02-09,Cochabamba,18,2,90.01,Web,180.02
+1124,Cliente 057,cliente70@correo.com,2024-02-09,Cochabamba,18,4,106.26,Web,425.04
+1178,Cliente 020,cliente3@correo.com,2024-02-09,La Paz,41,3,184.83,Web,554.49
+1184,Cliente 083,cliente95@correo.com,2024-02-10,Santa Cruz,63,6,120.81,Web,724.86
+1183,Cliente 060,cliente30@correo.com,2024-02-10,La Paz,20,1,33.83,Tienda,33.83
+1274,Cliente 115,cliente6@correo.com,2024-02-11,Oruro,40,3,61.7,Web,185.1
+1159,Cliente 061,cliente101@correo.com,2024-02-12,Cochabamba,65,5,146.26,Web,731.3
+1105,Cliente 095,cliente60@correo.com,2024-02-12,La Paz,,3,162.93,Web,488.79
+1070,Cliente 056,cliente92@correo.com,2024-02-13,Cochabamba,74,6,136.48,Tienda,818.88
+1004,Cliente 053,cliente107@correo.com,2024-02-14,La Paz,36,2,149.17,WhatsApp,298.34
+1082,Cliente 053,cliente112@correo.com,2024-02-15,Cochabamba,30,2,155.77,Tienda,311.54
+1121,Cliente 053,cliente111@correo.com,2024-02-15,La Paz,33,3,127.8,Web,383.4
+1223,Cliente 084,cliente23@correo.com,2024-02-15,Oruro,55,5,93.4,Web,467.0
+1169,Cliente 040,cliente22@correo.com,2024-02-16,La Paz,48,6,151.53,WhatsApp,909.18
+1020,Cliente 054,cliente92@correo.com,2024-02-16,Santa Cruz,44,3,338.73,Tienda,1016.19
+1234,Cliente 091,cliente34@correo.com,2024-02-17,Santa Cruz,67,5,150.06,Tienda,750.3
+1152,Cliente 034,cliente111@correo.com,2024-02-18,Cochabamba,19,5,213.53,WhatsApp,1067.65
+1284,Cliente 059,cliente7@correo.com,2024-02-21,Santa Cruz,72,5,105.85,Web,529.25
+1247,Cliente 091,cliente52@correo.com,2024-02-21,Cochabamba,74,4,137.78,WhatsApp,551.12
+1150,Cliente 007,cliente35@correo.com,2024-02-22,Santa Cruz,65,3,272.79,Tienda,818.37
+1023,Cliente 022,cliente74@correo.com,2024-02-24,La Paz,28,3,157.58,Web,472.74
+1103,Cliente 096,cliente39@correo.com,2024-02-25,La Paz,65,6,222.04,Web,1332.24
+1085,Cliente 075,cliente4@correo.com,2024-02-25,La Paz,54,5,68.36,Tienda,341.8
+1104,Cliente 001,cliente116@correo.com,2024-02-26,Sucre,36,2,181.36,WhatsApp,362.72
+1061,Cliente 110,cliente101@correo.com,2024-02-28,La Paz,34,6,132.15,Tienda,792.9
+1161,Cliente 119,cliente87@correo.com,2024-02-28,Santa Cruz,53,6,172.29,Tienda,1033.74
+1035,Cliente 106,cliente55@correo.com,2024-03-01,La Paz,64,3,108.17,Tienda,324.51
+1288,Cliente 069,cliente12@correo.com,2024-03-04,La Paz,23,5,144.28,WhatsApp,721.4
+1238,Cliente 052,cliente14@correo.com,2024-03-06,Oruro,23,1,128.7,Tienda,128.7
+1064,Cliente 116,cliente107@correo.com,2024-03-07,La Paz,70,3,101.65,Web,304.95
+1053,Cliente 044,cliente36@correo.com,2024-03-07,Sucre,48,4,130.18,Tienda,520.72
+1272,Cliente 003,cliente50@correo.com,2024-03-07,Santa Cruz,39,5,97.41,Tienda,487.05
+1135,Cliente 095,cliente52@correo.com,2024-03-09,Sucre,41,2,145.02,Web,290.04
+1026,Cliente 077,cliente28@correo.com,2024-03-17,La Paz,20,7,126.57,Tienda,885.99
+1037,Cliente 103,cliente115@correo.com,2024-03-18,Santa Cruz,26,7,114.86,Tienda,804.02
+1119,Cliente 030,cliente36@correo.com,2024-03-18,Santa Cruz,24,4,148.27,Tienda,593.08
+1254,Cliente 040,cliente38@correo.com,2024-03-19,Sucre,40,7,120.5,Tienda,843.5
+1232,Cliente 102,cliente20@correo.com,2024-03-20,La Paz,69,2,259.97,Web,519.94
+1257,Cliente 081,cliente88@correo.com,2024-03-21,Cochabamba,37,6,75.74,WhatsApp,454.44
+1231,Cliente 056,cliente72@correo.com,2024-03-22,La Paz,62,4,65.73,Web,262.92
+1017,Cliente 062,cliente87@correo.com,2024-03-23,Santa Cruz,45,2,164.21,Tienda,328.42
+1096,Cliente 035,cliente105@correo.com,2024-03-24,Santa Cruz,27,6,86.82,WhatsApp,520.92
+1018,Cliente 016,cliente87@correo.com,2024-03-28,Sucre,20,2,157.1,Tienda,314.2
+1179,Cliente 108,cliente79@correo.com,2024-03-30,Santa Cruz,70,1,61.15,Tienda,61.15
+1144,Cliente 049,cliente59@correo.com,2024-03-30,Santa Cruz,51,1,179.24,Web,179.24
+1290,Cliente 057,cliente101@correo.com,2024-03-30,Santa Cruz,60,1,208.74,Tienda,208.74
+1214,Cliente 054,cliente98@correo.com,2024-04-03,La Paz,59,7,235.07,Web,1645.49
+1255,Cliente 079,cliente118@correo.com,2024-04-04,La Paz,53,6,169.41,Tienda,1016.46
+1060,Cliente 082,cliente90@correo.com,2024-04-05,La Paz,66,6,221.86,Tienda,1331.16
+1241,Cliente 017,cliente85@correo.com,2024-04-05,La Paz,42,3,76.28,Web,228.84
+1196,Cliente 011,cliente50@correo.com,2024-04-07,Sucre,56,1,171.85,Web,171.85
+1038,Cliente 099,cliente38@correo.com,2024-04-07,La Paz,24,3,130.49,WhatsApp,391.47
+1202,Cliente 109,cliente78@correo.com,2024-04-09,Sucre,28,1,131.62,Tienda,131.62
+1149,Cliente 098,cliente63@correo.com,2024-04-13,Oruro,73,1,154.88,Web,154.88
+1148,Cliente 028,cliente114@correo.com,2024-04-13,Santa Cruz,55,7,182.99,Web,1280.93
+1199,Cliente 041,cliente111@correo.com,2024-04-14,Cochabamba,38,2,219.5,WhatsApp,439.0
+1007,Cliente 011,cliente36@correo.com,2024-04-16,Oruro,70,1,132.08,WhatsApp,132.08
+1046,Cliente 116,cliente31@correo.com,2024-04-18,Santa Cruz,51,5,90.38,WhatsApp,451.9
+1032,Cliente 028,cliente45@correo.com,2024-04-18,La Paz,18,7,234.77,Tienda,1643.39
+1138,Cliente 004,cliente111@correo.com,2024-04-20,La Paz,53,4,106.66,Tienda,426.64
+1027,Cliente 048,cliente29@correo.com,2024-04-21,Santa Cruz,36,1,158.26,Web,158.26
+1165,Cliente 050,cliente1@correo.com,2024-04-29,La Paz,47,6,323.2,Web,1939.2
+1030,Cliente 053,cliente67@correo.com,2024-04-30,Santa Cruz,70,7,61.53,Web,430.71
+1146,Cliente 102,cliente79@correo.com,2024-04-30,La Paz,34,1,217.11,Web,217.11
+1028,Cliente 098,cliente5@correo.com,2024-05-01,Santa Cruz,25,7,125.62,Tienda,879.34
+1170,Cliente 003,cliente112@correo.com,2024-05-04,La Paz,59,2,159.01,Web,318.02
+1034,Cliente 066,cliente99@correo.com,2024-05-05,La Paz,28,1,133.6,Web,133.6
+1158,Cliente 067,cliente76@correo.com,2024-05-06,La Paz,67,4,79.09,WhatsApp,316.36
+1014,Cliente 091,cliente34@correo.com,2024-05-07,La Paz,36,4,195.97,Tienda,783.88
+1209,Cliente 032,cliente32@correo.com,2024-05-09,Santa Cruz,31,6,60.26,Web,361.56
+1087,Cliente 012,cliente9@correo.com,2024-05-14,Santa Cruz,64,5,122.1,Web,610.5
+1024,Cliente 111,cliente110@correo.com,2024-05-17,La Paz,26,7,236.46,Tienda,1655.22
+1132,Cliente 066,cliente88@correo.com,2024-05-18,Santa Cruz,69,4,117.94,WhatsApp,471.76
+1177,Cliente 086,cliente101@correo.com,2024-05-19,Cochabamba,26,7,194.85,Tienda,1363.95
+1195,Cliente 115,cliente35@correo.com,2024-05-22,Santa Cruz,27,6,174.93,Web,1049.58
+1033,Cliente 011,cliente37@correo.com,2024-05-23,Santa Cruz,71,5,121.54,Tienda,607.7
+1021,Cliente 060,cliente39@correo.com,2024-05-23,Santa Cruz,67,3,238.08,Web,714.24
+1156,Cliente 079,cliente67@correo.com,2024-05-24,Cochabamba,31,3,61.64,Web,184.92
+1200,Cliente 115,cliente51@correo.com,2024-05-25,La Paz,72,2,87.95,WhatsApp,175.9
+1089,Cliente 092,cliente107@correo.com,2024-05-26,La Paz,67,1,178.96,Web,178.96
+1269,Cliente 073,cliente77@correo.com,2024-05-27,Cochabamba,21,3,121.83,Tienda,365.49
+1283,Cliente 080,cliente13@correo.com,2024-05-28,La Paz,19,3,193.53,WhatsApp,580.59
+1192,Cliente 076,cliente104@correo.com,2024-05-29,Cochabamba,68,4,67.26,WhatsApp,269.04
+1233,Cliente 003,cliente19@correo.com,2024-05-29,La Paz,57,1,165.64,Web,165.64
+1271,Cliente 036,cliente113@correo.com,2024-05-30,Santa Cruz,37,2,76.4,WhatsApp,152.8
+1047,Cliente 054,cliente118@correo.com,2024-05-31,Santa Cruz,57,3,185.67,Web,557.01
+1198,Cliente 015,cliente45@correo.com,2024-05-31,Santa Cruz,26,7,314.24,Tienda,2199.68
+1012,Cliente 117,cliente80@correo.com,2024-06-01,La Paz,31,5,100.97,Tienda,504.85
+1110,Cliente 084,cliente2@correo.com,2024-06-02,Santa Cruz,25,7,90.46,Tienda,633.22
+1109,Cliente 057,cliente112@correo.com,2024-06-06,Santa Cruz,31,1,135.04,Tienda,135.04
+1022,Cliente 045,cliente13@correo.com,2024-06-06,Santa Cruz,58,6,155.35,Web,932.1
+1185,Cliente 059,cliente56@correo.com,2024-06-06,La Paz,38,5,135.5,Tienda,677.5
+1168,Cliente 020,cliente71@correo.com,2024-06-07,La Paz,56,4,165.56,Web,662.24
+1044,Cliente 043,cliente62@correo.com,2024-06-07,La Paz,50,6,162.63,Web,975.78
+1051,Cliente 091,cliente64@correo.com,2024-06-10,Cochabamba,33,1,110.52,WhatsApp,110.52
+1129,Cliente 069,cliente3@correo.com,2024-06-10,Sucre,40,2,152.85,Web,305.7
+1118,Cliente 017,cliente15@correo.com,2024-06-11,La Paz,46,4,242.16,Web,968.64
+1276,Cliente 058,cliente45@correo.com,2024-06-15,La Paz,25,3,129.26,Web,387.78
+1067,Cliente 108,cliente56@correo.com,2024-06-15,La Paz,73,1,200.43,Web,200.43
+1029,Cliente 065,cliente17@correo.com,2024-06-15,Santa Cruz,19,5,77.59,WhatsApp,387.95
+1297,Cliente 102,cliente69@correo.com,2024-06-17,La Paz,73,7,163.49,Tienda,1144.43
+1008,Cliente 083,cliente66@correo.com,2024-06-18,Santa Cruz,45,4,201.66,Web,806.64
+1203,Cliente 059,cliente115@correo.com,2024-06-19,Cochabamba,56,3,118.4,WhatsApp,355.2
+1117,Cliente 005,cliente116@correo.com,2024-06-19,Cochabamba,63,2,62.54,Web,125.08
+1101,Cliente 100,cliente119@correo.com,2024-06-20,Santa Cruz,35,4,44.77,Web,179.08
+1079,Cliente 068,cliente46@correo.com,2024-06-21,Cochabamba,24,6,82.06,Web,492.36
+1293,Cliente 114,cliente29@correo.com,2024-06-21,Sucre,37,6,141.6,WhatsApp,849.6
+1112,Cliente 093,cliente28@correo.com,2024-06-21,La Paz,26,7,245.4,Tienda,1717.8
+1056,Cliente 006,cliente119@correo.com,2024-06-24,Cochabamba,27,6,124.44,Tienda,746.64
+1147,Cliente 005,cliente38@correo.com,2024-06-24,Cochabamba,37,2,111.22,Web,222.44
+1006,Cliente 103,cliente17@correo.com,2024-06-25,La Paz,,1,110.36,Web,110.36
+1048,Cliente 107,cliente112@correo.com,2024-06-25,Santa Cruz,66,4,115.12,Tienda,460.48
+1277,Cliente 056,cliente111@correo.com,2024-06-27,La Paz,36,4,72.25,Web,289.0
+1207,Cliente 091,cliente64@correo.com,2024-06-28,Sucre,74,4,178.62,WhatsApp,714.48
+1189,Cliente 029,cliente92@correo.com,2024-06-28,Cochabamba,71,2,158.75,WhatsApp,317.5
+1279,Cliente 008,cliente107@correo.com,2024-06-29,Santa Cruz,35,2,151.08,Web,302.16
+1162,Cliente 080,cliente17@correo.com,2024-07-01,Cochabamba,52,7,118.17,Tienda,827.19
+1055,Cliente 060,cliente116@correo.com,2024-07-01,Santa Cruz,44,1,115.2,Tienda,115.2
+1155,Cliente 052,cliente72@correo.com,2024-07-02,Oruro,26,7,195.46,Web,1368.22
+1106,Cliente 094,cliente60@correo.com,2024-07-05,La Paz,68,2,100.09,Web,200.18
+1108,Cliente 080,cliente18@correo.com,2024-07-07,Santa Cruz,51,2,77.29,Tienda,154.58
+1077,Cliente 040,cliente88@correo.com,2024-07-10,Oruro,49,2,110.41,Tienda,220.82
+1186,Cliente 054,cliente28@correo.com,2024-07-13,La Paz,47,6,78.64,Web,471.84
+1098,Cliente 082,cliente24@correo.com,2024-07-13,La Paz,59,7,104.23,Web,729.61
+1088,Cliente 038,cliente99@correo.com,2024-07-14,La Paz,22,3,198.62,Tienda,595.86
+1120,Cliente 014,cliente61@correo.com,2024-07-16,Santa Cruz,74,4,97.7,Web,390.8
+1065,Cliente 049,cliente14@correo.com,2024-07-16,La Paz,49,6,174.6,WhatsApp,1047.6
+1250,Cliente 005,cliente82@correo.com,2024-07-18,La Paz,59,5,142.53,WhatsApp,712.65
+1025,Cliente 094,cliente117@correo.com,2024-07-18,La Paz,52,6,208.7,Tienda,1252.2
+1296,Cliente 062,cliente96@correo.com,2024-07-20,Santa Cruz,29,6,134.58,WhatsApp,807.48
+1072,Cliente 023,cliente79@correo.com,2024-07-21,Santa Cruz,38,2,67.01,WhatsApp,134.02
+1167,Cliente 039,cliente20@correo.com,2024-07-21,Cochabamba,60,3,123.85,Web,371.55
+1001,Cliente 011,cliente44@correo.com,2024-07-22,La Paz,48,1,81.15,Web,81.15
+1300,Cliente 003,cliente77@correo.com,2024-07-22,Cochabamba,47,2,132.7,Tienda,265.4
+1102,Cliente 024,cliente93@correo.com,2024-07-22,La Paz,60,4,225.02,Web,900.08
+1225,Cliente 086,cliente38@correo.com,2024-07-24,Santa Cruz,48,1,132.33,Web,132.33
+1075,Cliente 082,cliente106@correo.com,2024-07-24,La Paz,26,3,87.59,Web,262.77
+1280,Cliente 010,cliente13@correo.com,2024-07-26,Santa Cruz,57,1,121.44,Web,121.44
+1058,Cliente 019,cliente107@correo.com,2024-07-27,Cochabamba,62,5,115.57,Web,577.85
+1143,Cliente 033,cliente16@correo.com,2024-07-28,La Paz,43,7,48.45,Tienda,339.15
+1073,Cliente 056,cliente49@correo.com,2024-07-28,La Paz,59,5,110.42,Tienda,552.1
+1182,Cliente 019,cliente99@correo.com,2024-07-29,Cochabamba,18,5,238.22,Web,1191.1
+1016,Cliente 094,cliente79@correo.com,2024-07-30,Cochabamba,71,1,87.66,WhatsApp,87.66
+1224,Cliente 025,cliente99@correo.com,2024-08-02,Cochabamba,59,5,158.58,Web,792.9
+1052,Cliente 024,cliente6@correo.com,2024-08-03,Sucre,66,2,82.42,Web,164.84
+1171,Cliente 013,cliente88@correo.com,2024-08-03,Cochabamba,61,6,103.36,Web,620.16
+1242,Cliente 070,cliente7@correo.com,2024-08-04,Sucre,60,7,75.13,Tienda,525.91
+1130,Cliente 076,cliente86@correo.com,2024-08-05,La Paz,25,7,131.35,Web,919.45
+1219,Cliente 054,cliente57@correo.com,2024-08-07,La Paz,41,6,108.82,Tienda,652.92
+1222,Cliente 055,cliente18@correo.com,2024-08-07,Santa Cruz,60,5,151.83,Web,759.15
+1259,Cliente 021,cliente95@correo.com,2024-08-08,Santa Cruz,50,3,242.13,Web,726.39
+1041,Cliente 020,cliente76@correo.com,2024-08-09,Cochabamba,45,3,160.93,Tienda,482.79
+1136,Cliente 037,cliente15@correo.com,2024-08-09,Santa Cruz,48,2,128.67,Tienda,257.34
+1111,Cliente 033,cliente21@correo.com,2024-08-12,La Paz,62,1,166.14,WhatsApp,166.14
+1227,Cliente 097,cliente110@correo.com,2024-08-12,Sucre,72,5,56.5,Web,282.5
+1213,Cliente 094,cliente101@correo.com,2024-08-13,La Paz,68,2,152.04,Tienda,304.08
+1015,Cliente 086,cliente30@correo.com,2024-08-14,Santa Cruz,32,7,135.96,Web,951.72
+1036,Cliente 008,cliente97@correo.com,2024-08-14,Santa Cruz,19,1,63.02,WhatsApp,63.02
+1188,Cliente 046,cliente64@correo.com,2024-08-14,Cochabamba,,2,238.57,Web,477.14
+1066,Cliente 039,cliente62@correo.com,2024-08-17,La Paz,43,3,109.37,Web,328.11
+1266,Cliente 070,cliente29@correo.com,2024-08-18,La Paz,71,4,110.31,Web,441.24
+1275,Cliente 050,cliente1@correo.com,2024-08-18,La Paz,61,5,117.84,Tienda,589.2
+1292,Cliente 032,cliente108@correo.com,2024-08-22,La Paz,68,3,227.92,WhatsApp,683.76
+1174,Cliente 086,cliente56@correo.com,2024-08-24,Santa Cruz,61,3,187.32,Web,561.96
+1097,Cliente 029,cliente6@correo.com,2024-08-26,Santa Cruz,55,5,147.99,WhatsApp,739.95
+1127,Cliente 010,cliente103@correo.com,2024-08-26,Sucre,50,3,167.74,Web,503.22
+1193,Cliente 073,cliente90@correo.com,2024-08-26,La Paz,55,3,112.42,WhatsApp,337.26
+1081,Cliente 112,cliente1@correo.com,2024-08-26,Cochabamba,34,3,138.76,WhatsApp,416.28
+1076,Cliente 057,cliente12@correo.com,2024-08-27,Santa Cruz,36,1,269.36,Tienda,269.36
+1131,Cliente 068,cliente11@correo.com,2024-08-28,Santa Cruz,50,1,251.78,Tienda,251.78
+1160,Cliente 094,cliente13@correo.com,2024-08-28,Santa Cruz,32,2,275.13,Tienda,550.26
+1113,Cliente 067,cliente34@correo.com,2024-08-28,Cochabamba,56,1,81.92,Tienda,81.92
+1137,Cliente 072,cliente68@correo.com,2024-08-29,La Paz,27,3,184.46,Tienda,553.38
+1062,Cliente 089,cliente107@correo.com,2024-08-30,Cochabamba,,3,130.22,Web,390.66
+1286,Cliente 112,cliente111@correo.com,2024-08-30,Cochabamba,31,5,93.19,Web,465.95
+1003,Cliente 078,cliente2@correo.com,2024-08-31,Cochabamba,31,4,169.58,WhatsApp,678.32
+1157,Cliente 016,cliente18@correo.com,2024-08-31,Sucre,66,4,178.37,Tienda,713.48
+1031,Cliente 054,cliente66@correo.com,2024-08-31,Santa Cruz,23,3,143.55,Tienda,430.65
+1205,Cliente 055,cliente33@correo.com,2024-08-31,Sucre,70,6,85.51,Web,513.06
+1139,Cliente 042,cliente10@correo.com,2024-08-31,La Paz,28,7,47.42,Tienda,331.94
+1278,Cliente 094,cliente63@correo.com,2024-09-02,La Paz,27,4,200.31,Web,801.24
+1295,Cliente 065,cliente39@correo.com,2024-09-04,Santa Cruz,45,2,116.13,Web,232.26
+1142,Cliente 026,cliente36@correo.com,2024-09-08,Santa Cruz,,2,83.34,Tienda,166.68
+1057,Cliente 066,cliente19@correo.com,2024-09-09,La Paz,69,3,48.15,WhatsApp,144.45
+1114,Cliente 055,cliente16@correo.com,2024-09-09,Santa Cruz,57,6,102.23,Tienda,613.38
+1264,Cliente 111,cliente22@correo.com,2024-09-11,Sucre,52,6,154.32,Web,925.92
+1045,Cliente 009,cliente108@correo.com,2024-09-11,Cochabamba,31,6,175.36,Web,1052.16
+1134,Cliente 067,cliente16@correo.com,2024-09-12,Santa Cruz,68,7,182.34,Tienda,1276.38
+1236,Cliente 086,cliente19@correo.com,2024-09-13,La Paz,63,6,68.48,Web,410.88
+1215,Cliente 088,cliente115@correo.com,2024-09-13,La Paz,54,5,147.52,Web,737.6
+1002,Cliente 093,cliente99@correo.com,2024-09-14,Sucre,32,4,115.01,WhatsApp,460.04
+1166,Cliente 097,cliente115@correo.com,2024-09-14,Cochabamba,40,6,93.07,WhatsApp,558.42
+1206,Cliente 032,cliente55@correo.com,2024-09-14,La Paz,66,1,191.85,Tienda,191.85
+1090,Cliente 100,cliente19@correo.com,2024-09-15,Cochabamba,19,4,285.43,WhatsApp,1141.72
+1013,Cliente 088,cliente15@correo.com,2024-09-15,Sucre,60,5,173.68,WhatsApp,868.4
+1125,Cliente 102,cliente50@correo.com,2024-09-16,Sucre,49,3,123.5,Tienda,370.5
+1039,Cliente 033,cliente25@correo.com,2024-09-18,Santa Cruz,58,2,140.69,WhatsApp,281.38
+1092,Cliente 096,cliente22@correo.com,2024-09-19,Santa Cruz,37,2,79.72,Web,159.44
+1145,Cliente 119,cliente61@correo.com,2024-09-19,La Paz,25,3,40.18,Web,120.54
+1116,Cliente 068,cliente81@correo.com,2024-09-20,Cochabamba,27,4,55.41,Web,221.64
+1086,Cliente 084,cliente15@correo.com,2024-09-21,La Paz,36,2,152.35,Web,304.7
+1260,Cliente 070,cliente102@correo.com,2024-09-21,Santa Cruz,51,3,185.65,Web,556.95
+1252,Cliente 059,cliente47@correo.com,2024-09-21,La Paz,68,3,119.53,Web,358.59
+1054,Cliente 056,cliente52@correo.com,2024-09-22,Santa Cruz,53,2,117.0,Web,234.0
+1237,Cliente 079,cliente55@correo.com,2024-09-23,Santa Cruz,46,5,140.59,Web,702.95
+1285,Cliente 053,cliente49@correo.com,2024-09-25,La Paz,59,1,67.26,WhatsApp,67.26
+1141,Cliente 117,cliente116@correo.com,2024-09-26,Sucre,59,2,96.21,Tienda,192.42
+1249,Cliente 094,cliente62@correo.com,2024-09-27,Cochabamba,63,6,50.53,Web,303.18
+1267,Cliente 054,cliente28@correo.com,2024-09-27,Santa Cruz,46,6,97.71,Web,586.26
+1194,Cliente 044,cliente72@correo.com,2024-09-29,La Paz,40,5,104.1,Web,520.5
+1005,Cliente 052,cliente65@correo.com,2024-09-29,La Paz,52,1,169.33,Web,169.33
+1011,Cliente 063,cliente80@correo.com,2024-10-02,Santa Cruz,37,2,129.92,Web,259.84
+1216,Cliente 033,cliente13@correo.com,2024-10-03,Cochabamba,68,3,242.13,Tienda,726.39
+1268,Cliente 042,cliente30@correo.com,2024-10-03,La Paz,44,7,180.54,Tienda,1263.78
+1123,Cliente 078,cliente92@correo.com,2024-10-05,Santa Cruz,70,6,135.69,WhatsApp,814.14
+1265,Cliente 118,cliente106@correo.com,2024-10-06,Cochabamba,50,5,93.42,Tienda,467.1
+1175,Cliente 083,cliente76@correo.com,2024-10-06,Oruro,58,4,153.11,Web,612.44
+1282,Cliente 058,cliente100@correo.com,2024-10-07,La Paz,37,1,60.69,WhatsApp,60.69
+1256,Cliente 018,cliente61@correo.com,2024-10-07,Santa Cruz,36,3,148.75,Tienda,446.25
+1180,Cliente 060,cliente13@correo.com,2024-10-07,Cochabamba,47,6,152.3,Web,913.8
+1050,Cliente 093,cliente20@correo.com,2024-10-07,Santa Cruz,18,2,134.6,WhatsApp,269.2
+1235,Cliente 059,cliente69@correo.com,2024-10-08,Santa Cruz,67,7,89.74,Web,628.18
+1043,Cliente 084,cliente75@correo.com,2024-10-08,Cochabamba,23,6,169.18,WhatsApp,1015.08
+1010,Cliente 012,cliente13@correo.com,2024-10-09,Santa Cruz,56,7,160.29,Tienda,1122.03
+1068,Cliente 045,cliente38@correo.com,2024-10-11,Cochabamba,52,6,195.09,WhatsApp,1170.54
+1229,Cliente 066,cliente109@correo.com,2024-10-11,La Paz,43,4,44.54,Tienda,178.16
+1181,Cliente 112,cliente35@correo.com,2024-10-16,Sucre,71,5,140.5,WhatsApp,702.5
+1212,Cliente 086,cliente89@correo.com,2024-10-17,Sucre,44,3,207.77,WhatsApp,623.31
+1140,Cliente 052,cliente48@correo.com,2024-10-23,La Paz,33,2,186.07,Web,372.14
+1228,Cliente 069,cliente18@correo.com,2024-10-23,Santa Cruz,50,7,208.11,Web,1456.77
+1240,Cliente 075,cliente3@correo.com,2024-10-27,Santa Cruz,29,4,77.99,WhatsApp,311.96
+1243,Cliente 012,cliente24@correo.com,2024-10-27,La Paz,43,6,97.88,Web,587.28
+1042,Cliente 091,cliente35@correo.com,2024-10-29,Santa Cruz,31,1,217.88,Web,217.88
+1204,Cliente 084,cliente104@correo.com,2024-10-30,La Paz,29,4,231.72,WhatsApp,926.88
+1115,Cliente 061,cliente3@correo.com,2024-10-30,Santa Cruz,21,3,133.95,Web,401.85
+1069,Cliente 010,cliente3@correo.com,2024-10-30,La Paz,69,1,100.8,Web,100.8
+1133,Cliente 011,cliente99@correo.com,2024-10-31,La Paz,23,6,46.49,Web,278.94
+1262,Cliente 021,cliente6@correo.com,2024-11-02,Cochabamba,41,4,116.96,Web,467.84
+1093,Cliente 101,cliente44@correo.com,2024-11-03,Cochabamba,39,7,104.37,Tienda,730.59
+1122,Cliente 080,cliente83@correo.com,2024-11-03,Cochabamba,18,4,104.56,Web,418.24
+1164,Cliente 049,cliente50@correo.com,2024-11-04,Oruro,49,6,102.43,Tienda,614.58
+1080,Cliente 080,cliente32@correo.com,2024-11-04,La Paz,52,1,61.3,Web,61.3
+1154,Cliente 035,cliente3@correo.com,2024-11-04,Cochabamba,51,4,62.43,Tienda,249.72
+1094,Cliente 047,cliente72@correo.com,2024-11-08,Oruro,19,5,124.22,Web,621.1
+1040,Cliente 076,cliente114@correo.com,2024-11-09,Santa Cruz,53,4,216.55,Web,866.2
+1163,Cliente 049,cliente90@correo.com,2024-11-09,Oruro,28,1,156.45,Web,156.45
+1176,Cliente 055,cliente94@correo.com,2024-11-09,Santa Cruz,74,1,225.34,Tienda,225.34
+1071,Cliente 095,cliente40@correo.com,2024-11-10,Sucre,22,1,238.17,Web,238.17
+1049,Cliente 081,cliente22@correo.com,2024-11-12,Santa Cruz,46,4,116.76,Web,467.04
+1083,Cliente 020,cliente113@correo.com,2024-11-12,Santa Cruz,47,2,186.77,Tienda,373.54
+1084,Cliente 100,cliente29@correo.com,2024-11-12,Santa Cruz,41,6,170.51,Tienda,1023.06
+1151,Cliente 102,cliente115@correo.com,2024-11-13,Santa Cruz,28,7,153.05,Web,1071.35
+1253,Cliente 023,cliente99@correo.com,2024-11-13,La Paz,53,3,204.35,Web,613.05
+1261,Cliente 095,cliente64@correo.com,2024-11-15,Oruro,39,7,124.08,Web,868.56
+1197,Cliente 041,cliente15@correo.com,2024-11-15,La Paz,44,4,162.19,Web,648.76
+1009,Cliente 024,cliente38@correo.com,2024-11-15,Cochabamba,67,1,142.06,Tienda,142.06
+1251,Cliente 022,cliente96@correo.com,2024-11-19,La Paz,71,2,223.89,Tienda,447.78
+1294,Cliente 040,cliente117@correo.com,2024-11-19,La Paz,33,2,109.39,Tienda,218.78
+1172,Cliente 011,cliente96@correo.com,2024-11-21,Santa Cruz,50,7,116.05,Web,812.35
+1091,Cliente 052,cliente89@correo.com,2024-11-24,Oruro,59,2,84.9,WhatsApp,169.8
+1220,Cliente 108,cliente71@correo.com,2024-11-25,Santa Cruz,47,4,123.57,Web,494.28
+1210,Cliente 093,cliente29@correo.com,2024-11-25,Santa Cruz,30,5,125.28,WhatsApp,626.4

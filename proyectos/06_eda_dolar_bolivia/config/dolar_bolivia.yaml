@@ -1,0 +1,58 @@
+# =============================================================================
+# EDA - Dólar Bolivia (tipo de cambio oficial y paralelo, serie de tiempo)
+# Archivo: data/raw/dolar_bolivia.csv
+# Columnas: datetime, official_buy, official_sell, blue_buy, blue_sell
+# Lo que se encontró al revisar el archivo crudo:
+#   - 84 181 filas, una cada ~15 min (21-jul-2024 -> 27-nov-2026), ordenadas.
+#   - Sin nulos, sin textos sucios en las columnas numéricas, sin duplicados.
+#   - 1 fila con blue_buy = 0 y blue_sell = 0 (2026-06-02 08:42:39): cero falso por
+#     falla de captura. NO se borra: el EDA lo muestra como outlier para que decidas
+#     en preprocesamiento (ver "na_values" abajo si quieres tratarlo como nulo).
+#   - blue_sell < blue_buy en casi todo 2024-2025 y deja de ocurrir desde mediados de
+#     2026: revisa en el origen si "buy/sell" está invertido en el mercado paralelo.
+# =============================================================================
+
+project:
+  name: "EDA Dólar Bolivia"            # nombre que aparece en los reportes y el dashboard
+  version: "1.0.0"
+
+dataset:
+  path: "data/raw/dolar_bolivia.csv"   # ruta del archivo (relativa a la carpeta del proyecto)
+  format: "csv"
+  csv_options:
+    separator: ","                     # el archivo usa coma como separador
+    encoding: "utf-8"
+    decimal: "."                       # los decimales usan punto (6.86)
+    # Para tratar el cero falso como dato faltante (nulo), descomenta la línea siguiente.
+    # Ojo: convierte a nulo CUALQUIER "0" del archivo (hoy solo existe esa fila).
+    # na_values: ["0", "0.0"]
+
+# --- Validación previa: si el archivo no cumple, el análisis se detiene con un mensaje claro ---
+validation:
+  enabled: false
+
+
+analysis:
+  exclude_columns: []                  # no hay identificadores: se analizan todas las columnas
+  duplicates:
+    key_columns: [datetime]            # detecta marcas de tiempo repetidas
+  datetime:
+    date_columns: [datetime]           # columna de fecha/hora (se convierte desde texto)
+    time_resolution: "D"               # evolución por día (hay ~96 registros por día)
+  numeric:
+    outlier_method: "iqr"              # outliers por rango intercuartílico
+    iqr_factor: 3                      # 3 en vez de 1.5: en una serie con tendencia, 1.5 marca demasiado
+  correlation:
+    method: "spearman"                 # series con tendencia: spearman es más robusto que pearson
+    high_correlation_threshold: 0.9    # official y blue se mueven juntos; subimos el umbral para que alerte solo lo extremo
+
+outputs:
+  figure_dpi: 120
+
+report:
+  html_theme: "auto"
+
+dashboard:
+  enabled: true
+  title: "Dólar Bolivia: oficial vs paralelo"
+  scatter_sample_size: 2000            # más puntos en la dispersión (el dataset es grande)

@@ -1,0 +1,345 @@
+# =============================================================================
+# CONFIGURACIÓN POR DEFECTO DE LA PLANTILLA EDA (CRISP-DM: Data Understanding)
+# =============================================================================
+# CÓMO LEER ESTE ARCHIVO (guía rápida para principiantes):
+#
+# - Es un archivo YAML: una lista de "clave: valor". Las líneas que empiezan
+#   con "#" son comentarios: el programa las ignora, son solo explicaciones.
+# - La sangría (los espacios al inicio) es OBLIGATORIA: indica qué clave está
+#   dentro de cuál. Usa espacios, nunca tabuladores.
+# - [] significa "lista vacía" y {} significa "mapa vacío" (nada configurado).
+# - true / false significan "sí / no" (activado / desactivado).
+# - Los textos van entre comillas: "así".
+#
+# CÓMO SE USA:
+# - Tú NO editas este archivo. Creas el tuyo (por ejemplo config/ventas.yaml)
+#   y escribes SOLO lo que quieras cambiar; lo demás se toma de aquí.
+# - Lo ejecutas con:  python main.py --config config/ventas.yaml
+# - Las rutas relativas se cuentan desde la carpeta raíz del proyecto.
+# - En Windows usa "/" en las rutas ("data/raw/ventas.csv") o comillas simples
+#   para rutas absolutas ('C:\Datos\ventas.csv').
+# - Las claves marcadas con (+) son extras opcionales de esta plantilla.
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# PROYECTO: datos informativos que aparecen en el título de los reportes
+# -----------------------------------------------------------------------------
+project:
+  # Nombre del proyecto; se muestra como título del reporte.
+  name: "EDA Template"
+  # Versión del análisis (solo informativa, para que sepas qué corrida es).
+  version: "1.0.0"
+
+
+# -----------------------------------------------------------------------------
+# DATASET: dónde está el archivo de datos y cómo se debe leer
+# -----------------------------------------------------------------------------
+dataset:
+  # Ruta del archivo de datos (solo archivos locales, nunca internet).
+  path: "data/raw/dataset.csv"
+  # Tipo de archivo. Opciones: csv | xlsx | parquet (debe coincidir con la extensión).
+  format: "csv"
+  # (+) Lista de columnas a usar. Si la llenas, SOLO esas columnas se cargan y TODO el
+  # análisis (resumen, nulos, duplicados, gráficos, reporte) trabaja solo con ellas.
+  # Lista vacía = se usan todas las columnas. Ejemplo: [edad, ciudad, ingreso].
+  use_columns: []
+
+  # Opciones que SOLO se usan cuando format es "csv".
+  csv_options:
+    # Carácter que separa las columnas. Usa ";" si tu CSV viene de Excel en español.
+    separator: ","
+    # Codificación de los caracteres. Si ves símbolos raros en las tildes prueba
+    # "latin-1", "cp1252" o "utf-8-sig" (este último sirve para CSV con BOM).
+    encoding: "utf-8"
+    # Símbolo del decimal en los números. Usa "," si escribes 3,14 en vez de 3.14.
+    decimal: "."
+    # (+) Textos que deben contarse como "dato faltante" además de los vacíos.
+    # Ejemplo: ["NS/NR", "N/D", "-"]. Lista vacía = solo se consideran los vacíos normales.
+    na_values: []
+
+  # Opciones que SOLO se usan cuando format es "xlsx" (Excel).
+  excel_options:
+    # Hoja a leer: un número (0 = primera hoja) o el nombre de la hoja entre comillas.
+    sheet_name: 0
+    # (+) Textos que deben contarse como "dato faltante". Ejemplo: ["NS/NR", "N/D"].
+    na_values: []
+
+  # Opciones que SOLO se usan cuando format es "parquet".
+  parquet_options:
+    # Librería que lee el archivo parquet ("pyarrow" ya viene instalada).
+    engine: "pyarrow"
+
+
+# -----------------------------------------------------------------------------
+# VALIDACIÓN: reglas que el dataset DEBE cumplir. Si alguna falla, el programa
+# se detiene y te muestra TODOS los errores juntos (código de salida 4).
+# Con datos crudos/sucios conviene poner "enabled: false".
+# -----------------------------------------------------------------------------
+validation:
+  # true = aplicar las reglas de abajo; false = saltarse toda la validación.
+  enabled: true
+  # Columnas que obligatoriamente deben existir. Ejemplo: [order_id, order_date].
+  required_columns: []
+  # Columnas que NO deben existir (por ejemplo datos sensibles). Ejemplo: [password, ssn].
+  forbidden_columns: []
+  # Tipo esperado de cada columna. Ejemplo: {order_id: int, unit_price: float, order_date: datetime}
+  # Tipos permitidos: int, float, numeric, str, category, bool, datetime.
+  # Ojo: si una sola celda no cumple el tipo, la validación falla.
+  expected_types: {}
+  # Porcentaje máximo de nulos permitido por columna. Con 100 nunca falla.
+  # Puede ser un número para todas (20) o un mapa {columna: %, default: %}.
+  max_missing_percentage: 100
+  # Columnas "llave" cuyos valores NO deben repetirse (por ejemplo un id). Ejemplo: [order_id].
+  key_columns: []
+  # Rango permitido de valores numéricos. Ejemplo: {quantity: {min: 1, max: 1000}}.
+  numeric_ranges: {}
+  # Valores permitidos en una columna de texto. Ejemplo: {region: [Norte, Sur]}.
+  allowed_categories: {}
+  # (+) Columnas cuyo contenido debe poder interpretarse como fecha. Ejemplo: [order_date].
+  date_columns: []
+
+
+# -----------------------------------------------------------------------------
+# ANÁLISIS: qué estudios se hacen sobre los datos y con qué parámetros
+# -----------------------------------------------------------------------------
+analysis:
+  # (+) true = las columnas totalmente vacías se omiten de los análisis por variable
+  # (quedan listadas en el reporte). false = se intentan analizar igual.
+  skip_empty_columns: true
+  # (+) Columnas que NO quieres analizar como variables (ids, ponderadores, códigos).
+  # Ejemplo: [id_cliente, codigo_pedido]. Siguen contando en nulos y duplicados.
+  exclude_columns: []
+
+  # --- Resumen general: tamaño, tipos de columna, memoria y primeras/últimas filas ---
+  overview:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Cuántas filas del INICIO del dataset mostrar en el reporte.
+    head_rows: 5
+    # Cuántas filas del FINAL del dataset mostrar en el reporte.
+    tail_rows: 5
+    # Una columna de texto se considera "texto libre" (no categoría) si la proporción
+    # de valores únicos sobre las filas es mayor a este número (0.5 = 50 %)...
+    text_unique_ratio_threshold: 0.5
+    # ...y además tiene al menos esta cantidad de valores únicos distintos.
+    text_min_unique: 20
+
+  # --- Valores nulos (celdas vacías) ---
+  missing_values:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Máximo de filas que se dibujan en el mapa de calor de nulos; si hay más,
+    # se toma una muestra repartida de forma uniforme (así el gráfico no se satura).
+    heatmap_max_rows: 500
+
+  # --- Filas duplicadas ---
+  duplicates:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Columnas que identifican un registro único. Ejemplo: [order_id], o varias llaves:
+    # [[order_id], [customer_id, order_date]]. Vacío = solo se buscan filas 100 % idénticas.
+    key_columns: []
+    # Cuántos ejemplos de filas duplicadas mostrar en el reporte.
+    max_examples: 10
+
+  # --- Variables numéricas (histograma, boxplot y densidad por variable) ---
+  numeric:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Método para detectar valores atípicos (outliers): "iqr" (rango intercuartílico)
+    # o "zscore" (distancia a la media medida en desviaciones estándar).
+    outlier_method: "iqr"
+    # Para "iqr": es atípico lo que queda más allá de Q1 - factor*IQR o Q3 + factor*IQR.
+    # 1.5 es el valor clásico; sube el número para ser menos estricto.
+    iqr_factor: 1.5
+    # Para "zscore": es atípico lo que se aleja más de este número de desviaciones estándar.
+    zscore_threshold: 3
+    # (+) true = agregar a la tabla numérica también las columnas de outliers por z-score.
+    zscore_enabled: false
+    # (+) Máximo de variables que reciben gráficos (las tablas siempre incluyen todas).
+    # Bájalo (por ejemplo 15) si tienes cientos de columnas para ir más rápido.
+    max_plots: 50
+    # (+) Una variable necesita al menos esta cantidad de valores distintos
+    # para que se dibuje su gráfico de densidad.
+    density_min_unique: 10
+    # (+) Columnas de texto que quieres convertir a número (útil con datos crudos).
+    # Lo que no se pueda convertir ("cincuenta", "N/D") pasa a vacío y se reporta.
+    # NO incluyas aquí columnas de fecha (van en datetime.date_columns): se ignoran con un aviso.
+    coerce_columns: []
+
+  # --- Variables categóricas (texto con pocas categorías: ciudad, estado, tipo...) ---
+  categorical:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # En cada gráfico de barras se dibujan como máximo las N categorías más frecuentes.
+    max_categories_to_plot: 20
+    # Una categoría es "rara" si aparece en menos de esta proporción de filas (0.01 = 1 %).
+    rare_category_threshold: 0.01
+    # (+) Si una variable tiene más categorías únicas que esto, se emite un hallazgo
+    # de "alta cardinalidad" (suele indicar un id o texto libre, no una categoría).
+    high_cardinality_threshold: 50
+    # (+) Con más categorías que este número, las barras se dibujan en horizontal
+    # para que las etiquetas se lean bien.
+    horizontal_bar_threshold: 10
+    # (+) Cuántas de las categorías MENOS frecuentes se listan en la tabla resumen.
+    n_least_frequent: 5
+    # (+) Máximo de variables que reciben gráfico de frecuencias (las tablas incluyen todas).
+    max_plots: 50
+
+  # --- Variables de fecha (evolución en el tiempo y registros por año/mes/día/hora) ---
+  datetime:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Columnas que quieres tratar como fecha además de las que se detecten solas.
+    # Ejemplo: [fecha_pedido].
+    date_columns: []
+    # (+) true = buscar automáticamente columnas de texto que parezcan fechas.
+    autodetect: true
+    # (+) Orden de las fechas escritas como 03/04/2024: true = día/mes/año (3 de abril),
+    # false = mes/día/año (4 de marzo), "auto" = se deduce solo (si algún día es mayor que 12).
+    # Si todas las fechas son ambiguas ("auto" no puede decidir), se asume mes/día y se avisa
+    # en el log: en Latinoamérica y Europa lo habitual es true.
+    dayfirst: "auto"
+    # (+) Resolución del gráfico de evolución: "auto" (la elige solo), "D" (día),
+    # "W" (semana), "M" (mes) o "Y" (año).
+    time_resolution: "auto"
+
+  # --- Correlación entre variables numéricas (mapa de calor y pares muy relacionados) ---
+  correlation:
+    # true = ejecutar este análisis; false = omitirlo.
+    enabled: true
+    # Método de correlación: "pearson" (relaciones lineales) o
+    # "spearman" (relaciones que suben o bajan juntas, aunque no sean línea recta).
+    method: "pearson"
+    # Se listan los pares de variables con correlación (en valor absoluto)
+    # mayor o igual a este número (0.8 = muy relacionadas).
+    high_correlation_threshold: 0.8
+
+  # --- Outliers (valores atípicos): boxplot por variable con los límites marcados ---
+  outliers:
+    # true = ejecutar este análisis; false = omitirlo.
+    # (usa el método y los umbrales definidos arriba en analysis.numeric)
+    enabled: true
+
+  # --- (+) Umbrales para los "hallazgos automáticos" del reporte ---
+  # (solo se ven si report.include_findings es true)
+  findings:
+    # Se avisa (advertencia) si una columna tiene más de este % de nulos.
+    missing_warning_percentage: 5
+    # Se marca como crítico (severidad alta) si una columna tiene este % de nulos o más.
+    missing_critical_percentage: 30
+    # Se avisa si el % de filas duplicadas supera este valor.
+    duplicate_warning_percentage: 1
+    # Se avisa si el % de outliers de una variable supera este valor (0 = cualquier outlier).
+    outlier_warning_percentage: 0
+    # Se avisa si el valor absoluto de la asimetría de una variable supera este número
+    # (asimetría = qué tan "inclinada" está la distribución; 0 = simétrica).
+    skewness_warning: 1.0
+
+
+# -----------------------------------------------------------------------------
+# SALIDAS: dónde se guardan los resultados y en qué formato
+# -----------------------------------------------------------------------------
+outputs:
+  # Carpeta donde se guardan los gráficos (una imagen por gráfico).
+  figures_directory: "outputs/figures"
+  # Carpeta donde se guardan los reportes (Markdown y HTML).
+  reports_directory: "outputs/reports"
+  # Carpeta donde se guardan las tablas de resultados.
+  tables_directory: "outputs/tables"
+  # true = además de mostrarlas en el reporte, guardar cada tabla como archivo .csv.
+  save_csv_tables: true
+  # true = generar el reporte en HTML (se abre en el navegador).
+  generate_html_report: true
+  # true = generar el reporte en Markdown (.md).
+  generate_markdown_report: true
+  # (+) Calidad de los gráficos en puntos por pulgada; más alto = más nítido y más pesado.
+  figure_dpi: 120
+  # (+) Formato de imagen de los gráficos: png | jpg | svg.
+  figure_format: "png"
+  # (+) Máximo de filas que se muestran por cada tabla dentro de los reportes.
+  report_max_table_rows: 50
+
+
+# -----------------------------------------------------------------------------
+# REPORTE: contenido y apariencia de los reportes
+# -----------------------------------------------------------------------------
+report:
+  # true = incluir la sección "Hallazgos automáticos"; false = ocultarla.
+  include_findings: false
+  # true = incluir "Recomendaciones preliminares para la preparación de datos"; false = ocultarla.
+  include_recommendations: false
+  # Tema inicial del HTML: "auto" (sigue el modo claro/oscuro de tu sistema),
+  # "light" (fondo claro) o "dark" (fondo oscuro). El botón de la esquina
+  # superior derecha del reporte permite cambiarlo al vuelo.
+  html_theme: "auto"
+
+
+# -----------------------------------------------------------------------------
+# DASHBOARD: panel interactivo (un solo archivo HTML, sin internet)
+# Se genera en outputs/reports/eda_dashboard.html y funciona con cualquier dataset:
+# las pestañas se adaptan solas (si no hay fechas, no aparece la pestaña "Fechas").
+# -----------------------------------------------------------------------------
+dashboard:
+  # true = generar el dashboard; false = no generarlo.
+  enabled: true
+  # Título que aparece arriba del dashboard. Vacío = usa el nombre del proyecto.
+  title: ""
+  # Tema inicial: "auto" (sigue tu sistema), "light" (claro) o "dark" (oscuro).
+  # Dentro del dashboard hay un botón para cambiarlo y se recuerda tu elección.
+  default_theme: "auto"
+  # true = mostrar las alertas de calidad (nulos, duplicados, outliers, cardinalidad...).
+  include_alerts: true
+  # Cantidad de barras (intervalos) de cada histograma.
+  histogram_bins: 24
+  # Cuántas categorías mostrar por variable categórica (el resto se agrupa en "Otras").
+  top_categories: 12
+  # Máximo de columnas que se perfilan en el dashboard (protege datasets muy anchos).
+  max_columns_profiled: 500
+  # Máximo de variables numéricas en la matriz de correlación.
+  max_correlation_columns: 30
+  # Filas de la muestra aleatoria usada en los gráficos de dispersión.
+  scatter_sample_size: 1000
+  # Máximo de variables numéricas que se pueden elegir en la dispersión.
+  scatter_max_columns: 15
+  # Filas que se muestran en la pestaña "Datos" (primeras, últimas y muestra).
+  preview_rows: 50
+  # Máximo de columnas visibles en la pestaña "Datos".
+  preview_max_columns: 60
+  # Pestaña "Series de tiempo": valor de las variables numéricas a lo largo del tiempo
+  # (tendencia, media móvil, estacionalidad y huecos). Aparece sola si el dataset tiene fechas.
+  time_series:
+    # true = mostrar la pestaña; false = ocultarla.
+    enabled: true
+    # Variables numéricas que se pueden graficar (máximo 8: cada una tiene su propio color).
+    max_columns: 8
+    # Variables concretas a graficar. Vacío [] = las primeras numéricas del archivo.
+    # Ejemplo: columns: [official_sell, blue_sell]
+    columns: []
+    # Máximo de puntos por frecuencia (día, semana, mes...). Baja el número si el archivo pesa mucho.
+    max_points: 1000
+    # Máximo de columnas de fecha con serie de tiempo propia.
+    max_date_columns: 2
+
+
+# -----------------------------------------------------------------------------
+# PROFILING (opcional): reporte automático extra con la librería ydata-profiling
+# -----------------------------------------------------------------------------
+profiling:
+  # true = generar también el reporte de ydata-profiling (es lento con datasets grandes).
+  enabled: false
+  # true = versión reducida y más rápida del reporte; false = versión completa.
+  minimal: true
+  # Archivo HTML donde se guarda ese reporte.
+  output_file: "outputs/reports/ydata_profile.html"
+
+
+# -----------------------------------------------------------------------------
+# LOGGING: mensajes que el programa va escribiendo mientras trabaja
+# -----------------------------------------------------------------------------
+logging:
+  # Nivel de detalle: "DEBUG" (muchísimo) | "INFO" (normal) | "WARNING" (solo avisos) | "ERROR" (solo errores).
+  level: "INFO"
+  # Archivo donde se guardan esos mensajes, además de mostrarse en la pantalla.
+  log_file: "outputs/eda.log"

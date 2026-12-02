@@ -1,0 +1,67 @@
+# =============================================================================
+# EJEMPLO 1 - DATASET CRUDO  (data/samples/pedidos_crudo.csv)
+# =============================================================================
+# Así llegan los datos en la vida real. Este archivo trae a propósito:
+#   - 8 filas repetidas (id_pedido duplicado)
+#   - fechas como texto con hora ("2024-07-05 00:00:00") y 5 con "sin fecha"
+#   - edad con "N/D", "NS/NR", "cincuenta" y un 999 (código de "sin dato")
+#   - cantidad con "-" y precio con "Bs 120,50" (texto con símbolo y coma)
+#   - 2 precios en 0
+#   - ciudad escrita de 3 formas ("La Paz", "LA PAZ", "la paz ")
+#   - canal con "NS/NR"
+#   - correo con nulos, una columna 100 % vacía (comentarios) y una constante
+#     (observacion_interna)
+#
+# FILOSOFÍA: validación APAGADA (diagnóstico). La plantilla no se detiene: convierte
+# lo convertible en una COPIA y documenta cada problema en el reporte/dashboard.
+# Compara con config/example_dataset_limpio.yaml para ver las diferencias.
+# =============================================================================
+
+project:
+  name: "EDA Delitos de Género y Violencia"
+  version: "1.0.0"
+
+dataset:
+  path: "data/raw/DELITOS_DE_GENERO_Y_VIOLENCIA.csv"
+  format: "csv"
+  csv_options:
+    separator: ","
+    encoding: "utf-8"
+    decimal: "."
+    # "Sin dato" escrito de otras formas -> pasa a nulo en TODAS las columnas.
+    # (se descubrieron en una primera corrida mirando la pestaña "Datos")
+    na_values: ["N/D", "ND", "S/D", "NS/NR", "NSNR", "N/A", "n/a", "-", "--", "?", "null", "NULL"]
+
+# [CRUDO] Validación apagada: si estuviera encendida y pidieras "edad: int",
+# se detendría por el texto "cincuenta". En crudo, primero se diagnostica.
+validation:
+  enabled: false
+
+analysis:
+  # [CRUDO] Identificadores y texto sin valor analítico: fuera del análisis.
+  
+
+  # Columnas 100 % vacías (comentarios): se omiten solas y quedan listadas en el reporte.
+  skip_empty_columns: true
+
+  duplicates:
+    key_columns: [hash]        
+
+  datetime:
+    date_columns: [denuncia_fecha_hora]      # [CRUDO] fecha en texto -> se convierte; "sin fecha" se reporta como inválida
+    time_resolution: "M"
+
+  numeric:
+    # [CRUDO] Columnas que DEBERÍAN ser numéricas pero traen texto sucio.
+    # Lo no convertible ("cincuenta", "Bs 120,50") queda nulo en la copia y se documenta
+    # en outputs/tables/numeric_conversion_invalid.csv. Las FECHAS nunca van aquí.
+    coerce_columns: [hecho_gestion, hecho_mes, hecho_dia, hecho_dia_semana,hecho_hora,agresor_edad,victima_edad]
+    outlier_method: "iqr"
+    iqr_factor: 1.5
+
+  correlation:
+    method: "spearman"
+
+dashboard:
+  enabled: true
+  title: "Delitos de Género y Violencia (crudo): diagnóstico"

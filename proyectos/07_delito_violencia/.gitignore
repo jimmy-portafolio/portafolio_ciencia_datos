@@ -1,0 +1,35 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos del usuario (se versionan solo las muestras en data/samples/)
+data/raw/*
+!data/raw/.gitkeep
+
+# Resultados generados (se conservan las carpetas con .gitkeep)
+outputs/figures/*
+!outputs/figures/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
+outputs/tables/*
+!outputs/tables/.gitkeep
+outputs/*.log
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+data/processed/*
+!data/processed/.gitkeep
+.mypy_cache/
+.ruff_cache/

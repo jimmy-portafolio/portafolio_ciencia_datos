@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>__TITLE__</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<a class="sr-only" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="title-row">
+      <div>
+        <h1 id="dash-title">__TITLE__</h1>
+        <div class="subtitle" id="dash-sub"></div>
+      </div>
+      <div class="tools">
+        <div class="seg" id="theme-seg" role="group" aria-label="Tema de color">
+          <button type="button" data-mode="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-mode="light" aria-pressed="false">Claro</button>
+          <button type="button" data-mode="dark" aria-pressed="false">Oscuro</button>
+        </div>
+        <button class="btn" id="print-btn" type="button">Imprimir / PDF</button>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Secciones del dashboard"></nav>
+  </div>
+</header>
+<main id="main"></main>
+<div class="footer">Generado automáticamente por EDA Template · archivo autónomo, sin conexión a internet</div>
+<div id="tooltip" role="tooltip"></div>
+<noscript><p style="padding:24px">Este dashboard necesita JavaScript habilitado. Usa el reporte eda_report.html como alternativa.</p></noscript>
+<script type="application/json" id="dashboard-data">__DATA__</script>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

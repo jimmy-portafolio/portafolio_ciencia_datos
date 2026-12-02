@@ -1,0 +1,94 @@
+# =============================================================================
+# PLANTILLA YAML  ->  DATASET LIMPIO  (ya preprocesado)
+# =============================================================================
+# CÓMO USARLA
+#   1. Copia el archivo a config/mi_dataset.yaml
+#   2. Cambia SOLO lo marcado con (CAMBIAR): la ruta y el nombre del proyecto.
+#   3. Ejecuta:  python main.py --config config/mi_dataset.yaml
+#   4. (Recomendado) descomenta las reglas de la sección "REGLAS DE VALIDACIÓN"
+#      con los nombres de TUS columnas: así la plantilla se detiene si el archivo cambia.
+#
+# Funciona con cualquier dataset sin tocar nada más: todo lo que no escribas aquí se
+# toma de config/default.yaml. Si tu dataset aún tiene datos sucios, usa plantilla_crudo.yaml.
+#
+# QUÉ HACE DIFERENTE UN YAML LIMPIO
+#   - La validación está ENCENDIDA: es una red de seguridad. Si llega una columna
+#     faltante, un tipo cambiado, un valor fuera de rango o muchos nulos, se detiene
+#     con un mensaje claro (código de salida 4).
+#   - No hace falta na_values, coerce_columns ni skip_empty_columns: no hay datos sucios.
+#   - Los umbrales de alertas son más estrictos: en un dataset limpio, cualquier
+#     problema es una novedad que merece atención.
+# =============================================================================
+
+project:
+  name: "EDA dataset limpio"           # (CAMBIAR) nombre que aparece en los reportes
+  version: "1.0.0"
+
+dataset:
+  path: "data/processed/MI_ARCHIVO.csv"   # (CAMBIAR) ruta de tu archivo (csv, xlsx o parquet)
+  format: "csv"                        # (CAMBIAR si no es csv) csv | xlsx | parquet
+  csv_options:
+    separator: ","                     # separador del archivo limpio
+    encoding: "utf-8"
+    decimal: "."
+
+# --- Validación ENCENDIDA ---
+validation:
+  enabled: true
+  max_missing_percentage:
+    default: 5                         # se detiene si alguna columna tiene más de 5 % de nulos
+
+  # ===========================================================================
+  # REGLAS DE VALIDACIÓN  (descomenta y reemplaza por TUS columnas)
+  # Cada regla es opcional. Las que no pongas, no se revisan.
+  # ===========================================================================
+  # required_columns: [id, fecha, monto]       # columnas que deben existir
+  # forbidden_columns: [password, tarjeta]     # columnas que nunca deberían venir (datos sensibles)
+  # expected_types:                            # tipo esperado: int | numeric | str | bool
+  #   id: int
+  #   monto: numeric
+  #   categoria: str
+  # date_columns: [fecha]                      # se detiene si alguna fecha no se puede interpretar
+  # numeric_ranges:                            # rango válido de cada variable numérica
+  #   monto: {min: 0}
+  #   edad: {min: 0, max: 120}
+  # allowed_categories:                        # categorías permitidas (detecta valores nuevos)
+  #   estado: [activo, inactivo]
+  # key_columns: [id]                          # columnas que no pueden repetirse
+
+analysis:
+  # (opcional) Identificadores que NO se deben analizar como variables.
+  # exclude_columns: [id, nombre]
+
+  # (opcional) Columna(s) que deben ser únicas.
+  # duplicates:
+  #   key_columns: [id]
+
+  datetime:
+    autodetect: true                   # detecta solas las columnas de fecha
+    # (opcional) Fuerza columnas de fecha y define la resolución: D día | W semana | M mes | Y año
+    # date_columns: [fecha]
+    # time_resolution: "M"
+
+  numeric:
+    outlier_method: "iqr"
+    iqr_factor: 1.5
+
+  correlation:
+    method: "pearson"                  # datos limpios: pearson es válido
+    high_correlation_threshold: 0.8    # alerta de multicolinealidad
+
+  findings:                            # umbrales de alerta más estrictos que en crudo
+    missing_warning_percentage: 1      # avisa desde 1 % de nulos
+    duplicate_warning_percentage: 0.5  # avisa desde 0,5 % de filas duplicadas
+
+# --- Dashboard interactivo (se genera solo, se adapta a cualquier dataset) ---
+dashboard:
+  enabled: true
+  title: "EDA dataset limpio"          # (CAMBIAR) título del dashboard
+  # (opcional) Pestaña "Series de tiempo": aparece sola si hay una columna de fecha y una numérica.
+  # Descomenta SOLO si quieres cambiar algo (ver todas las opciones en default.yaml):
+  # time_series:
+  #   columns: [col_numerica_1, col_numerica_2]   # qué variables graficar (vacío = las primeras)
+  #   max_points: 1000                            # baja el número si el HTML pesa mucho
+  #   enabled: false                              # false = ocultar la pestaña
