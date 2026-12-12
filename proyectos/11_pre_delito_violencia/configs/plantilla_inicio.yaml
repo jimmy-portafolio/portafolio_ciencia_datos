@@ -1,0 +1,66 @@
+# =============================================================================
+#  PLANTILLA DE INICIO — copia este archivo para TUS datos
+# =============================================================================
+#  Está pensada para la PRIMERA vuelta: carga tus datos, detecta el tipo de cada
+#  columna y genera el diagnóstico. NO limpia nada todavía.
+#
+#  Cómo usarla:
+#    1) Copia tu archivo de datos a la carpeta  datos\entrada\
+#    2) Copia ESTE archivo con otro nombre, por ejemplo  configs\mi_proyecto.yaml
+#    3) En la copia cambia "nombre" y "ruta" (abajo) y, si hace falta, el separador
+#       o la codificación.
+#    4) Valida:    .\.venv\Scripts\python.exe -m preproc --config configs\mi_proyecto.yaml --check-config
+#       Ejecuta:   .\.venv\Scripts\python.exe -m preproc --config configs\mi_proyecto.yaml
+#    5) Lee reportes\deteccion_de_tipos.csv y reportes\diagnostico_inicial.md.
+#    6) Cuando sepas qué quieres hacer, enciende los pasos de limpieza
+#       (mira configs\settings.yaml: es el ejemplo completo y comentado, y
+#       docs\10_usar_tus_propios_datos.md explica el orden recomendado).
+#
+#  Todas las claves están explicadas en docs\14_referencia_de_configuracion.md
+#  Reglas de YAML: 2 espacios (nunca Tab) · textos entre comillas · true/false en minúsculas.
+# =============================================================================
+
+proyecto:
+  nombre: "Mi_Proyecto"               # Aparece en logs y reportes.
+  descripcion: ""                     # Opcional: para recordar de qué trata.
+
+dataset:
+  ruta: "mi_archivo.csv"              # CAMBIA ESTO. Solo el nombre = se busca en datos\entrada.
+  formato: "csv"                      # "csv", "excel" o "parquet".
+  csv:
+    separador: ","                    # ";" si tu CSV viene de Excel en español.
+    codificacion: "utf-8"             # Si ves letras raras (Ã³): "utf-8-sig", "cp1252" o "latin-1".
+    decimal: "."                      # "," si los decimales se escriben con coma.
+  identificadores: []                 # Columnas que identifican cada fila, por ejemplo ["id_cliente"].
+
+# Deja las listas vacías la primera vez: la plantilla detecta los tipos sola.
+# Si no acierta, escribe aquí la columna en la lista correcta (lo que escribas MANDA).
+variables:
+  numericas: []
+  categoricas: []
+  temporales: []
+  identificadoras: []
+  revision_manual: []
+
+deteccion:
+  activar: true                       # Clasifica cada columna (solo lee: no cambia datos).
+
+# Todo lo que cambia datos empieza APAGADO.
+limpieza:
+  activar: false
+validacion:
+  activar: false
+
+reportes:
+  diagnostico_inicial: true           # Mide los datos tal como llegaron.
+  diagnostico_final: true            # Se vuelve útil cuando enciendas la limpieza (compara antes y después).
+  html:
+    activar: false                    # true = además crea reporte_final.html (necesita reporte_final: true).
+  graficos:
+    activar: true
+
+exportacion:
+  formatos: ["csv"]
+  generar:
+    dataset_sin_cambios: true
+    reporte_final: true               # Sin limpieza dirá que antes y después son iguales: es normal.

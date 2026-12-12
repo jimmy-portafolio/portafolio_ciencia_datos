@@ -1,0 +1,4 @@
+# DASHBOARD (opcional): instala esto solo si vas a usar  python -m preproc.dashboard
+# Requiere Python 3.10 o superior. Streamlit 1.52 es la primera versión que funciona con Python 3.14.
+streamlit>=1.52
+plotly>=6.0

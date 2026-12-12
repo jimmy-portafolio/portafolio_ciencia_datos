@@ -1,0 +1,10 @@
+# Núcleo de la plantilla. Probado con Python 3.13 (Linux); se espera Python 3.11 o superior.
+# Versiones con las que se probó esta fase: pandas 3.0.5 y 3.1.1, numpy 2.5, scikit-learn 1.9.1,
+# scipy 1.18, PyYAML 6.0.3, pandera 0.36.0, matplotlib 3.11.
+pandas>=3.0,<4
+numpy>=1.26
+scikit-learn>=1.5
+scipy>=1.11
+PyYAML>=6.0
+pandera[pandas]>=0.30,<1
+matplotlib>=3.8

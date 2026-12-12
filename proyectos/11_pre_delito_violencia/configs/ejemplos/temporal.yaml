@@ -1,0 +1,52 @@
+# Ejemplo: dataset SOLO temporal (datos/ejemplos/temporal.csv).
+# Serie diaria por sucursal con fechas inválidas, periodos faltantes, duplicados y desorden.
+proyecto:
+  nombre: "Ejemplo_Temporal"
+  descripcion: "Serie diaria de ventas por sucursal (Norte y Sur)."
+
+dataset:
+  ruta: "datos/ejemplos/temporal.csv"
+  formato: "csv"
+  columnas_obligatorias: ["fecha", "sucursal", "ventas_diarias"]
+  identificadores: []
+
+variables:
+  numericas: ["ventas_diarias", "transacciones"]
+  categoricas: ["sucursal"]
+  temporales: ["fecha", "fecha_hora"]
+  identificadoras: []
+  revision_manual: []
+
+# ---- Fase 6: limpieza de fechas -----------------------------------------------------------------
+limpieza:
+  activar: true
+  fechas:
+    activar: true
+    por_columna:
+      fecha:      { formato: "%Y-%m-%d", rango_esperado: ["2025-01-01", "2026-12-31"], accion_fuera_de_rango: "marcar", frecuencia: "diaria" }
+      fecha_hora: { formato: "%Y-%m-%d %H:%M:%S", zona_horaria: "America/La_Paz" }
+    clave_temporal: ["fecha", "sucursal"]   # Cada (fecha, sucursal) debería aparecer una sola vez.
+    duplicados_clave: "marcar"              # Solo marca (es_clave_temporal_repetida); no borra nada.
+    agrupar_por: ["sucursal"]               # El informe de periodos faltantes se hace por sucursal.
+
+# ---- Fase 7: validación de calidad ----------------------------------------------------------------
+# ERROR detiene, WARNING avisa, REVIEW separa filas para revisar. Guía: docs/08_fase7_guia_principiante.md
+validacion:
+  activar: true
+  columnas_obligatorias: { columnas: ["fecha", "ventas_diarias"], severidad: "ERROR" }
+  rangos:
+    fecha: { minimo: "2025-01-01", maximo: "2025-12-31", severidad: "REVIEW" }     # las fechas van ENTRE COMILLAS
+    ventas_diarias: { minimo: 0, severidad: "REVIEW" }
+  tipos_esperados: { por_columna: { fecha: "temporal", ventas_diarias: "numerica" }, severidad: "ERROR" }
+
+exportacion:
+  generar:
+    dataset_limpio: true
+    reporte_final: true               # Fase 8: reportes/reporte_final.md (antes y después, con gráficos)
+    reporte_temporal: true
+
+# ---- Fase 8: diagnóstico final y HTML ---------------------------------------------------------------
+reportes:
+  diagnostico_final: true             # mide el dataset final con el mismo diagnóstico que el inicial
+  html:
+    activar: true                     # además del .md, crea reporte_final.html (un solo archivo; doble clic para abrirlo)

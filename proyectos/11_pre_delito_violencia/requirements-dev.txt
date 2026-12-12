@@ -1,0 +1,2 @@
+# Para ejecutar las pruebas automáticas.
+pytest>=8

@@ -1,0 +1,35 @@
+# Ejemplo: códigos con ceros a la izquierda (datos/ejemplos/codigos.csv).
+# La columna codigo_cliente trae 007, 010, 001... Como número perdería los ceros (7, 10, 1): la plantilla lo detecta sola,
+# la lee como TEXTO y te avisa (dataset.proteger_codigos: true, que es el valor por defecto).
+proyecto:
+  nombre: "Ejemplo_Codigos"
+  descripcion: "Seis clientes con códigos que empiezan en cero."
+
+dataset:
+  ruta: "datos/ejemplos/codigos.csv"
+  formato: "csv"
+  columnas_obligatorias: ["id", "codigo_cliente"]
+  identificadores: ["id"]
+  proteger_codigos: true
+
+variables:
+  numericas: ["telefono", "edad"]
+  categoricas: ["codigo_cliente"]
+  temporales: []
+  identificadoras: ["id"]
+  revision_manual: []
+
+limpieza:
+  activar: true
+  nulos_numericos:
+    activar: true
+    por_columna:
+      edad: { estrategia: "mediana" }
+
+exportacion:
+  generar:
+    dataset_limpio: true
+
+reportes:
+  graficos:
+    activar: false

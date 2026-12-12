@@ -1,0 +1,2 @@
+# OPCIONALES: instala solo si tu proyecto los necesita.
+# great-expectations>=1.0     # Segunda opinión opcional para la validación (Fase 7; validacion.great_expectations.activar). Pesado; Pandera ya decide todo.
